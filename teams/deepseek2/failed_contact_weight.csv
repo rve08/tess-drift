@@ -1,0 +1,9 @@
+item,attempt,outcome,consequence
+VizieR CDS TAP (tapvizier.cds.unistra.fr),2MASS/WISE cone TAP,connect timeout,not used; Harvard VizieR mirror returned both catalogues
+IRSA twomass_psc TAP,"SELECT twomass_psc","HTTP 200 VOTable error: unknown table; direct WISE later read timeout",not used; VizieR Harvard mirror provided 2MASS and AllWISE
+MAST CAOM first GET request,target_name=322159738,HTTP 500 missing parameter request,retried as documented POST; returned only QLP s19 (1800 s) and s59 (200 s), no SPOC product listed
+Gaia DR4 astrophysical_parameters,TAP repeated,HTTP 503 after retries,DR3 astrophysical_parameters (FLAME) retrieved instead
+ZTF IRSA first request,radius 0.00014 deg + BAD_CATFLAGS_MASK,read timeout 180 s,retry without mask with 300 s timeout succeeded (1188 rows)
+Pair overcontact common-envelope branch,own Roche surface prototype,radial first-crossing mesh was not a closed common envelope; not used,under-contact/detached Roche-lobe family fitted only; no overcontact claim
+ASASSN V-only clock profile,internal diagnostic,chi2 profile optimizer drove outside physical range,excluded; combined g+V and g-only reported
+ZTF unweighted clock variant,internal diagnostic,optimizer stayed at zero with no improvement,excluded; weighted ZTF fits reported

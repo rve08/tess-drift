@@ -1,0 +1,5 @@
+# Addendum to the pre-analysis rule (before opening target data)
+
+Written 2026-12-26 15:20 UTC. After hashing the original rule I read only the job-named prior report `teams/deepseek2/weigh_contact_triple.md`. It defines `beta` as the **eclipsing pair's share of the total optical light**: during the third star's transit it blocks part of the pair, and the direct dip depth is therefore an estimate of `beta`, not of the third star's share. That is also what the job text says ("the pair's light share ... 11.75%, 13% and 15%"). My original rule mislabelled the same three numbers as `L3` (the third star's share). The values to fix are therefore the pair share `beta = 0.1175, 0.130, 0.150`; the third-star share is `1-beta`. The free fit range is `beta in [0.05, 0.60]` (wide, not tuned), with `1-beta` in the third light. This is a correction of a misread label before any target data or fit was opened, not a change after seeing a result. Every other pre-registered choice, family definition, statistic, and verdict rule in the original rule stands.
+
+SHA-256 of the original rule: `3edffede95d55c70fc9908a734c4f39b2cebf54d46380f02e1e6d8715a9ccf92`.

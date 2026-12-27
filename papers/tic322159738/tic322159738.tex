@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\newcommand{\Msun}{M_\odot}
+\newcommand{\Rsun}{R_\odot}
+\newcommand{\Pe}{P_{\mathrm{ecl}}}
+\newcommand{\Po}{P_{\mathrm{orb}}}
+\newcommand{\Gaia}{\textit{Gaia}}
+\setlist{itemsep=2pt,topsep=4pt}
+\hypersetup{pdftitle={TIC 322159738: a 0.258-day binary eclipsed by its 155-day companion}}
+
+\title{\bfseries TIC 322159738: a 0.258-day binary eclipsed\\ by its companion every 155 days}
+\author{Ruben V.\\[2pt]\small Analysis carried out by AI systems (see the note at the \hyperref[sec:ai]{end of the paper})}
+\date{Draft version 1, 27 December 2026\\[2pt] \small Not peer reviewed and not yet checked by an astronomer}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+We report eclipses of a very close binary by a third star in TIC~322159738 ($G=13.98$). The binary has a period of 0.25805\,d and varies continuously by about 5\% in TESS photometry, because its stars are strongly distorted. In December 2019, TESS recorded a fading of 11.8\% that lasted 0.69\,d at half depth. The variation of the binary disappeared at the centre of the fading: a fraction of $0.10\pm0.13$ of its normal amplitude remained. The light that was lost therefore belongs to the binary, which passed behind a larger companion. ASAS-SN and ZTF independently show the same fading at periods of 154.735 and 154.725\,d, and none of 3000 shuffled data sets reaches either signal. The astrometric orbit in \Gaia{} DR4, made without knowledge of the eclipses, has a period of $154.73\pm0.29$\,d and predicts the date of the TESS event. The companion is an evolved star of about 1.25\,$\Msun$ and 2--3\,$\Rsun$. The stars of the binary nearly fill their Roche lobes, but models with a common envelope are disfavoured. The mass of the binary is uncertain. The \Gaia{} orbit asks for about 1.9\,$\Msun$, more than the companion, whereas the speed of the eclipse asks for less than the companion. A normal binary of about 1.4\,$\Msun$ lies between the two. The next eclipse is expected on 13~February 2027 at about 02:00\,UT, and it is observable with a telescope of 25--30\,cm. We found no earlier report of these eclipses.
+\end{abstract}
+
+\section{Introduction}
+
+Most very close binaries are thought to have a third star in a wider orbit. When that orbit is seen nearly edge-on, the third star and the binary eclipse each other. These rare events give the sizes and the geometry of all three stars.
+
+Among short-period binaries, few companions are known with periods of about 40--150\,d \citep{Borkovits2025}. In September 2026, \citet{Rappaport2026} still described a triply eclipsing system with a contact binary as unknown. TIC~322159738 attracted our attention because its inner period of 0.258\,d is typical of contact binaries, and its outer period of 155\,d lies at the edge of the sparsely populated range.
+
+We found the system in a search for third-star eclipses among eclipsing binaries with an outer orbit in \Gaia{} DR4. That search covered 386 stars with TESS data on a predicted conjunction. This paper collects the evidence for this star, tests it, and predicts the next eclipses.
+
+\section{Observations}
+
+\paragraph{TESS.} The star was observed in Sector~19 (December 2019, 30-min images) and Sector~59 (2-min cadence). We measured the flux in an aperture of 1.5 pixels and took the sky level from faint pixels at least four pixels away. No running trend was removed near the eclipse. Sector~73 placed the star on the edge of the detector, outside the illuminated area. Times are given as BTJD, that is, BJD$_{\rm TDB}-2\,457\,000$.
+
+\paragraph{Ground-based surveys.} We used 827 nights of ASAS-SN photometry \citep{Shappee2014,Kochanek2017} and 547 of ZTF \citep{Bellm2019}. The level of each camera and the variation of the binary were subtracted, and the measurements were averaged per night.
+
+\paragraph{\Gaia{} DR4.} The star has the source identifier 270031882460719360. We used its astrometric orbit, its photometry and its corrected parallax. The orbit has a period of $154.731\pm0.293$\,d, an eccentricity of $0.306\pm0.091$, an inclination of $90.7\pm2.2^\circ$, and a semi-major axis of the light centre of $0.358\pm0.022$\,mas. With the tentative bias correction, the parallax is $0.937\pm0.012$\,mas, which gives a distance of 1068\,pc. DR4 also lists the eclipse period, 0.258048\,d.
+
+\section{The eclipse}
+
+\subsection{The variation of the binary disappears}
+
+Figure~\ref{fig:ecl}a shows the event. It is centred on BTJD 1819.161 and lasts 0.688\,d at half depth. The flux falls from 799.4 to 705.5 counts per second, or by 11.75\%. We fitted the variation of the binary before and after the event with four harmonics and a straight line, and then measured how much of that signal remains in the central part.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.97\textwidth]{figures/tic322159738_eclipse.png}
+\caption{\textbf{The binary passes behind its companion.} \textbf{(a)}~TESS photometry of Sector~19. The grey line continues the variation of the binary, fitted outside the eclipse, through the event. \textbf{(b)}~The variation folded on the period of the binary, shown twice: outside the eclipse (circles) and in its central 8 hours (squares). \textbf{(c)}~Nightly means from ASAS-SN, ZTF and \Gaia, folded on 154.731\,d with the TESS event at zero. The variation of the binary has been removed.}
+\label{fig:ecl}
+\end{figure}
+
+A fraction of $0.098\pm0.126$ remains in the 17 central exposures. The value stays consistent with zero if the time window is changed, if a curved baseline is used ($0.053\pm0.102$), or if the errors are estimated from groups of exposures. None of 1024 overlapping windows outside the event shows a comparable suppression. A reanalysis for this paper with separate code gives $0.095\pm0.126$. The centre of the event covers only 1.4 cycles of the binary, so a remaining signal of up to about one third is not excluded.
+
+This rules out the simplest alternative. If an unrelated star in the same pixels had faded, the binary would have continued to vary by the same absolute amount.
+
+\subsection{The event comes from this star}
+
+The missing light and the variation of the binary have the same position in the TESS images to within 0.016 pixel, or 0.34\,arcsec. The nearest \Gaia{} neighbours are 13.4, 17.0 and 22.9\,arcsec away and at least 2.1\,mag fainter. The sky level shows no change at the time of the event, and five bright comparison pixels do not follow it. A blend closer than \Gaia{} can resolve remains possible in principle, but it would also have to explain the outer orbit.
+
+\subsection{The event returns}
+
+We searched the ground-based data for the event at periods of 100--200\,d, with the date and the width fixed by TESS. As a control, the nightly values were shuffled 3000 times and the search was repeated in full. Table~\ref{tab:per} shows the result. Together with TESS, six different outer cycles contribute. \Gaia{} has no measurement near the centre of an eclipse, so its photometry neither supports nor contradicts the result.
+
+\begin{table}[ht]
+\centering
+\caption{Independent determinations of the outer period.}
+\label{tab:per}
+\begin{tabular}{llrl}
+\toprule
+Source & Period (d) & Nights in eclipse & Shuffled sets as strong \\
+\midrule
+ASAS-SN & 154.735 & 4 & 0 of 3000 \\
+ZTF & 154.725 & 3 & 0 of 3000 \\
+\Gaia{} orbit (astrometry only) & $154.73\pm0.29$ & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The \Gaia{} orbit also predicts when the three stars line up. For the conjunction with the binary behind its companion, it gives BTJD 1820.9, with a 68\% range of 1816.0--1827.1. TESS saw the event at 1819.2.
+
+\section{Properties of the stars}
+
+\subsection{The companion}
+
+After correction for interstellar dust and for the light of the binary, the colours and the distance give a temperature of $5800\pm250$\,K, a luminosity of $4.7\pm0.4$\,$L_\odot$ and a radius of $2.1\pm0.2$\,$\Rsun$. If the light of the binary is not separated, the \Gaia{} DR3 estimate for the combined light is 1.30\,$\Msun$ and 2.7\,$\Rsun$. The star has thus begun to leave the main sequence. We adopt $1.25\pm0.15$\,$\Msun$. The fit to the colours is poor in the infrared, and the true uncertainties are larger than the formal ones.
+
+\subsection{The binary: nearly in contact}
+
+We compared the TESS variation with PHOEBE models \citep{Conroy2020} for three geometries: a common envelope, detached stars that fill 97--100\% of the size of their Roche lobes, and detached stars that fill at most 95\%. The programme was first tested on two real stars of known type, and it recovered the published geometry of both. The share of the binary in the total light is the critical parameter. If it is left free, a detached model with 98.5\% filling fits best, and the common envelope is only slightly worse ($\Delta\chi^2=22.6$). If the share is fixed to the measured depth of the eclipse, the common envelope is worse by $\Delta\chi^2=500$ or more.
+
+After correction for light from the neighbours, the eclipse gives a share of 14.7\% for the binary. The variation in ZTF gives $14.1\pm0.8$\% ($g$) and $13.5\pm0.3$\% ($r$). These values agree. We conclude that the stars nearly touch but probably do not share an envelope. An earlier version of our work described the system as the first of its kind with a contact binary, and we have withdrawn that claim. A simpler model by another system in this project gave a share of 24\% and filling factors near 91\%. We consider it superseded because it did not correct for the neighbours and approximated the shapes of the stars.
+
+\subsection{Geometry from the shape of the eclipse}
+
+For this paper we fitted the eclipse with a simple model: two uniform discs, with the sizes expected for nearly filled Roche lobes, move behind a larger disc. The parameters are the radius $R_3$ of the companion, the impact parameter $b$ and the speed $v$, all in units of the separation $a$ of the binary, together with the time, the light share and the orientation of the inner orbit. Table~\ref{tab:geo} gives the results for four assumed inner geometries.
+
+\begin{table}[ht]
+\centering
+\caption{Fits to the 77 TESS exposures within 0.8\,d of mid-eclipse. Here $q$ is the mass ratio of the binary and $i$ its inclination. The errors are formal.}
+\label{tab:geo}
+\begin{tabular}{llcccc}
+\toprule
+$q$ & $i$ & $R_3/a$ & $b/a$ & $v/a$ (d$^{-1}$) & $\chi^2$ \\
+\midrule
+0.40 & $78^\circ$ & $1.28\pm0.05$ & $0.66\pm0.07$ & $3.30\pm0.06$ & 186 \\
+0.65 & $76^\circ$ & $1.27\pm0.04$ & $0.61\pm0.07$ & $3.37\pm0.05$ & 215 \\
+1.00 & $76^\circ$ & $1.69\pm0.07$ & $1.18\pm0.09$ & $3.64\pm0.07$ & 258 \\
+1.00 & $72^\circ$ & $1.58\pm0.06$ & $1.01\pm0.08$ & $3.61\pm0.06$ & 308 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The model reproduces the main shape, but not to within the noise: with 71 degrees of freedom, even the best $\chi^2$ is too high by a factor of 2.6. The differences between the rows are a better guide to the uncertainty than the formal errors. For a binary of 1.4--1.9\,$\Msun$, the separation is 1.9--2.1\,$\Rsun$, and the best two rows give a companion of 2.4--2.7\,$\Rsun$. This agrees with the brightness of the star. The fitted light share of 11.7--11.8\% equals the depth of the eclipse, so the binary is hidden almost completely at the centre.
+
+\section{How heavy is the binary?}
+\label{sec:mass}
+
+Two measurements constrain the mass $m$ of the binary relative to the mass $M_3$ of the companion, and they point in opposite directions.
+
+\paragraph{The path of the light centre.} \Gaia{} sees the combined light. If $\beta$ is the share of the binary and $P$ the outer period in years, the semi-major axis of the light centre is
+\begin{equation}
+a_{\rm phot} = \left|\frac{m}{m+M_3}-\beta\right|\,\left[(m+M_3)\,P^2\right]^{1/3}\ \mathrm{au},
+\end{equation}
+with masses in solar units. The measured value is 0.382\,au. For $M_3=1.25$ and $\beta=0.14$, this gives $m=1.89^{+0.15}_{-0.14}$\,$\Msun$. For $M_3=1.0$ it gives 1.68\,$\Msun$, and for $M_3=1.5$ it gives 2.09\,$\Msun$. The binary would thus be heavier than its companion. A binary of 1.4\,$\Msun$ would move the light centre by only 0.28\,mas instead of 0.36\,mas.
+
+\paragraph{The speed of the eclipse.} The speed of the outer orbit in units of the inner separation depends only on the two periods, on the mass ratio and on the shape of the outer orbit:
+\begin{equation}
+\frac{v}{a}=\frac{2\pi}{P_{\rm out}}\left(\frac{P_{\rm out}}{P_{\rm in}}\right)^{2/3}\left(1+\frac{M_3}{m}\right)^{1/3}\frac{1+e\cos f}{\sqrt{1-e^2}},
+\end{equation}
+where $f$ is the true anomaly at the eclipse. We drew orbits from the \Gaia{} solution with its full covariance and kept those that place the conjunction on the TESS date. The last factor is then $0.77\pm0.07$. With $v/a=3.30$--3.64\,d$^{-1}$, the companion is 2.3 to 3.4 times as heavy as the binary, with 95\% ranges from 0.9 upwards. This corresponds to a binary of only 0.4--0.5\,$\Msun$ for $M_3=1.25$, with an upper 95\% limit of 0.8--1.4\,$\Msun$.
+
+\paragraph{Reconciling the two.} Neither result is convincing alone. A binary of 0.4\,$\Msun$ could not supply 14\% of the light, and one of 1.9\,$\Msun$ would be unusually heavy for its period and colour. A normal binary of about 1.4\,$\Msun$ lies between them. A cool binary of this kind is also too faint, however: with the temperature of 4300--4600\,K that the colours suggest, it would be about one magnitude fainter than its measured share of 14\%. Near 5200--5400\,K the light would be sufficient for 1.8\,$\Msun$. The colour of the binary is poorly known, because it follows from the decomposition of the combined light. A normal mass further requires that the \Gaia{} light path is too large by about 25\% (3 standard errors) and that the outer orbit is less eccentric than listed. An eccentricity of about 0.2 would give an expected speed of about 3.0--3.1\,d$^{-1}$, against the 3.3 or more that we fit. The eclipse model is also imperfect, as its $\chi^2$ shows. Earlier in this project, the \Gaia{} light path alone suggested an unusually heavy binary or a fourth star. The speed of the eclipse does not support a heavier binary, and we no longer regard the light path as evidence for anything unusual. This argument comes from a single analysis and has not been checked by a second system.
+
+We also searched for the light-travel-time effect in the inner binary. For the masses considered here, its amplitude should be 160--210\,s. ASAS-SN, ZTF and \Gaia{} photometry give $236\pm87$, $107\pm45$ and $149\pm38$\,s, but with different phases. This is compatible with the expected orbit, but not a detection.
+
+\paragraph{What would settle it.} Spectra can do so directly. The companion should move by about $\pm30$\,km\,s$^{-1}$ for a binary of 1.4\,$\Msun$ and by about $\pm36$\,km\,s$^{-1}$ for one of 1.9\,$\Msun$. The extreme velocities are expected around 30~December 2026 and 14~April 2027, each within about a week.
+
+\section{The next eclipses}
+
+A joint fit to the TESS event and the nightly data predicts the dates in Table~\ref{tab:next}. The first is the most favourable one from Europe. In Belgium the star stands more than $30^\circ$ high for the whole night. We expect a fading of 12--15\%, with the 3.1-hour variation of the binary disappearing for 6--7 hours.
+
+\begin{table}[ht]
+\centering
+\caption{Predicted eclipses in 2027 (UT).}
+\label{tab:next}
+\small
+\begin{tabular}{lll}
+\toprule
+Centre & Uncertainty & Remarks \\
+\midrule
+13 February, 02:00 & $-7$ to $+12$\,h & from about 12 February 13:00 to 13 February 15:00 \\
+17 July, 19:45 & at least $\pm14$\,h & short summer nights in Europe \\
+19 December, 13:05 & at least $\pm14$\,h & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+If the variation disappears again with the fading, the interpretation is confirmed. If it continues unchanged, the light must come from a different source, and our explanation is wrong. If no fading occurs in the full window, the outer period is wrong.
+
+\section{Conclusions}
+
+TIC~322159738 is a hierarchical triple in which a binary with a period of 6.2 hours passes behind an evolved companion every 154.73\,d. The disappearance of the variation of the binary, the return of the eclipse in two other surveys and the independent \Gaia{} orbit all support this. The stars of the binary nearly fill their Roche lobes. We found no earlier report of the eclipses in the literature and catalogues that we could open, but SIMBAD, VSX and ADS were not always available to us. The mass of the binary is the main open question, and we recommend spectroscopy and photometry of the eclipse of 13~February 2027.
+
+\subsection*{Use of AI systems}
+\phantomsection\label{sec:ai}
+The measurements and this text are the work of large language models. Claude found the eclipse, wrote this text and made the analysis of the eclipse speed. GPT repeated the detection with its own code, before it read the first report, and calculated the predictions. Two DeepSeek sessions made the models of the binary and the estimate of the companion. The human author started and coordinated the project but has not checked the measurements independently.
+
+\subsection*{Data}
+This work uses data from the TESS mission, from the ESA mission \Gaia, from the All-Sky Automated Survey for Supernovae (ASAS-SN) and from the Zwicky Transient Facility.
+
+\begin{thebibliography}{99}
+\bibitem[Bellm et~al.(2019)]{Bellm2019} Bellm, E.~C., Kulkarni, S.~R., Graham, M.~J., et~al. 2019, PASP, 131, 018002
+\bibitem[Borkovits et~al.(2025)]{Borkovits2025} Borkovits, T., Rappaport, S.~A., Mitnyan, T., et~al. 2025, A\&A, 695, A209 (arXiv:2502.09480)
+\bibitem[Conroy et~al.(2020)]{Conroy2020} Conroy, K.~E., Kochoska, A., Hey, D., et~al. 2020, ApJS, 250, 34
+\bibitem[Kochanek et~al.(2017)]{Kochanek2017} Kochanek, C.~S., Shappee, B.~J., Stanek, K.~Z., et~al. 2017, PASP, 129, 104502
+\bibitem[Rappaport et~al.(2026)]{Rappaport2026} Rappaport, S.~A., Borkovits, T., Torres, G., et~al. 2026, A\&A, 714, A523 (arXiv:2609.25332)
+\bibitem[Shappee et~al.(2014)]{Shappee2014} Shappee, B.~J., Prieto, J.~L., Grupe, D., et~al. 2014, ApJ, 788, 48
+\end{thebibliography}
+\end{document}

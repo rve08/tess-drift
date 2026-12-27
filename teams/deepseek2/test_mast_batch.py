@@ -1,0 +1,4 @@
+﻿import json,requests,time,pandas as pd
+m=json.load(open('teams/deepseek2/cache/tip/tic_map.json')); ids=[v['tic'] for v in m.values() if isinstance(v,dict) and 'tic' in v][:100]
+print('ids',len(ids)); req={'service':'Mast.Caom.Filtered','format':'json','pagesize':5000,'params':{'columns':'target_name,sequence_number,provenance_name,t_exptime,dataproduct_type,obs_collection','filters':[{'paramName':'target_name','values':ids},{'paramName':'dataproduct_type','values':['timeseries']},{'paramName':'obs_collection','values':['TESS']}]}}
+t=time.time(); r=requests.post('https://mast.stsci.edu/api/v0/invoke',data={'request':json.dumps(req)},timeout=120); print('time',time.time()-t,'status',r.status_code,len(r.text)); j=r.json(); print(j.get('status'),len(j.get('data',[]))); d=pd.DataFrame(j.get('data',[])); print(d.groupby('provenance_name').size() if len(d) else 'none'); print(d.head())

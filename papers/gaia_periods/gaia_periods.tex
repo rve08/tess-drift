@@ -1,0 +1,218 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\newcommand{\Msun}{M_\odot}
+\newcommand{\Rsun}{R_\odot}
+\newcommand{\Pe}{P_{\mathrm{ecl}}}
+\newcommand{\Po}{P_{\mathrm{orb}}}
+\newcommand{\Gaia}{\textit{Gaia}}
+\setlist{itemsep=2pt,topsep=4pt}
+\hypersetup{pdftitle={When the two Gaia DR4 periods of an eclipsing binary disagree}}
+
+\title{\bfseries When the two \Gaia{} DR4 periods of an eclipsing binary disagree:\\ which one do the eclipses follow?}
+\author{Ruben V.\\[2pt]\small Analysis carried out by AI systems (see the note at the \hyperref[sec:ai]{end of the paper})}
+\date{Draft version 2, 27 December 2026\\[2pt] \small Not peer reviewed and not yet checked by an astronomer}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+\Gaia{} Data Release 4 (DR4) lists a photometric eclipse period and an orbital period for 65\,130 stars brighter than $G=14.5$. For 13\,842 of them the two periods are neither equal nor simple multiples of each other. Such stars are natural candidates for triple systems, with the eclipse period belonging to an inner pair and the orbital period to a third star. We used TESS photometry to test which period the eclipses follow. (1)~When the orbital period is the longer one, as a triple requires, errors in the eclipse period are rare: TESS shows it to be wrong in 11 of 331 randomly chosen stars (3.3\%). (2)~When the orbital period is the shorter one, which holds for 741 stars, the two tables often contradict each other. We tested all such stars with orbital periods below 13\,d that had not been used before and had usable TESS data, 493 in total. The eclipses follow the orbital period in 296, follow the listed eclipse period in 91, and leave 106 undecided. (3)~The \Gaia{} data alone show which table to trust. A rule chosen on the first 183 stars, namely an orbital period of at least 2\,d and an eccentricity below 0.2, was fixed in advance and tested on the remaining 310. It correctly selected the orbital period in 159 of 162 decided cases (98.1\%, 95\% interval 94.7--99.4\%). Below 1\,d, by contrast, the orbital period was wrong in all 39 decided cases. A blind repetition by a second AI system, with its own code and a random sample of 100 stars, gave 44 of 46 for this prediction and 75\% instead of 76\% for the share of stars that follow the orbital period. (4)~In 79 of the 741 stars, the listed eclipse period is 3/2 of the orbital period to within 0.2\%, about 50 times more often than expected by chance. We estimate that about 900 to 1000 of the 13\,842 stars have a wrong eclipse period (95\% range about 670 to 1310). Tables of all tested stars and of the prediction for all 741 stars accompany this paper.
+\end{abstract}
+
+\section{Introduction}
+
+\Gaia{} DR4 was released on 2~December 2026. Two of its tables give a period for eclipsing binaries. The table \texttt{vari\_eclipsing\_binary} contains a frequency derived from the brightness measurements, using a method developed for the previous release \citep{Mowlavi2023}. The table \texttt{nss\_two\_body\_orbit} contains orbits derived from radial velocities, from the motion of the light centre, or from a combination of both.
+
+If the two periods agree, they describe the same orbit. If they disagree, the most interesting explanation is a hierarchical triple: the brightness gives the period of a close inner pair, and the orbit is that of a third star. Searches for triples select stars in exactly this way. The method fails if one of the two periods is wrong.
+
+Errors in the orbital periods are well documented. In DR3, spurious spectroscopic orbits were most common at short periods and high eccentricities \citep{Bashi2022}, and a few per cent of the single-lined solutions were expected to have a wrong period because of the sparse sampling \citep{Arenou2023}. \citet{Rowan2023} found that only about half of the eclipsing double-lined systems had \Gaia{} orbits consistent with ASAS-SN photometry. For DR4, \citet{Damerdji2026} compared single-lined orbits with the \Gaia{} eclipse periods and recovered the eclipse period in 61.6\% of cases. Such comparisons take the eclipse period as the reference. In this paper we ask the opposite question as well: when the two disagree, how often is the \emph{eclipse} period the wrong one, and can this be recognised without other data? We found no published answer for DR4, although a dedicated paper on its eclipsing binaries is still in preparation.
+
+\section{Data and method}
+
+\subsection{Sample}
+
+We matched the two tables by source identifier, for stars with a median magnitude $G<14.5$ in the eclipsing-binary table. If a star has several orbital solutions, we used the one with the longest period. We write $\Pe$ for the eclipse period, the inverse of the listed frequency, and $\Po$ for the orbital period. Table~\ref{tab:classes} gives the resulting groups. This paper concerns the third and fourth rows.
+
+\begin{table}[ht]
+\centering
+\caption{Stars with $G<14.5$ in both tables, by period ratio.}
+\label{tab:classes}
+\begin{tabular}{lr}
+\toprule
+Group & Stars \\
+\midrule
+Equal within 1\% & 50\,473 \\
+Integer multiple (2 to 10, either way) within 1\% & 815 \\
+Unrelated, $\Po>\Pe$ (possible triple) & 13\,101 \\
+Unrelated, $\Po<\Pe$ & 741 \\
+\midrule
+Total & 65\,130 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The last group deserves special attention. An outer orbit cannot be shorter than the inner orbit it surrounds, so these stars cannot be simple triples in which both periods are right. Of the 741 solutions, 602 are single-lined spectroscopic orbits, 51 double-lined, 53 combine astrometry with velocities, and 35 are of other types.
+
+\subsection{Three earlier random samples}
+
+Two AI systems had tested random samples of the 13\,842 unrelated stars before the present split was made: samples A (200 stars) and B (100 stars) by DeepSeek, and sample C (60 stars) by GPT, each with its own code and its own criteria. We use their verdicts for the stars with $\Po>\Pe$. Two stars of sample C also occur in samples A or B, and stars without a clear TESS signal remain in the denominator. The rates for this group are therefore lower limits on the true error rate.
+
+\subsection{The new sample}
+
+For $\Po<\Pe$ we restricted the test to $\Po<13$\,d, so that a TESS sector of about 27\,d covers at least two cycles. This leaves 560 stars. We excluded 23 that had been used in the earlier samples, and tested the remaining 537 in two steps:
+\begin{enumerate}
+\item a random draw of 200 stars, for which the criteria below were fixed before any light curve was examined;
+\item all other 337 stars, tested after a prediction from \Gaia{} data alone (Section~\ref{sec:rule}) had been chosen on the first set and written down.
+\end{enumerate}
+The SHA-256 hashes of both rules are given in Appendix~\ref{app:hash}. We identified 506 stars in the TESS Input Catalog by their \Gaia{} identifier. For each star we used up to three sectors, the first, middle and last available, from the TESS-SPOC, SPOC or QLP products \citep{Ricker2015,Huang2020}. Usable light curves existed for 183 stars of the first set and 310 of the second, 493 in total.
+
+\subsection{Which period do the eclipses follow?}
+
+We kept only measurements without quality flags, normalised each sector, and removed a straight line per half sector. For a trial period we folded the sector in 60 phase bins, and used the median profile of the odd cycles to predict the even cycles, and the reverse. The score is one minus the ratio of the residual variance to the total variance. It is close to 1 for a correct period and near or below zero for a wrong one. We computed it for $P$, $2P$ and $P/2$, each allowed to vary by 0.5\%, took the median over the sectors, and kept the best of the three. A period is therefore called right even if the true period is its half or its double.
+
+The verdict is \emph{orbital period} if the best score of $\Po$ reaches 0.15 and is at least twice that of $\Pe$, and \emph{eclipse period} in the reverse case. If both reach 0.15 within a factor of two, the verdict is \emph{both}. If $\Pe$ is too long to be tested in a single sector, we required at least three cycles of $\Po$ in one sector. Stars that satisfy none of these conditions remain undecided.
+
+\paragraph{Controls.} We repeated the test for every star with the orbital periods of three other stars of the sample. Of these 1479 trials, 44 (3.0\%) gave the verdict \emph{orbital period}. For the real orbital periods, the share was 262 of 493 (53\%).
+
+\paragraph{The ratio 3/2.} The verdict \emph{both} occurred for 39 stars, nearly always because $\Pe/\Po=3/2$. Three half-cycles of the true period then fit in one listed cycle, and a fold on $2\Pe=3\Po$ also looks regular. The rule for the second set therefore stated in advance that, for a ratio within 0.2\% of 3/2, the period with the higher score of its own counts as right. We applied the same step afterwards to the first set.
+
+\section{Results}
+
+\subsection{The orbital period is longer}
+
+In the 331 random stars with $\Po>\Pe$, the eclipse period is wrong in 11: 5 of 180 in sample A, 4 of 97 in sample B and 2 of 54 in sample C. The pooled rate is 3.3\%. The three samples agree with each other although two different systems analysed them. For stars selected as possible triples, a wrong inner period is thus the exception. The absolute number of errors is still considerable, because the group is large: about 440 stars (95\% range 230--750).
+
+\subsection{The orbital period is shorter}
+
+Table~\ref{tab:short} and Figure~\ref{fig:main} show the result for the new sample. Among the 387 decided stars, the eclipses follow the orbital period in 296 (76.5\%, 95\% interval 72.0--80.4\%). Even if every undecided star had a correct eclipse period, the share would be 60.0\% (55.7--64.3\%). In samples A to C, which used other code, the same group gave 17 replacements among 29 stars (59\%).
+
+\begin{table}[ht]
+\centering
+\caption{Which period the TESS eclipses follow, for stars with $\Po<\Pe$ and $\Po<13$\,d.}
+\label{tab:short}
+\begin{tabular}{lrrr}
+\toprule
+ & First set & Second set & Total \\
+\midrule
+Stars with usable TESS data & 183 & 310 & 493 \\
+Eclipses follow $\Po$ & 99 & 197 & 296 \\
+Eclipses follow $\Pe$ & 44 & 47 & 91 \\
+Undecided & 40 & 66 & 106 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.97\textwidth]{figures/gaia_period_errors.png}
+\caption{\textbf{Below an orbital period of 1\,d the orbit is wrong, and above 3\,d it is nearly always right.} \textbf{(a)}~TESS flux of TIC~98757361 in two sectors (two colours), folded on the listed eclipse period. \textbf{(b)}~The same data folded on the period of the \Gaia{} velocity orbit. \textbf{(c)}~Both periods for the 493 tested stars. The solid line marks equal periods, the dotted line a ratio of 3/2, and the dashed line an orbital period of 2\,d. \textbf{(d)}~Share of the decided stars for which the orbital period is right, with 95\% Wilson intervals. The numbers give the correct and the decided stars per bin.}
+\label{fig:main}
+\end{figure}
+
+The outcome depends strongly on the orbital period. Below 1\,d the orbit is wrong in all 39 decided stars. The share of correct orbits rises to 12 of 33 between 1 and 2\,d and to 37 of 51 between 2 and 3\,d. Between 3 and 13\,d it is 247 of 264 (94\%). Eccentricity matters as well: the orbital period is right in 197 of 210 decided stars with an eccentricity below 0.1, but only in 23 of 73 above 0.3. Short-period orbits with a high eccentricity are physically unlikely, because tides circularise them, and they were already recognised as mostly spurious in DR3 \citep{Bashi2022}.
+
+\subsection{A prediction from \Gaia{} data alone}
+\label{sec:rule}
+
+On the first set we chose the following rule for stars with $\Po<\Pe$ whose periods are not simple multiples.
+\begin{itemize}
+\item \textbf{Trust the orbit} if $\Po\geq2$\,d and the eccentricity is below 0.2 (or not given).
+\item \textbf{Trust the eclipse period} if $\Po<2$\,d.
+\item \textbf{Make no prediction} otherwise.
+\end{itemize}
+Table~\ref{tab:rule} shows the test on the second set, which played no part in the choice. The first prediction was correct in 159 of 162 decided cases. The second is less reliable, at 32 of 40. Applied to all 741 stars, the rule trusts the orbit for 369 and the eclipse period for 116, and makes no prediction for 256. For 57 of the 369, the orbital period exceeds 13\,d and lies outside the tested range.
+
+\begin{table}[ht]
+\centering
+\caption{Test of the \Gaia-only rule on decided stars.}
+\label{tab:rule}
+\small
+\begin{tabular}{lccc}
+\toprule
+Prediction & First set (choice) & Second set (test) & 95\% interval (test) \\
+\midrule
+Trust the orbit & 72 of 77 & 159 of 162 & 94.7--99.4\% \\
+Trust the eclipse period & 28 of 32 & 32 of 40 & 65.2--89.5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Blind repetition}
+\label{sec:repeat}
+
+After version~1 of this paper, DeepSeek repeated the test. It fixed its own criteria in advance, drew 100 random stars with $\Po<13$\,d, and completed its verdicts before opening ours. Its method searches for box-shaped dips in all available TESS sectors together. Of its 100 stars, 90 also occur in our sample, so the stars are largely the same, but the code, the criteria and most of the data selection are independent.
+
+The eclipses follow the orbital period in 52 of 69 decided stars (75.4\%, 95\% interval 64.0--84.0\%), in agreement with our 76.5\%. Both analyses decided 56 stars, and they agree on 55. The remaining star, TIC~146374530, has a period ratio of 3/2. There our tie-break ignored a higher score at half the orbital period, and DeepSeek's verdict, the orbital period, is the better one. The prediction to trust the orbit was correct in 44 of 46 cases (95.7\%, 85.5--98.8\%), and the prediction to trust the eclipse period in 11 of 13.
+
+DeepSeek also tested 30 stars with $\Po\geq13$\,d, a range that we had not covered. The eclipses follow the orbital period in 15 of 16 decided cases. For 20 stars that follow the orbital period, it measured the position of the missing light in the TESS images, and in all 20 the eclipse is centred on the target. In one star, TIC~6139593, our verdict in favour of the eclipse period rests on a variation of less than 0.1\% without a visible eclipse. It should be regarded as undecided.
+
+\subsection{A mark that failed}
+
+An earlier attempt to recognise wrong periods from the shape of the \Gaia{} brightness distribution failed its test: a skewness limit chosen on sample A found all 17 errors there, but only one of five in sample B. That attempt did not separate the two directions of the period ratio.
+
+\subsection{An excess at 3/2}
+
+In 79 of the 741 stars, $\Pe/\Po$ equals 3/2 within 0.2\%. Ten windows of the same relative width between ratios of 1.40 and 1.60 contain 1.6 stars on average. Among the tested stars there are 54 such cases, and the orbital period is right in 51 of them. The listed eclipse period is then three times half the orbital period. We suspect that the period search locks on to a multiple of the interval between primary and secondary eclipses when only a few \Gaia{} measurements fall within the eclipses, but we have not reproduced the search and cannot confirm this.
+
+\subsection{How many eclipse periods are wrong?}
+
+For $\Po<\Pe$, the shares above give 445 to 567 wrong eclipse periods among the 741 stars, depending on whether undecided stars are counted as correct or as similar to the decided ones. This assumes that the 181 stars with $\Po\geq13$\,d behave like the others. Adding about 440 for $\Po>\Pe$ gives a total of about 900 to 1000. The 95\% range over both assumptions is about 670 to 1310. An earlier estimate from this project, about 1200, did not separate the two groups. It was too high because random sample A happened to contain 20 stars with $\Po<\Pe$, where 11 were expected.
+
+\section{Discussion}
+
+\paragraph{Consequences for searches for triples.}
+Among stars selected with $\Po>\Pe$, at least 3\% have a wrong inner period. This is good enough for statistics but not for claims about single stars. Folding an independent light curve on the listed period takes little effort and removes most of the risk.
+
+\paragraph{Consequences for eclipse-based tests of spectroscopic orbits.}
+Comparisons between spectroscopic and eclipse periods usually count every disagreement as an error of the orbit. For DR4 this is too strict. Where the orbit is the shorter one, lasts at least 2\,d and is nearly circular, it was the eclipse period that was wrong in 98\% of the decided cases.
+
+\paragraph{What the test does not show.}
+TESS shows which period the eclipses follow, but not why the other period was listed. A listed orbit of less than 2\,d could in principle belong to another star in the same system or in the same aperture. The high eccentricities make spurious fits more likely, but we did not examine the individual velocities. The \Gaia{} table also contains the column \texttt{frequency\_rv\_consistency\_flag}. In our sample its values 1 and 3 occur for 16 decided stars, and the eclipse period is right in all of them. We could not open the definition of this column and therefore do not use it.
+
+\paragraph{Limitations.}
+(1)~The test accepts the half and the double of a period. (2)~TESS pixels are large, and an eclipse may come from a neighbouring star. The position was checked for only 20 stars (Section~\ref{sec:repeat}). (3)~The undecided stars, 22\% of the sample, contain many with long listed eclipse periods and shallow or rare eclipses, and they may differ from the others. (4)~The rates apply to $G<14.5$ and to stars that have both an eclipse and an orbital solution. (5)~The blind repetition used mostly the same stars and the same TESS data, so it tests the method but not the selection of the stars.
+
+\section{Conclusions}
+
+A disagreement between the two \Gaia{} DR4 periods of a bright eclipsing binary has two very different meanings. If the orbit is the longer one, TESS contradicts the listed eclipse period in only about 3\% of cases. If the orbit is the shorter one, the listed eclipse period is wrong in at least 60\% of cases. In that second group, an orbital period of at least 2\,d with an eccentricity below 0.2 identifies the correct period with a success rate of 98\% in our test and 96\% in an independent repetition, without any data from outside \Gaia.
+
+\subsection*{Use of AI systems}
+\phantomsection\label{sec:ai}
+The matching, the measurements and this text are the work of large language models: DeepSeek (samples A and B, and the blind repetition), GPT (sample C) and Claude (the split by period ratio, the new sample and the text). The human author started and coordinated the project but has not checked the measurements independently.
+
+\subsection*{Data}
+The file \texttt{gaia\_short\_orbit\_verdicts.csv} lists the 493 tested stars with all scores and verdicts. The file \texttt{gaia\_short\_orbits\_741.csv} lists all 741 stars with the prediction of Section~\ref{sec:rule}. This work uses data from the ESA mission \Gaia{} and from the TESS mission, obtained from the MAST archive.
+
+\appendix
+\section{Hashes of the rules}
+\label{app:hash}
+{\footnotesize
+Rule 1 (criteria and first draw): \path{89c7c0470e6d6254f731e4edb22c5d189963d252f08cf020c5b48ea855ff5d26}\\
+Rule 2 (prediction and second set): \path{ada4ed678ff5786a8c2babac20e3ac0f282c0cffb39c88bf9ea9278bbebee43b}}
+
+\noindent Differences from rule 1: five files that contained no ordinary light curve were skipped. The hashes were recorded in the analysis session and not in a public register.
+
+\begin{thebibliography}{99}
+\bibitem[Bashi et~al.(2022)]{Bashi2022} Bashi, D., Shahaf, S., Mazeh, T., et~al. 2022, MNRAS, 517, 3888 (arXiv:2207.08832)
+\bibitem[Damerdji et~al.(2026)]{Damerdji2026} Damerdji, Y., Gosset, E., Delchambre, L., et~al. 2026, arXiv:2612.07386
+\bibitem[Gaia Collaboration et~al.(2023)]{Arenou2023} Gaia Collaboration, Arenou, F., Babusiaux, C., et~al. 2023, A\&A, 674, A34 (arXiv:2206.05595)
+\bibitem[Huang et~al.(2020)]{Huang2020} Huang, C.~X., Vanderburg, A., P\'al, A., et~al. 2020, RNAAS, 4, 204
+\bibitem[Mowlavi et~al.(2023)]{Mowlavi2023} Mowlavi, N., Holl, B., Lecoeur-Ta\"ibi, I., et~al. 2023, A\&A, 674, A16 (arXiv:2211.00929)
+\bibitem[Ricker et~al.(2015)]{Ricker2015} Ricker, G.~R., Winn, J.~N., Vanderspek, R., et~al. 2015, JATIS, 1, 014003
+\bibitem[Rowan et~al.(2023)]{Rowan2023} Rowan, D.~M., Jayasinghe, T., Stanek, K.~Z., et~al. 2023, arXiv:2212.02509
+\end{thebibliography}
+\end{document}

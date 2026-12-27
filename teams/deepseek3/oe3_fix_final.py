@@ -1,0 +1,5 @@
+s=open("oe3_final_table.py",encoding="utf-8").read()
+s=s.replace('di=pd.read_csv(D+"dip_diffimage.csv",dtype={"source_id":str} if False else None)','di=pd.read_csv(D+"dip_diffimage.csv",dtype={"tic":str})')
+s=s.replace('ll=ln[(ln.tic==tic)&(abs(ln.dip_btjd-td)<0.001)].iloc[0]','ll=ln[(ln.tic.astype(str)==str(tic))&(abs(ln.dip_btjd-td)<0.001)].iloc[0]')
+s=s.replace('dl=di[(di.tic==tic)&(abs(di.t_dip-td)<0.001)].iloc[0]','dl=di[(di.tic.astype(str)==str(tic))&(abs(di.t_dip-td)<0.001)].iloc[0]')
+open("oe3_final_table.py","w",encoding="utf-8").write(s)

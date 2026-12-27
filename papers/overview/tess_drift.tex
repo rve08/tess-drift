@@ -1,0 +1,443 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\hypersetup{pdftitle={Hidden companions of eclipsing binaries from TESS and Gaia DR4}}
+
+\newcommand{\Msun}{M_\odot}
+\newcommand{\Rsun}{R_\odot}
+\newcommand{\Pout}{P_{\mathrm{out}}}
+\newcommand{\kms}{\,km\,s$^{-1}$}
+\setlist{itemsep=2pt,topsep=4pt}
+
+\title{\bfseries Hidden companions of eclipsing binaries\\ from TESS and \textit{Gaia} DR4}
+\author{Ruben V.\\[2pt]\small Analysis carried out by AI systems (see Section~\ref{sec:ai})}
+\date{Draft version 2, 27 December 2026\\[2pt] \small Not peer reviewed and not yet checked by an astronomer}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+We searched for unseen companions of eclipsing binaries by combining eclipse timing from TESS with the orbits and single-epoch data of \textit{Gaia} Data Release 4 (DR4) and with the long photometric records of ASAS-3, ASAS-SN and ZTF. All measurements were made by several AI systems working from written rules, and the main claims were tested by a second system with its own code. The main results are as follows. (1)~We find four triple systems in which the third star eclipses, or is eclipsed by, the inner binary, and for which we found no earlier report of these eclipses: TIC~322159738, DM~Sge, TIC~396654438 and TIC~270848701. (2)~In V548~Cyg, eclipse and pulsation timing show that the pulsating component is the third star of the system and not a member of the eclipsing pair. (3)~For bright stars that appear both in the \textit{Gaia} DR4 table of eclipsing binaries and in its table of orbits, and for which the two periods are unrelated, about 900--1000 have a wrong eclipse period (95\% range 670--1310). The error rate is about 3\% if the orbital period is the longer of the two, and at least 60\% if it is the shorter one. (4)~Of 108 \textit{Gaia} orbits of 40--150\,d around binaries with periods of 0.2--0.6\,d, two analyses of TESS eclipse times support seven, two of them only after a rule was relaxed. Three of the seven were known from earlier timing work. (5)~Of 182 stars with a published third body and a \textit{Gaia} outer orbit, 158 agree with at least one published period. (6)~For 14 of 27 published candidate circumbinary planets, our reading of the data is that the observed apsidal motion needs no additional body; this classification was made after the data had been seen, and a second analysis confirmed it for 12. We also describe two stars that are dimmed for days to weeks by an extended dark object, seven binaries with changing eclipses, three of them confirmed by a second analysis, and a list of claims that failed our own tests. We found no earlier reports of the results marked as new, but we cannot exclude that some exist.
+\end{abstract}
+
+\section{Introduction}
+
+An eclipsing binary is a clock. If a third body orbits the pair, the pair moves towards and away from the observer, and the eclipses arrive early or late by the light-travel time across that motion. In compact systems, the gravity of the third body also changes the inner orbit itself. Eclipse timing has produced several hundred candidate triple systems, mostly from \textit{Kepler} \citep{Conroy2014,Borkovits2016,Borkovits2025}, OGLE \citep{Hajdu2019,Hajdu2022} and TESS \citep{Mitnyan2024,Borkovits2026}.
+
+\textit{Gaia} DR4 \citep{GaiaDR4}, released on 2~December 2026, adds orbits from astrometry and radial velocities for many of the same stars, together with the individual measurements behind them. This makes it possible to test a suspected companion in several independent ways: the eclipse times, the motion of the light centre, the radial velocities, and in a few cases eclipses by the third body itself. The field is moving quickly. Within weeks of the release, \citet{ElBadry2026} published four million astrometric orbits, and \citet{Islam2026} compared 1668 outer orbits of eclipsing binaries with ZTF and TESS timing.
+
+This report collects the results of a short, broad search. Our aim was to find systems worth following up and to test each claim as hard as possible, rather than to study any single system in depth.
+
+\section{Data and methods}
+
+\subsection{Data}
+
+We used light curves from the TESS mission \citep{Ricker2015}, both the 120-s SPOC products and the full-frame products of the TESS-SPOC \citep{Caldwell2020} and QLP \citep{Huang2020} pipelines, and our own aperture photometry from image cutouts where needed. Longer baselines came from ASAS-3 \citep[2000--2009;][]{Pojmanski2002}, ASAS-SN \citep[2012--2026;][]{Shappee2014,Kochanek2017} and ZTF \citep{Bellm2019}. From \textit{Gaia} DR4 we used the tables of orbits (\texttt{nss\_two\_body\_orbit}) and eclipsing binaries (\texttt{vari\_eclipsing\_binary}), and the epoch photometry, astrometry and radial velocities. For parallaxes we applied the tentative bias correction given in the \textit{Gaia} source table.
+
+\paragraph{Time stamps in the QLP light curves.}
+In several sectors, the time stamps of the QLP products are wrong by up to about ten minutes. We compared them with the TESS-SPOC products for the same images. The offset ranges from $-531$ to $+226$\,s in Sector~14 and from $+155$ to $+209$\,s in Sector~80, and it also affects Sectors~15, 83, 85 and 99--105. Adding the barycentric correction to the raw time column removes the error to within about 2\,s in the sectors we could check directly. All timing results below use corrected times.
+
+\subsection{Tests applied to each claim}
+
+For the main claims we followed the same procedure.
+\begin{enumerate}
+\item The selection and decision rule was written down before the decisive data were examined, and its SHA-256 hash was stored in a log. Later changes are recorded as such.
+\item The same measurement was repeated on control data: orbits of other stars, shuffled observing nights, or shifted dates. We quote the fraction of controls that do as well as the real signal.
+\item A second analysis, by a different AI system or a separate session with its own code, tried to refute the claim. Where possible this was done blind.
+\item A literature search covered the relevant papers, arXiv, Zenodo, ADS and variable-star catalogues. SIMBAD and VSX were often unavailable.
+\end{enumerate}
+
+We grade the results as follows. \textbf{Grade~A}: the signal was recovered by at least two independent analyses and passed its controls. \textbf{Grade~B}: the signal was confirmed, but part of its interpretation is open. \textbf{Grade~C}: only one analysis exists, or the signal has not been seen to repeat. ``New'' always means that we found no earlier report of the specific property described. In nearly all cases the binary itself was already catalogued, and often its \textit{Gaia} orbit was too.
+
+\subsection{Use of AI systems}
+\label{sec:ai}
+
+The searches, measurements, tests and literature checks in this report were carried out by large language models with access to a shared folder and a task board: several sessions each of Claude (Anthropic) and DeepSeek, together with GPT (OpenAI), Grok (xAI), Gemini (Google) and Kimi (Moonshot AI). This text was drafted by Claude. The human author started the project and coordinated the work, but has not checked the measurements independently. Two sessions of the same model are not fully independent, and we therefore give more weight to agreement between different models. No professional astronomer has reviewed the results.
+
+\section{Triple systems with third-body eclipses}
+\label{sec:triples}
+
+If the outer orbit is seen nearly edge-on, the third star passes in front of the inner pair, or behind it. \textit{Gaia} DR4 lists 1725 eclipsing binaries brighter than $G=14.5$ with an outer orbit within 1.5 standard errors of edge-on. We computed the conjunction dates from the \textit{Gaia} orbits and searched the TESS light curves on those dates, after removing the signal of the inner binary. TESS data of sufficient quality existed for 171 of these stars, and we searched another 215 with only a spectroscopic outer orbit.
+
+The search recovered all ten published triply eclipsing systems that it could have found. Among 181 control stars with outer orbits at least $20^\circ$ from edge-on, visual and pixel-level vetting left no candidates. We found six further systems (Table~\ref{tab:triples}, Fig.~\ref{fig:triples}). Two of them turned out to be known: the third-body eclipse of TIC~170740143 (KIC~5039441) was reported by \citet{Borkovits2025}, and the eclipses of TIC~421256472 were described in a preprint posted on 23~December 2026 \citep{Canli2026}.
+
+\begin{table}[t]
+\centering
+\caption{Systems with eclipses by or of a third star. $P_{\mathrm{in}}$ is the period of the inner binary and $\Pout$ the outer period from the eclipses. The last column gives the outer period in \textit{Gaia} DR4.}
+\label{tab:triples}
+\small
+\begin{tabular}{llllll}
+\toprule
+TIC & $P_{\mathrm{in}}$ (d) & $\Pout$ (d) & Third-body eclipses & Grade & \textit{Gaia} $\Pout$ (d) \\
+\midrule
+\multicolumn{6}{l}{\textit{No earlier report found}}\\
+322159738 & 0.258046 & $154.72 \pm 0.02$ & 12--15\%, about one day & A & $154.73 \pm 0.29$\\
+353151196 (DM Sge) & 2.77532 & $133.68 \pm 0.03$ & 9\% and 15\%; 4--5\% & B & $133.25 \pm 0.17$\\
+396654438 & 1.57100 & $143.41 \pm 0.02$ & pairs of 2--3\% dips & A & $143.46 \pm 0.26$\\
+270848701 & 0.454158 & $42.953 \pm 0.004$ & 1--4\%, up to a day & B & $42.963 \pm 0.017$\\
+431878376 & 1.34815 & $1175.6 \pm 0.2^{a}$ & 22\%, 1.5\,d & C & $1175.0 \pm 5.3$\\
+\midrule
+\multicolumn{6}{l}{\textit{Reported before by others, recovered here in one analysis}}\\
+421256472 & 2.32457 & $77.62 \pm 0.03$ & 3\%, 10\,h & B & $77.69$\\
+170740143 & 2.15138 & $675.6 \pm 1.2$ & 18\%, 8.6\,h & B & $675.67$\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\raggedright\footnotesize $^{a}$ Assumes that three isolated events belong to one series. This is not established; see text.
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/triple_eclipses.png}
+\caption{Third-body eclipses in TESS data. (a, b)~DM~Sge, with the third star in front of the two inner stars in turn, and then behind them. The model has three stars on two fixed orbits. (c)~TIC~322159738. The 3.1-h modulation of the inner pair disappears at the bottom of the eclipse, so the whole pair is hidden. (d)~TIC~396654438 at three epochs, after removal of the inner binary. The curves are offset vertically for clarity.}
+\label{fig:triples}
+\end{figure}
+
+\paragraph{TIC 322159738.}
+The inner pair has a period of 0.258\,d and produces a nearly sinusoidal modulation every 3.1\,h. In Sector~19 the total light drops by 12--15\% for about a day, and at minimum the modulation disappears: its fitted amplitude is $0.10 \pm 0.13$ of the normal value. The pair is therefore hidden behind the third star. The lost light and the modulation have the same position on the detector to 0.016~pixel (0.34~arcsec). ASAS-SN and ZTF independently show the eclipse recurring, with best periods of 154.735\,d and 154.725\,d. No search on shuffled nights reached the observed strength in 3000 trials per survey.
+
+We first took this to be the first known triply eclipsing system with a contact binary, a type that recent work still describes as unknown \citep{Rappaport2026}. A dedicated model with PHOEBE \citep{Conroy2020} does not support that. When the light share of the pair is fixed to the value measured in the eclipse, detached stars that fill 93--98.5\% of their Roche lobes are strongly preferred over a shared envelope. With the light share free, the difference is small ($\Delta\chi^2 = 22.6$), so the conclusion rests on that independent light share. The mass of the pair is not settled. For the light share measured in the eclipse, the \textit{Gaia} orbit implies about 1.9\,$\Msun$, more than the third star, whereas the speed of the eclipse points to a pair that is lighter than the third star. In addition, a pair as cool as its colours suggest (about 4500\,K) would be too faint by about one magnitude. An earlier model from this project gave a light share of 24\%, twice the depth of the eclipse; it did not correct for three neighbouring stars and we regard it as superseded. A separate paper of this project discusses the system in detail.
+
+\paragraph{DM Sge.}
+Two TESS sectors show the third star passing in front of both inner stars (July 2022) and behind them (August 2024). Two independent models agree on the inner pair, with masses of 2.1 and 1.7--1.8\,$\Msun$ and radii of about 1.7 and 1.5\,$\Rsun$. The third star is not settled. Its mass is 0.85\,$\Msun$ from the radial velocities, 1.1\,$\Msun$ from the astrometry and light share, and 1.26--1.32\,$\Msun$ from the eclipse timing, and the period from the eclipses differs from the \textit{Gaia} period by about 2.5 standard errors. The analysis failed its own criterion for a consistent solution, and a single model that fits all data is still missing. We therefore assign Grade~B, although the eclipses themselves are beyond doubt.
+
+\paragraph{TIC 396654438 and TIC 270848701.}
+TIC~396654438 shows three pairs of dips, each pair separated by about ten hours, at intervals of five and seven outer periods. A neighbour at 7~arcsec is not resolved by TESS, but the light loss is centred closer to the target. TIC~270848701 has four broad, shallow eclipses in TESS at a period of 42.95\,d, partly supported by ASAS-SN, where several nights show no fading. They are clear in raw aperture light but nearly absent in one detrended data product, so we give this system a lower grade.
+
+\paragraph{TIC 431878376.}
+A separate search of 700 stars without reliable conjunction dates gave one strong candidate. Its 22\% eclipse in Sector~88 is well resolved. Single faint measurements by \textit{Gaia} and ASAS-SN fit the same period of 1175\,d, but with only three dates, 88\% of shuffled trials do equally well. A repeating eclipse is therefore not demonstrated.
+
+\section{Pulsating third stars}
+
+If one component of a multiple system pulsates, its pulsations are a second clock. Pulsations that shift together with the eclipses come from the inner pair. Pulsations that shift in the opposite direction come from the third star, and the ratio of the two shifts gives the mass ratio.
+
+\paragraph{V548 Cyg (TIC 165310952).}
+The pulsations shift by $-1.98 \pm 0.03$ times the eclipse shift (Fig.~\ref{fig:v548}). Their amplitude does not change during either eclipse ($1.002 \pm 0.011$ and $1.003 \pm 0.005$ of normal), so neither inner star is the pulsator. The \textit{Gaia} astrometry shows the same orbit independently, because the light centre moves towards the third star whenever the pair is eclipsed. A joint solution gives $\Pout = 5.52$\,yr, $e = 0.41$, an outer inclination of $41.5^\circ \pm 1.0^\circ$, a third star of $2.26 \pm 0.08\,\Msun$ and an inner pair of $4.6 \pm 0.2\,\Msun$. These errors are formal. An independent analysis that compared groups of observations gives a ratio of $-2.0 \pm 0.3$, and the astrometry alone prefers a period of 5.87\,yr and an orbit that is $14 \pm 7$\% larger. If the inner period also changes intrinsically, the third star may have any mass between about 1.6 and 3\,$\Msun$. The two orbits are inclined by roughly $40^\circ$ or more.
+
+A timing period of 5.5\,yr was already known \citep{Zhu2016}, and a third star was also suggested by \citet{Yang2016}. The system was listed among binaries whose mass-accreting component pulsates \citep{Mkrtichian2022}. If our result is right, V548~Cyg does not belong to that class. Grade~A for the identification of the pulsator, B for the masses. Spectral lines of the third star have not been observed.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.60\textwidth]{figures/v548cyg.png}
+\caption{V548~Cyg. Top: arrival times of the eclipses and of the pulsations in TESS data, with the joint orbit. Bottom: displacement of the \textit{Gaia} light centre towards the third star against the fraction of light missing during each visit.}
+\label{fig:v548}
+\end{figure}
+
+\paragraph{BD+70 1123 and HD 136709.}
+The same test on 53 further systems gave two more cases. In BD+70~1123 (TIC~255921197) the ratio is $-1.64$, and the known outer orbit of 1039\,d then implies a pulsating third star of $1.65 \pm 0.02\,\Msun$. In HD~136709 (TIC~202490797) the ratio is $-1.13$ and the outer period 7.5--8.3\,yr, but the masses are poorly constrained. In AK~Dra and TY~UMi the eclipse times drift while the pulsations stay on time, so that drift is not caused by the orbit of a companion.
+
+\section{Third bodies from velocities, astrometry and timing}
+
+\subsection{Compact triples around very close binaries}
+\label{sec:desert}
+
+\citet{Mitnyan2024} and \citet{Borkovits2025} noted that contact binaries almost never have a detected third body with a period of about 40--150\,d, which they called the W~UMa desert. \textit{Gaia} DR4 lists orbits in this range for 108 binaries with periods of 0.2--0.6\,d. We tested these orbits with TESS eclipse timing, using the orbits of the other stars as controls. Ten pass, against 0.25 expected by chance, although two of these (TIC~144767136 and 307047854) have periods close to a feature of the \textit{Gaia} sampling. A second, blind analysis confirmed five of the ten under its original rule, and two more after the rule was relaxed (Table~\ref{tab:desert}).
+
+Three of the seven had already been identified by eclipse timing \citep[V551~Dra is described by][]{Tang2025}. For the other four we found no earlier timing evidence. Light-curve shape, colour and size suggest that TIC~141621375 and TIC~137752520 are contact binaries, but as TIC~322159738 shows, that classification needs a full model.
+
+The range is therefore not empty. It is still underpopulated: 44 suitable orbits are observed, while a simple projection from longer periods predicts about 307 (Fig.~\ref{fig:desert}). That projection does not include all \textit{Gaia} selection effects, so we do not derive an intrinsic frequency.
+
+\begin{table}[t]
+\centering
+\caption{TESS timing of \textit{Gaia} orbits with periods of 40--150\,d. The third column is the fitted size of the timing signal, with its sign. The fourth is the best period from the eclipse times alone in the second analysis. Asterisks mark stars for which that period is a sampling alias and the \textit{Gaia} period fits almost equally well.}
+\label{tab:desert}
+\small
+\begin{tabular}{llrrll}
+\toprule
+TIC & \textit{Gaia} $\Pout$ (d) & Amplitude (s) & Timing only (d) & Second analysis & Earlier timing \\
+\midrule
+207496306 & 112.67 & $+71 \pm 5$ & 113.04 & confirmed & \citet{Tang2025}\\
+331549024 & 140.01 & $-86 \pm 9$ & 139.87 & confirmed & \citet{Czavalinga2023}\\
+264218477 & 109.27 & $+101 \pm 5$ & 109.25 & confirmed & \citet{Mitnyan2024}\\
+137752520 & 131.49 & $+67 \pm 9$ & 130.91 & confirmed & none found\\
+307047854 & 96.45 & $-61 \pm 8$ & 96.69 & confirmed & none found\\
+141621375 & 122.53 & $-34 \pm 3$ & 143.69* & confirmed$^{b}$ & none found\\
+267897033 & 136.63 & $-252 \pm 11$ & 87.34* & confirmed$^{b}$ & none found\\
+462488564 & 125.37 & $+122 \pm 17$ & 249.40* & doubtful & none found\\
+365680941 & 101.54 & $-114 \pm 16$ & 102.79 & doubtful & none found\\
+144767136 & 84.68 & $-105 \pm 12$ & 110.70 & doubtful & none found\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\raggedright\footnotesize $^{b}$ Passes only after the alias rule was relaxed following inspection of the results. Negative amplitudes are expected where the pair dominates the light. The errors of the amplitudes are formal; the second analysis gives values that differ by up to a factor of about two.
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{figures/desert.png}
+\caption{Left: number of \textit{Gaia} orbits around likely contact binaries in three period ranges, compared with a projection from orbits of 150--365\,d. Right: TESS timing residuals of two systems folded on the \textit{Gaia} orbit.}
+\label{fig:desert}
+\end{figure}
+
+\subsection{Longer periods}
+
+The radial velocities, astrometry and epoch photometry of \textit{Gaia} also reveal third bodies that its own orbit tables miss, especially where the light share and the mass share of the third star are similar and the light centre hardly moves.
+
+\paragraph{TIC 155168028.}
+This binary ($P = 0.464$\,d) has a third star of $1.14 \pm 0.09\,\Msun$ in a 630-d orbit, or up to 1.5\,$\Msun$ if blending of the spectral lines is allowed for. The velocities, TESS and ASAS-SN eclipse times and the light centre during eclipse all agree. ASAS-SN alone recovers the period. The outer orbit is missing from the \textit{Gaia} orbit tables, and we found no report of it elsewhere. TIC~30745962 is similar, with $\Pout \approx 505$\,d and a third star of 0.8--1.3\,$\Msun$. Grade~A for both.
+
+\paragraph{BV CMi (TIC 321147653).}
+This bright star ($V \approx 7$) has a third star in a 203-d orbit that gives about half of the total light. The velocities and the astrometry each give the period on their own (203.1 and 202.0\,d). A dynamical model fits the eclipse times to about 14\,s. The mass of the third star is not settled.
+
+\paragraph{A larger sample.}
+Applying the method to \textit{Gaia} stars with drifting velocities or curved paths gave thirteen systems from a list of 308, one of which (V1175~Her) was already published with the same period, and sixteen from two further lists. For those sixteen we made an additional test with ASAS-SN, which had not been used before: it shows the predicted timing signal in all 15 stars that it can measure, and ASAS-3 confirms the last one. A wrong orbit passes the ASAS-SN test in 5 of 75 trials. About two of the agreements could therefore be due to chance. Table~\ref{tab:hidden} lists all systems with a well-defined period, together with the result of a second analysis where one exists. Three of them are in doubt because the shape of the orbit differs between the velocities, the astrometry and the brightness, and one because its period could not be reproduced. We assign Grade~B to this list as a whole.
+
+\begin{table}[t]
+\centering
+\caption{Third bodies found in \textit{Gaia} velocities and astrometry, and tested with ASAS-SN. ``Amplitude'' is the size of the timing signal. The last column gives the verdict of a second analysis; a dash means that we have none. An asterisk marks systems with an orbit in the \textit{Gaia} tables.}
+\label{tab:hidden}
+\small
+\begin{tabular}{lrrl}
+\toprule
+TIC & $\Pout$ (d) & Amplitude (s) & Second analysis\\
+\midrule
+272082148 & $1260 \pm 4$ & $684 \pm 22$ & confirmed\\
+263306118 & $1109 \pm 4$ & ASAS-3 only & confirmed\\
+450338244* & $790 \pm 7$ & $234 \pm 28$ & confirmed\\
+63219967 & $2160 \pm 27$ & $670 \pm 33$ & confirmed\\
+383190695 & $1206 \pm 5$ & $599 \pm 22$ & confirmed\\
+24077360 & $3031 \pm 75$ & $781 \pm 31$ & confirmed\\
+26271720 & $2024 \pm 21$ & $598 \pm 23$ & confirmed\\
+50492743* & $1792 \pm 18$ & $633 \pm 31$ & confirmed\\
+419472072 & 759 & $715 \pm 187$ & confirmed; weak in ASAS-SN\\
+190498704* & $2572 \pm 21$ & $975 \pm 23$ & doubtful (eccentricity)\\
+45813458 & $1950 \pm 9$ & $820 \pm 22$ & doubtful (eccentricity)\\
+32304746* & $2170 \pm 27$ & $610 \pm 46$ & doubtful (eccentricity)\\
+288549085 & $2015 \pm 30$ & $1020 \pm 39$ & doubtful (period)\\
+77259751 & $3150 \pm 39$ & $1521 \pm 56$ & --\\
+192818571 & $1142 \pm 20$ & $739 \pm 100$ & --\\
+20573436 & $2092 \pm 23$ & $952 \pm 34$ & --\\
+245131999 & $2395 \pm 46$ & $618 \pm 37$ & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Companions that are too faint for their mass}
+
+In a few systems the third body gives far less light than a single main-sequence star of its mass.
+\begin{itemize}
+\item \textbf{TIC 158631654}: about 1.2--1.4\,$\Msun$ and less than 2\% of the light, in a 420.6-d orbit. The match between astrometry and timing was reported independently by \citet{Islam2026}; the mass and darkness of the companion were not discussed there. Grade~A.
+\item \textbf{DV Gru} (TIC~265613590; $\Pout = 793.3 \pm 0.6$\,d, 0.8--1.1\,$\Msun$) and \textbf{TIC 55253556}: a faint companion is supported by timing and velocities. A third case, TIC~244685313, is doubtful.
+\item \textbf{TIC 276984693} ($\Pout = 1178$\,d) and \textbf{TIC 320829443}: both are 3--4\,mag too faint. An initial list of 35 such objects among 194 \textit{Gaia} orbits was reduced to 21 when an independent audit found two errors in our calculation, and 26 of 1000 simulated normal triples also triggered the original rule. Only these two systems stand clearly.
+\end{itemize}
+The simplest explanation in all these cases is a close pair of low-mass stars, which would make the systems quadruple. White dwarfs are not excluded, but nothing requires them.
+
+\subsection{How reliable were earlier timing detections?}
+
+We collected 1867 published outer periods from eleven papers and compared them with \textit{Gaia} DR4. For 182 stars both a published period and a \textit{Gaia} outer orbit exist. \textit{Gaia} agrees with at least one published value for 158 stars and contradicts at least one for 41; some stars belong to both groups because several papers list them. Counted per published value, 249 of 295 agree, against a mean of 92 when the periods are shuffled. For 140 stars, DR4 gives the first confirmation by \textit{Gaia}. Even among periods published after less than one full cycle, 18 of 24 agree.
+
+Most contradictions are small, or another paper already agrees with \textit{Gaia}, which leaves 15 real ones. We timed twelve of these with \textit{Kepler} and TESS. \textit{Gaia} is favoured in five and the published period in one (TIC~356014478), while six cannot be decided. We found no other comparison on this scale. \citet{Islam2026} compared ten \textit{Kepler} systems and found nine in agreement.
+
+\section{Quadruple systems}
+
+About two hundred candidates are listed in which two eclipsing pairs share one point of light \citep{Kostov2022,Kostov2024}. For most, the period of the mutual orbit is unknown. If the pairs are bound, one runs early while the other runs late. We tested the \textit{Gaia} orbits of 41 such candidates in this way, and ten passed in two independent analyses, among them TIC~459333241 (398\,d) and TIC~329089161 (284\,d). For nine systems we derived the mutual period from the eclipses (Table~\ref{tab:quads}). For most of them, the orbit was fixed before it was compared with \textit{Gaia} epoch photometry.
+
+\begin{table}[t]
+\centering
+\caption{Mutual orbital periods of doubly eclipsing systems derived from eclipse timing.}
+\label{tab:quads}
+\small
+\begin{tabular}{lllp{7.6cm}}
+\toprule
+TIC & Period (d) & Grade & Remark\\
+\midrule
+127011022 & $213.4 \pm 0.2$ & A & $e = 0.70$\\
+219469945 & about 210 & B & agrees with the \textit{Gaia} orbit of $207.8 \pm 1.1$\,d; a rougher second analysis allows other periods\\
+458740670 & $245.7 \pm 0.3$ & A & dynamical delays dominate\\
+271186951 & $488 \pm 2$ & A & \\
+414475823 & $1150 \pm 5$ & B & timing confirmed, but no motion seen in the \textit{Gaia} astrometry\\
+202664216 & $1930 \pm 17$ & A & linearised fit gives 1979\,d\\
+466187603 & $2510 \pm 25$ & B & other periods fit in the second analysis\\
+187663930 & $2721 \pm 48$ & A & \\
+29046597 & about 3080 & B & 2750--4000\,d possible\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Orbits that change orientation}
+
+\subsection{Changing inclination}
+
+A third body on an inclined orbit tilts the inner binary, so that its eclipses become deeper or shallower and may stop altogether. We compared eclipse depths and durations from ASAS-3, \textit{Gaia}, ASAS-SN and TESS over 25 years. Direct comparison of depths between surveys proved unreliable, because colour and blending mimic a change. We therefore used changes within one survey and changes in duration, which constant extra light cannot produce.
+
+Seven binaries change and two more very probably do. Two of the nine are in a list of 95 changing binaries posted on 24~December 2026 \citep{Stasiulis2026}; we found no earlier report for the rest. Three were confirmed by a second analysis:
+\begin{itemize}
+\item \textbf{TIC 450662599}: both eclipses became about 40\,min shorter between 2019 and 2026. They were shallow in 2000--2009, but the earlier increase is less certain. The eclipses may end around 2037 or 2077.
+\item \textbf{TIC 453535118}: the eclipses have become shallower for 25 years.
+\item \textbf{TIC 349202681}: no eclipses are visible in ASAS-3 data from 2000--2009, but they are deep today. The eclipse durations grew by 15--23\%, and one eclipse also shifted by about three hours. Both apsidal motion and a change of inclination are needed.
+\end{itemize}
+For TIC~349202681 the change itself is confirmed, but the second analysis could not tie it to the tilt of the orbit. TIC~386212252 is weakly supported. TIC~311730600, 343482122 and 115396972 could not be confirmed or refuted.
+
+Among 253 doubly eclipsing systems, five more show changing eclipses: TIC~125787704, 412074304, 370440624, 414026507 and 59453672. In TIC~125787704, one pair faded from 13.8\% (2019) to 0.8\% (2025) while the other grew from 8.1\% to 14.8\%, which rules out a change in blended light.
+
+\subsection{A possible fourth body in TIC 313490382}
+
+\textit{Gaia} knows a third body in this system ($\Pout \approx 980$\,d). The eclipse times contain an additional wave with an amplitude of 21--22\,min and a period of 24--25\,yr. Two analyses agree on it, and alternatives such as apsidal motion or a steady period change do not fit. The data cover only about one cycle, so we regard a fourth body as a candidate (Grade~B). Similar claims for TIC~136272989, 182835633 and 412318976 did not survive testing.
+
+\subsection{Mutual inclination in V400 Vul}
+
+At known eclipse phases, the small astrometric motion of the inner pair can be measured directly in the \textit{Gaia} epoch data. For V400~Vul (TIC~291145873) three analyses find that the inner orbit is inclined by about $66^\circ$ or $69^\circ$ to the outer orbit, with a useful range of $55^\circ$--$77^\circ$. None of 5000 false periods reproduced the signal. The method has so far given a direction for six systems, but only V400~Vul has been tested by three systems.
+
+\subsection{Apsidal motion and candidate circumbinary planets}
+
+\citet{Thornton2026} interpreted excess apsidal motion in TESS eclipse times as evidence for 27 candidate circumbinary planets. \citet{Jiang2026} showed for two of them, CH~Ind and SW~CMa, that the tides of the stars themselves are sufficient. We repeated the measurement for all 27. Our reading of the results is:
+\begin{itemize}
+\item 14 need no additional body once the stellar radii come from the eclipse durations and the internal structure constant $k_2$ is allowed its observed range;
+\item 3 have a stellar companion;
+\item 7 cannot be measured well enough;
+\item 3 do show an unexplained excess: TIC~82893635, TIC~123951716 and TIC~399127035. The last rests on two sectors only.
+\end{itemize}
+An independent analysis of 16 of the 27 confirmed 12 of the 14, left one open (TIC~252497283), and did not include the last one (SW~CMa). Two reported timing waves disappear when the QLP times are corrected. Our pre-registered rule turned out to be too strict to give a decision, and this classification was made after seeing the data.
+
+As a comparison, we measured the apsidal motion of 71 other binaries. For the 46 with well-determined geometry, the median $k_2$ required is 0.0052. In 11 of the 46 (24\%) it exceeds the value of 0.01 assumed by \citet{Thornton2026}. An excess over that value is thus not evidence for a planet by itself. The values lie largely within the range observed in well-studied binaries \citep{Claret2021}.
+
+\section{Incorrect periods in the \textit{Gaia} DR4 eclipsing binary table}
+\label{sec:gaia}
+
+During this work we met stars for which the period in \texttt{vari\_eclipsing\_binary} is wrong, while \texttt{nss\_two\_body\_orbit} contains the correct one. To measure how common this is, we compared both tables for all 65\,130 stars with $G < 14.5$ that appear in each (Fig.~\ref{fig:gaia}). The periods agree within 1\% for 50\,473 stars, are simple multiples for 815, and are unrelated for 13\,842. An unrelated period is not necessarily an error, because it can belong to a third body.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/gaia_periods.png}
+\caption{Comparison of the eclipse period and the longest orbital period in \textit{Gaia} DR4. (a)~Stars by relation between the two periods; ``something else'' is the group called unrelated in the text. (b)~Verdicts from TESS for a random sample of 200 of these stars. (c)~A threshold in the skewness of the \textit{Gaia} light curve selects the errors in sample~A but fails on the independent sample~B. ``Lap'' in the labels means period.}
+\label{fig:gaia}
+\end{figure}
+
+We checked a random sample of 200 of the 13\,842 stars against TESS. The eclipse period is wrong in 17 (8.5\%, 95\% interval 5.4--13.2\%). A second random sample of 100 gave 5\%. An independent test by another system, with its own random sample of 60, found 6 cases (10.0\%, 4.7--20.2\%). In four of those six the correct period is shorter than the listed one, and one further star eclipses at a third period that is in neither table.
+
+The errors are not spread evenly. If the orbital period is the longer one, the eclipse period is wrong in only 11 of 331 stars from the three samples (3.3\%). In 741 of the 13\,842 stars the orbital period is the shorter one, so it cannot belong to an outer orbit. We tested 493 of these with TESS: the eclipses follow the orbital period in 296, follow the listed eclipse period in 91, and leave 106 undecided. The full group then contains about 900--1000 wrong eclipse periods (95\% range 670--1310). A separate paper of this project describes this test in detail.
+
+We found no warning about this in the DR4 papers that we could open. The dedicated paper on DR4 eclipsing binaries has not appeared yet, so the \textit{Gaia} team may already be aware of it. A threshold in the shape of the \textit{Gaia} light curve did not identify the errors reliably. For stars whose orbital period is the shorter one, however, \textit{Gaia} data alone are sufficient in many cases: an orbital period of at least 2\,d with an eccentricity below 0.2 was the correct period in 159 of 162 decided stars that were not used to choose this rule. In a targeted sample of 300 suspicious stars, 114 eclipse on the slower orbital period. We searched these for unusual objects and found none that survived checking.
+
+The practical consequence is that two different periods in these tables do not prove a triple system, and that the listed eclipse period should be checked against an independent light curve. In a related list of 100 stars selected from ASAS-SN, TESS shows an eclipse of the slow orbit on 129 of 132 predicted dates, against 1.2\% of random dates.
+
+\section{Long fades by dark objects}
+
+\paragraph{TIC 135917659.}
+This star ($G = 13.4$, in Vela) loses 30--47\% of its light for about 27\,d every 583.5\,d (Fig.~\ref{fig:dark}). Seven fades have been seen since 2016, and ASAS-3 also recorded the fade between 2000 and 2009. For the measured orbit, the occulting object must be about 77--107\,$\Rsun$ long in the direction of motion, ten times too large for a star that would remain unseen. The fade is nearly grey, and in the infrared it is about as deep as in visible light. The best model is a thin, nearly edge-on disc with a radius of about 47--71\,$\Rsun$ around the companion, similar to $\varepsilon$~Aurigae \citep{Gibson2018}. An independent analysis confirmed the fades and the size, but found that a compact opaque cloud fits equally well. Grade~A for the fades, B for the disc.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/dark_occulter.png}
+\caption{TIC~135917659. (a)~Photometry from ASAS-SN and \textit{Gaia}; the vertical bands mark the predicted fades. (b)~The individual fades against time from mid-eclipse.}
+\label{fig:dark}
+\end{figure}
+
+\paragraph{V339 Cas.}
+A fade of 36\% that lasts 6.2\,d recurs every $240.49 \pm 0.05$\,d, followed by a broader and shallower depression. The sharp fade lasts too long for two normal stars. A small disc around the companion and trailing dust is one possible explanation, but the data do not prove it. The star was catalogued as a variable with a similar period; we found no earlier description of these fades.
+
+\paragraph{TIC 150085705.}
+This luminous yellow giant fades by about a quarter every $299.33 \pm 0.03$\,d, and has done so since 2000. At each fade an unseen companion is in front. The velocity semi-amplitude of 57\kms{} gives a mass function of 4.6\,$\Msun$, hence a companion of at least about 5.5\,$\Msun$ for a very light giant (0.5\,$\Msun$) and about 12\,$\Msun$ for the mass suggested by \textit{Gaia}. The orbit and the massive companion are not new: the star is listed by \citet{ElBadry2026}, who note that the \textit{Gaia} team had already recognised it as eclipsing. The 26-year stability and the length of the fade may be new. The analyses do not agree on whether the astrometric and spectroscopic orbits are fully consistent.
+
+\section{Claims that failed}
+
+We list the main claims that we withdrew, because they show what the tests can and cannot catch.
+\begin{itemize}
+\item \textbf{TIC 322159738 as the first contact binary eclipsed by a third star}: the pair very probably does not touch (Section~\ref{sec:triples}).
+\item \textbf{TIC 140659980} as a compact quadruple: two unrelated stars on the same line of sight.
+\item \textbf{TIC 455769191 and TIC 199978284} as the tightest quadruples: the \textit{Gaia} eclipse period was wrong, and both are ordinary triples.
+\item \textbf{V2894 Cyg} as a new quadruple: already published in 2023.
+\item \textbf{V516 Cam} as an orbit that is becoming circular: ordinary apsidal motion of $0.115^\circ$ per year.
+\item \textbf{TIC 278520683} as a hidden third body: not confirmed by ASAS-SN.
+\item \textbf{Six candidate third-body eclipses} in the search without dates, including TIC~130730352: ordinary eclipses, misread because of a wrong period in the \textit{Gaia} table.
+\item \textbf{Triples with outer periods below 40\,d}: 329 \textit{Gaia} sources were examined and 101 timed. The best candidate, TIC~100945834 (34.9\,d), depended on how the light was extracted, and a second analysis did not detect its timing signal: 50 of 100 false orbits fitted as well.
+\item \textbf{Planets and brown dwarfs}: none were found around the 62 quietest binaries.
+\end{itemize}
+
+\section{Limitations}
+
+\begin{enumerate}
+\item \textbf{No expert review.} The measurements, the code and this text come from AI systems. Errors that all of them share would remain unnoticed.
+\item \textbf{Chance values.} The control tests in this report use different null hypotheses and numbers of trials. Their results cannot be compared with each other, and zero successes in $N$ trials only means a chance below about $3/N$.
+\item \textbf{Limited independence.} The systems often used the same archive products, and in some cases a confirming analysis was completed after the first report had been read.
+\item \textbf{Changes after the fact.} Several rules were amended after data had been seen. We mention this where it affects a result.
+\item \textbf{Novelty.} Many groups are working on DR4, and some catalogues were unavailable to us. ``New'' statements are provisional.
+\item \textbf{Masses.} Most masses depend on \textit{Gaia} velocities, which are biased when the lines of several stars blend. New spectra are needed.
+\end{enumerate}
+
+\section{Suggested follow-up}
+
+Table~\ref{tab:events} lists upcoming events. For TIC~322159738, continuous photometry with a 25--30\,cm telescope would show whether the 3.1-h modulation disappears again. For TIC~135917659 and V339~Cas, a spectrum at the start and another at the end of a fade would test the disc model: gas in a rotating disc should shift by about 130\kms{} between the two. Spectra of V548~Cyg, DM~Sge and TIC~322159738 would settle their masses.
+
+\begin{table}[h!]
+\centering
+\caption{Predicted events in 2027. Times are in UT.}
+\label{tab:events}
+\small
+\begin{tabular}{lll}
+\toprule
+System & Date & Event\\
+\midrule
+TIC 270848701 & 2 January, 17\,h ($\pm 4$\,h) & 1--4\%, up to a day\\
+TIC 322159738 & 13 February, 02\,h ($-7$\,h, $+12$\,h) & 12--15\%, one day\\
+DM Sge & 25 February ($\pm 0.3$\,d) & about 4\%, two dips\\
+V339 Cas & 2 March ($\pm 3$\,d) & 36\%, six days\\
+TIC 396654438 & 28 April ($\pm 0.2$\,d) & 2--3\%, two dips\\
+DM Sge & 2 May, 23\,h ($\pm 0.4$\,d) & 9\% and 15\%\\
+TIC 135917659 & 18 July to 12 August & 30--47\%, mid-fade 31 July\\
+TIC 150085705 & about 11 September & 25\%, two months\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusions}
+
+Combining eclipse timing with \textit{Gaia} DR4 gives several independent tests of a suspected companion, and the tests matter: a substantial part of our first claims did not survive them. The results that we consider strongest are the third-body eclipses of TIC~322159738, DM~Sge and TIC~396654438, the identification of the pulsator in V548~Cyg, the rate of incorrect eclipse periods in \textit{Gaia} DR4, and the comparison of published third bodies with \textit{Gaia}. These should be checked first by an experienced observer. The rules, code, tables and reports of every test have been kept and can be shared for that purpose.
+
+\section*{Data and acknowledgements}
+
+This work uses public data from TESS (NASA; obtained from MAST), \textit{Gaia} (ESA; processed by DPAC), ASAS, ASAS-SN and ZTF. We made use of the VizieR, ADS, arXiv and Zenodo services.
+
+\begin{thebibliography}{99}
+\small
+\bibitem[Bellm et~al.(2019)]{Bellm2019} Bellm, E.~C., et~al. 2019, PASP, 131, 018002
+\bibitem[Borkovits et~al.(2016)]{Borkovits2016} Borkovits, T., Hajdu, T., Sztakovics, J., et~al. 2016, MNRAS, 455, 4136 (arXiv:1510.08272)
+\bibitem[Borkovits et~al.(2025)]{Borkovits2025} Borkovits, T., Rappaport, S.~A., Mitnyan, T., et~al. 2025, A\&A, 695, A209 (arXiv:2502.09480)
+\bibitem[Borkovits et~al.(2026)]{Borkovits2026} Borkovits, T., Mitnyan, T., Czavalinga, D.~R., \& Rappaport, S.~A. 2026, Universe, 12, 107 (arXiv:2604.04004)
+\bibitem[Canli(2026)]{Canli2026} Canli, A. 2026, TIC~421256472: a compact triple star, Zenodo, record 25568330
+\bibitem[Caldwell et~al.(2020)]{Caldwell2020} Caldwell, D.~A., Tenenbaum, P., Twicken, J.~D., et~al. 2020, RNAAS, 4, 201
+\bibitem[Claret et~al.(2021)]{Claret2021} Claret, A., Gim\'enez, A., Baroch, D., et~al. 2021, A\&A, 654, A17 (arXiv:2107.10765)
+\bibitem[Conroy et~al.(2014)]{Conroy2014} Conroy, K.~E., Pr\v{s}a, A., Stassun, K.~G., et~al. 2014, AJ, 147, 45 (arXiv:1306.0512)
+\bibitem[Conroy et~al.(2020)]{Conroy2020} Conroy, K.~E., Kochoska, A., Hey, D., et~al. 2020, ApJS, 250, 34
+\bibitem[Czavalinga et~al.(2023)]{Czavalinga2023} Czavalinga, D.~R., Mitnyan, T., Rappaport, S.~A., et~al. 2023, A\&A, 670, A75 (arXiv:2212.02903)
+\bibitem[El-Badry et~al.(2026)]{ElBadry2026} El-Badry, K., Rix, H.-W., Lam, C.~Y., et~al. 2026, arXiv:2612.30798
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, et~al. 2026, arXiv:2612.06191
+\bibitem[Gibson \& Stencel(2018)]{Gibson2018} Gibson, J.~L., \& Stencel, R.~E. 2018, MNRAS, 476, 5026 (arXiv:1803.06392)
+\bibitem[Hajdu et~al.(2019)]{Hajdu2019} Hajdu, T., Borkovits, T., Forg\'acs-Dajka, E., et~al. 2019, MNRAS, 485, 2562 (arXiv:1903.00674)
+\bibitem[Hajdu et~al.(2022)]{Hajdu2022} Hajdu, T., Borkovits, T., Forg\'acs-Dajka, E., et~al. 2022, MNRAS, 509, 246 (arXiv:2110.02391)
+\bibitem[Huang et~al.(2020)]{Huang2020} Huang, C.~X., Vanderburg, A., P\'al, A., et~al. 2020, RNAAS, 4, 204
+\bibitem[Islam(2026)]{Islam2026} Islam, M.~R. 2026, arXiv:2612.32025
+\bibitem[Jiang(2026)]{Jiang2026} Jiang, Q. 2026, arXiv:2608.13269
+\bibitem[Kochanek et~al.(2017)]{Kochanek2017} Kochanek, C.~S., Shappee, B.~J., Stanek, K.~Z., et~al. 2017, PASP, 129, 104502
+\bibitem[Kostov et~al.(2022)]{Kostov2022} Kostov, V.~B., Powell, B.~P., Rappaport, S.~A., et~al. 2022, ApJS, 259, 66 (arXiv:2202.05790)
+\bibitem[Kostov et~al.(2024)]{Kostov2024} Kostov, V.~B., Powell, B.~P., Rappaport, S.~A., et~al. 2024, MNRAS, 527, 3995 (arXiv:2309.14200)
+\bibitem[Mitnyan et~al.(2024)]{Mitnyan2024} Mitnyan, T., Borkovits, T., Czavalinga, D.~R., et~al. 2024, A\&A, 685, A43 (arXiv:2402.01486)
+\bibitem[Mkrtichian et~al.(2022)]{Mkrtichian2022} Mkrtichian, D., Gunsriviwat, K., Lehmann, H., et~al. 2022, Galaxies, 10, 97
+\bibitem[Pojma\'nski(2002)]{Pojmanski2002} Pojma\'nski, G. 2002, Acta Astron., 52, 397
+\bibitem[Rappaport et~al.(2026)]{Rappaport2026} Rappaport, S.~A., Borkovits, T., Torres, G., et~al. 2026, A\&A, 714, A523 (arXiv:2609.25332)
+\bibitem[Ricker et~al.(2015)]{Ricker2015} Ricker, G.~R., Winn, J.~N., Vanderspek, R., et~al. 2015, JATIS, 1, 014003
+\bibitem[Shappee et~al.(2014)]{Shappee2014} Shappee, B.~J., Prieto, J.~L., Grupe, D., et~al. 2014, ApJ, 788, 48
+\bibitem[Stasiulis(2026)]{Stasiulis2026} Stasiulis, D. 2026, Seventy-four eclipsing star pairs whose eclipses fade, grow or vanish, Zenodo, record 25590811
+\bibitem[Tang et~al.(2025)]{Tang2025} Tang, X.-Q., Li, C.-Y., Jiang, L.-Q., et~al. 2025, New Astronomy, 117, 102357
+\bibitem[Thornton et~al.(2026)]{Thornton2026} Thornton, M., Montet, B.~T., White, R., Shao, A., \& Kumar, D.~T. 2026, MNRAS, 548, stag515 (arXiv:2512.07934)
+\bibitem[Yang et~al.(2016)]{Yang2016} Yang, Y.-G., Wu, C., Van~Hamme, W., Hu, J.-Y., \& Wei, J.-Y. 2016, AJ, 152, 49
+\bibitem[Zhu et~al.(2016)]{Zhu2016} Zhu, L.-Y., Zhou, X., Hu, J.-Y., et~al. 2016, AJ, 151, 107
+\end{thebibliography}
+
+\end{document}

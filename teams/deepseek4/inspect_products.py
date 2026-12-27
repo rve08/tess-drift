@@ -1,0 +1,16 @@
+import json, pandas as pd, sys
+j = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'teams/deepseek4/mast_products_top50.json'))
+d = pd.DataFrame(j['data'])
+d['tic'] = d['target_name'].astype(str)
+print('rows', len(d), 'tics', d.tic.nunique())
+d = d[d['provenance_name'].isin(['SPOC', 'TESS-SPOC', 'QLP'])]
+print(d.groupby(['provenance_name', 't_exptime']).size().to_string())
+print('\nper tic sectors / products:')
+g = d.groupby(['tic', 'provenance_name', 't_exptime']).size().unstack(fill_value=0)
+print(g.head(20).to_string())
+print('\nexample rows:')
+print(d[['tic','sequence_number','provenance_name','t_exptime','dataURL','t_min','t_max','obs_id']].head(8).to_string())
+print('\nprovenance counts per tic pivot:')
+print(d.drop_duplicates(['tic','sequence_number','provenance_name']).groupby(['tic','provenance_name']).size().unstack(fill_value=0).head(20).to_string())
+print('\nany missing dataURL', d.dataURL.isna().sum())
+print('t_exptime unique', sorted(d.t_exptime.dropna().unique())[:20])

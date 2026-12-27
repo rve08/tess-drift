@@ -1,0 +1,5 @@
+tic,sector,provenance_name,exptime,dataURL,fn,t_min,t_max,obs_id
+108464720,34,QLP,600,mast:HLSP/qlp/s0034/0000/0001/0846/4720/hlsp_qlp_tess_ffi_s0034-0000000108464720_tess_v01_llc.fits,hlsp_qlp_tess_ffi_s0034-0000000108464720_tess_v01_llc.fits,59228.25755186845,59253.56291316031,hlsp_qlp_tess_ffi_s0034-0000000108464720_tess_v01_llc
+108464720,61,QLP,200,mast:HLSP/qlp/s0061/0000/0001/0846/4720/hlsp_qlp_tess_ffi_s0061-0000000108464720_tess_v01_llc.fits,hlsp_qlp_tess_ffi_s0061-0000000108464720_tess_v01_llc.fits,59962.29888939485,59987.72682411456,hlsp_qlp_tess_ffi_s0061-0000000108464720_tess_v01_llc
+108464720,88,QLP,200,mast:HLSP/qlp/s0088/0000/0001/0846/4720/hlsp_qlp_tess_ffi_s0088-0000000108464720_tess_v01_llc.fits,hlsp_qlp_tess_ffi_s0088-0000000108464720_tess_v01_llc.fits,60689.65130009875,60717.426495457534,hlsp_qlp_tess_ffi_s0088-0000000108464720_tess_v01_llc
+116417661,2,TESS-SPOC,1800,mast:HLSP/tess-spoc/s0002/target/0000/0001/1641/7661/hlsp_tess-spoc_tess_phot_0000000116417661-s0002_tess_v1_lc.fits,hlsp_tess-spoc_tess_phot_0000000116417661-s0002_tess_v1_lc.fits,58353.62921615741,58381.0044352662,hlsp_tess-spoc_tess_phot_0000000116417661-s0002_tess_v1_tp

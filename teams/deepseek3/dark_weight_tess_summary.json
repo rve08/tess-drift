@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "P_out": 1177.5132114685218,
+  "e": 0.1522255466572166,
+  "chi2_quad_only": 111509.39252489609,
+  "chi2_quad_outer": 894.9760049243746,
+  "outer_amplitude_s": 479.96315354545936,
+  "outer_amplitude_err_s": 35.63254894482956,
+  "expected_from_astrometry_s": 495.18778824570694,
+  "residual_rms_s": 8.636048502856957
+}

@@ -1,0 +1,13 @@
+cut,n
+input pool,2789
+2<=P<=25,2095
+G<12,1380
+|phase offset|>0.01 cycles,590
+secondary depth>=0.2 primary,436
+after excluding Thornton/test/Claude318,422
+best 200 taken,200
+analysed after TESS quality cuts,171
+significant turning (5 sigma etc),71
+fast in TESS-width geometry,0
+fast in catalogue-duration geometry,1
+fast in both geometries,0

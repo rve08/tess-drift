@@ -1,0 +1,3 @@
+import re
+s=open('code/q207.py').read().replace("fig,ax=plt.subplots(1,7,figsize=(20,3.6),sharey=True)","plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'axes.titlesize':10.5,'axes.titlelocation':'left'});fig,ax=plt.subplots(1,5,figsize=(13,3.2),sharey=True)").replace("('S30 second',2134.8),","").replace("('S96 second',3935.5),","").replace("fig.tight_layout();fig.savefig('out/q207.png',dpi=60)","[a.set_title(x) for a,x in zip(ax,('17 Sep 2018','26 Sep 2020','31 Aug 2025','3 Oct 2025','4 Nov 2025'))];[a.set_xlabel('hours from expected eclipse') for a in ax];ax[0].set_ylabel('light');fig.tight_layout();fig.savefig('out/tic207137124.png',dpi=110)").split('# coverage')[0].replace("z[k],'.')","z[k],'.',ms=4,color='#257de0')")
+exec(s)

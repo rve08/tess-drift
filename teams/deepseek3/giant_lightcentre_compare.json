@@ -1,0 +1,16 @@
+{
+  "n_transits": 104,
+  "a_phot_mas": 0.3504072606714069,
+  "a_phot_err_mas": 0.013243619553155207,
+  "a1_rv_mas": 0.25713827467236716,
+  "a1_rv_std_mas": 0.005586819175965094,
+  "ratio": 1.3627191872461555,
+  "ratio_err": 0.05940761044861243,
+  "chi2_free": 45.37838963960478,
+  "chi2_dark_amplitude": 95.56872712314554,
+  "dchi2_amplitude_constraint": 50.19033748354076,
+  "a1_au": 1.4737574447359785,
+  "mass_function_from_rv_amplitude": 4.786951130386836,
+  "mass_function_if_a_phot_is_stellar_orbit": 12.113736050345002,
+  "ratio_with_parallax_plus_0p03": 1.1627877889244906
+}

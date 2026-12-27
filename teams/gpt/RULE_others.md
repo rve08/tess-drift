@@ -1,0 +1,3 @@
+# Job 50b before the target fits
+
+Use the first eight catalogue columns (identity, position, G, P, outer period and scale), with no reference to the proposed additional solutions. Apply RULE_four.md to all three stars. Compare the Gaia-period third body, third plus quadratic, third plus sinusoid (10–60 yr) and single free eccentric orbit (0.5–80 yr). Require ΔBIC >10 against each simpler alternative for a positive verdict, a finite period away from search bounds and stability across reductions, ASAS-3 fields or apertures, and primary-only and time-block checks where available. Assess the dependence by removing all ASAS-3. Distinguish evidence for extra timing structure from proof of a physical fourth body. Record failures or inadequate coverage.

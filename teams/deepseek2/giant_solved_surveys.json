@@ -1,0 +1,17 @@
+{
+  "gaia_neighbours_n": 47,
+  "arxiv": {
+    "all:%22150085705%22": 0,
+    "all:%225593826360487373696%22": 0,
+    "all:%22TIC%20150085705%22": 0
+  },
+  "asas3_links": [
+    "/cgi-asas/asas_variable/074823-3423.1,asas3,0,0,500,0,0",
+    "/cgi-asas/asas_variable/074824-3423.0,asas3,0,0,500,0,0",
+    "/cgi-asas/asas_variable/074824-3423.1,asas3,0,0,500,0,0",
+    "/cgi-asas/asas_variable/074825-3423.1,asas3,0,0,500,0,0",
+    "/cgi-asas/asas_variable/074824-3423.1,asas3,0,0,500,0,0",
+    "/cgi-asas/asas_variable/074824-3423.2,asas3,0,0,500,0,0"
+  ],
+  "dasch_status": 200
+}

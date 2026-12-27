@@ -1,0 +1,13 @@
+tic,branch,utc,error_d,basis
+441738417,a,2027-07-05 17:18,0.1,"refined P=471.456 d, anchored TESS s86"
+441738417,b,2027-09-23 06:46,0.18,"refined P=471.456 d, anchored TESS s54"
+431878376,b,2027-10-30 13:36,0.2,refined P=1175.516 d; branch phase from Gaia orbit; b not yet observed
+170185718,a,2027-02-11 17:55,9.69,Gaia orbit only
+170185718,b,2027-07-29 14:04,12.06,Gaia orbit only
+387107961,b,2027-03-24 10:51,28.03,Gaia orbit only
+387107961,a,2027-09-12 22:36,26.48,Gaia orbit only
+187261476,a,2027-03-22 14:59,19.38,Gaia orbit only
+187261476,b,2027-08-15 18:04,19.71,Gaia orbit only
+187261476,a,2027-12-29 08:43,20.67,Gaia orbit only
+430002604,a,2027-04-18 03:45,12.47,"Gaia orbit only; shallow event, weak"
+430002604,b,2027-10-01 18:00,15.87,"Gaia orbit only; shallow event, weak"

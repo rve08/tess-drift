@@ -1,0 +1,11 @@
+source_id,phot_variable_best_class,phot_variable_score,has_epoch_photometry,in_ap_xp,in_ap_emission
+4144848499567925120,LPV,0.99998736,true,true,true
+4072838768640644480,LPV,0.99999297,true,true,false
+5867571293757941632,ECL,0.99718946,true,true,true
+5593826360487373696,LPV,0.99998736,true,true,false
+3051609624280753664,ECL,0.99998486,true,true,true
+5404908173836312448,ECL,0.9999831,true,true,false
+5855973129695164160,ECL,0.9999293,true,true,true
+1992612216849040640,LPV,0.9999665,true,true,false
+5696831087980507136,,0.999987,true,true,true
+427087807010098048,,0.9999924,true,true,false

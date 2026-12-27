@@ -1,0 +1,175 @@
+table,row,col,n
+slow-row class x orbit type,AstroSpectroSB1,same,10.0
+slow-row class x orbit type,AstroSpectroSB1,simple_multiple,38.0
+slow-row class x orbit type,AstroSpectroSB1,other,446.0
+slow-row class x orbit type,AstroSpectroSB2,same,1.0
+slow-row class x orbit type,AstroSpectroSB2,simple_multiple,3.0
+slow-row class x orbit type,AstroSpectroSB2,other,14.0
+slow-row class x orbit type,EclipsingBinary,same,40943.0
+slow-row class x orbit type,EclipsingBinary,simple_multiple,0.0
+slow-row class x orbit type,EclipsingBinary,other,0.0
+slow-row class x orbit type,EclipsingSpectroSB1,same,5091.0
+slow-row class x orbit type,EclipsingSpectroSB1,simple_multiple,0.0
+slow-row class x orbit type,EclipsingSpectroSB1,other,0.0
+slow-row class x orbit type,EclipsingSpectroSB2,same,382.0
+slow-row class x orbit type,EclipsingSpectroSB2,simple_multiple,0.0
+slow-row class x orbit type,EclipsingSpectroSB2,other,0.0
+slow-row class x orbit type,Orbital,same,44.0
+slow-row class x orbit type,Orbital,simple_multiple,28.0
+slow-row class x orbit type,Orbital,other,9759.0
+slow-row class x orbit type,OrbitalAlternative,same,18.0
+slow-row class x orbit type,OrbitalAlternative,simple_multiple,7.0
+slow-row class x orbit type,OrbitalAlternative,other,181.0
+slow-row class x orbit type,OrbitalPoorlyConstrained,same,0.0
+slow-row class x orbit type,OrbitalPoorlyConstrained,simple_multiple,0.0
+slow-row class x orbit type,OrbitalPoorlyConstrained,other,1512.0
+slow-row class x orbit type,SB1,same,3635.0
+slow-row class x orbit type,SB1,simple_multiple,619.0
+slow-row class x orbit type,SB1,other,1610.0
+slow-row class x orbit type,SB1ScanAngleK1,same,10.0
+slow-row class x orbit type,SB1ScanAngleK1,simple_multiple,0.0
+slow-row class x orbit type,SB1ScanAngleK1,other,11.0
+slow-row class x orbit type,SB2,same,339.0
+slow-row class x orbit type,SB2,simple_multiple,118.0
+slow-row class x orbit type,SB2,other,128.0
+slow-row class x orbit type,SB2ScanAngleK1,same,0.0
+slow-row class x orbit type,SB2ScanAngleK1,simple_multiple,2.0
+slow-row class x orbit type,SB2ScanAngleK1,other,0.0
+slow-row class x orbit type,VIMO,same,0.0
+slow-row class x orbit type,VIMO,simple_multiple,0.0
+slow-row class x orbit type,VIMO,other,181.0
+slow-row class x orbit type,All,same,50473.0
+slow-row class x orbit type,All,simple_multiple,815.0
+slow-row class x orbit type,All,other,13842.0
+slow-row class x orbit type (percent),AstroSpectroSB1,same,2.02
+slow-row class x orbit type (percent),AstroSpectroSB1,simple_multiple,7.69
+slow-row class x orbit type (percent),AstroSpectroSB1,other,90.28
+slow-row class x orbit type (percent),AstroSpectroSB2,same,5.56
+slow-row class x orbit type (percent),AstroSpectroSB2,simple_multiple,16.67
+slow-row class x orbit type (percent),AstroSpectroSB2,other,77.78
+slow-row class x orbit type (percent),EclipsingBinary,same,100.0
+slow-row class x orbit type (percent),EclipsingBinary,simple_multiple,0.0
+slow-row class x orbit type (percent),EclipsingBinary,other,0.0
+slow-row class x orbit type (percent),EclipsingSpectroSB1,same,100.0
+slow-row class x orbit type (percent),EclipsingSpectroSB1,simple_multiple,0.0
+slow-row class x orbit type (percent),EclipsingSpectroSB1,other,0.0
+slow-row class x orbit type (percent),EclipsingSpectroSB2,same,100.0
+slow-row class x orbit type (percent),EclipsingSpectroSB2,simple_multiple,0.0
+slow-row class x orbit type (percent),EclipsingSpectroSB2,other,0.0
+slow-row class x orbit type (percent),Orbital,same,0.45
+slow-row class x orbit type (percent),Orbital,simple_multiple,0.28
+slow-row class x orbit type (percent),Orbital,other,99.27
+slow-row class x orbit type (percent),OrbitalAlternative,same,8.74
+slow-row class x orbit type (percent),OrbitalAlternative,simple_multiple,3.4
+slow-row class x orbit type (percent),OrbitalAlternative,other,87.86
+slow-row class x orbit type (percent),OrbitalPoorlyConstrained,same,0.0
+slow-row class x orbit type (percent),OrbitalPoorlyConstrained,simple_multiple,0.0
+slow-row class x orbit type (percent),OrbitalPoorlyConstrained,other,100.0
+slow-row class x orbit type (percent),SB1,same,61.99
+slow-row class x orbit type (percent),SB1,simple_multiple,10.56
+slow-row class x orbit type (percent),SB1,other,27.46
+slow-row class x orbit type (percent),SB1ScanAngleK1,same,47.62
+slow-row class x orbit type (percent),SB1ScanAngleK1,simple_multiple,0.0
+slow-row class x orbit type (percent),SB1ScanAngleK1,other,52.38
+slow-row class x orbit type (percent),SB2,same,57.95
+slow-row class x orbit type (percent),SB2,simple_multiple,20.17
+slow-row class x orbit type (percent),SB2,other,21.88
+slow-row class x orbit type (percent),SB2ScanAngleK1,same,0.0
+slow-row class x orbit type (percent),SB2ScanAngleK1,simple_multiple,100.0
+slow-row class x orbit type (percent),SB2ScanAngleK1,other,0.0
+slow-row class x orbit type (percent),VIMO,same,0.0
+slow-row class x orbit type (percent),VIMO,simple_multiple,0.0
+slow-row class x orbit type (percent),VIMO,other,100.0
+slow-row class x Gaia G visits (g_num_obs),21-59,same,5200.0
+slow-row class x Gaia G visits (g_num_obs),21-59,simple_multiple,63.0
+slow-row class x Gaia G visits (g_num_obs),21-59,other,1186.0
+slow-row class x Gaia G visits (g_num_obs),60-79,same,14923.0
+slow-row class x Gaia G visits (g_num_obs),60-79,simple_multiple,234.0
+slow-row class x Gaia G visits (g_num_obs),60-79,other,3742.0
+slow-row class x Gaia G visits (g_num_obs),80-99,same,14725.0
+slow-row class x Gaia G visits (g_num_obs),80-99,simple_multiple,277.0
+slow-row class x Gaia G visits (g_num_obs),80-99,other,4272.0
+slow-row class x Gaia G visits (g_num_obs),100-149,same,13608.0
+slow-row class x Gaia G visits (g_num_obs),100-149,simple_multiple,205.0
+slow-row class x Gaia G visits (g_num_obs),100-149,other,4031.0
+slow-row class x Gaia G visits (g_num_obs),150+,same,2017.0
+slow-row class x Gaia G visits (g_num_obs),150+,simple_multiple,36.0
+slow-row class x Gaia G visits (g_num_obs),150+,other,611.0
+slow-row class x Gaia G visits (g_num_obs),All,same,50473.0
+slow-row class x Gaia G visits (g_num_obs),All,simple_multiple,815.0
+slow-row class x Gaia G visits (g_num_obs),All,other,13842.0
+slow-row class x Gaia G visits (percent),21-59,same,80.63
+slow-row class x Gaia G visits (percent),21-59,simple_multiple,0.98
+slow-row class x Gaia G visits (percent),21-59,other,18.39
+slow-row class x Gaia G visits (percent),60-79,same,78.96
+slow-row class x Gaia G visits (percent),60-79,simple_multiple,1.24
+slow-row class x Gaia G visits (percent),60-79,other,19.8
+slow-row class x Gaia G visits (percent),80-99,same,76.4
+slow-row class x Gaia G visits (percent),80-99,simple_multiple,1.44
+slow-row class x Gaia G visits (percent),80-99,other,22.16
+slow-row class x Gaia G visits (percent),100-149,same,76.26
+slow-row class x Gaia G visits (percent),100-149,simple_multiple,1.15
+slow-row class x Gaia G visits (percent),100-149,other,22.59
+slow-row class x Gaia G visits (percent),150+,same,75.71
+slow-row class x Gaia G visits (percent),150+,simple_multiple,1.35
+slow-row class x Gaia G visits (percent),150+,other,22.94
+other class x orbit type x visits g_num_obs,AstroSpectroSB1,21-59,20.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB1,60-79,120.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB1,80-99,129.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB1,100-149,149.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB1,150+,28.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB1,All,446.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB2,21-59,1.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB2,60-79,3.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB2,80-99,3.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB2,100-149,6.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB2,150+,1.0
+other class x orbit type x visits g_num_obs,AstroSpectroSB2,All,14.0
+other class x orbit type x visits g_num_obs,Orbital,21-59,726.0
+other class x orbit type x visits g_num_obs,Orbital,60-79,2488.0
+other class x orbit type x visits g_num_obs,Orbital,80-99,3045.0
+other class x orbit type x visits g_num_obs,Orbital,100-149,3027.0
+other class x orbit type x visits g_num_obs,Orbital,150+,473.0
+other class x orbit type x visits g_num_obs,Orbital,All,9759.0
+other class x orbit type x visits g_num_obs,OrbitalAlternative,21-59,25.0
+other class x orbit type x visits g_num_obs,OrbitalAlternative,60-79,57.0
+other class x orbit type x visits g_num_obs,OrbitalAlternative,80-99,54.0
+other class x orbit type x visits g_num_obs,OrbitalAlternative,100-149,41.0
+other class x orbit type x visits g_num_obs,OrbitalAlternative,150+,4.0
+other class x orbit type x visits g_num_obs,OrbitalAlternative,All,181.0
+other class x orbit type x visits g_num_obs,OrbitalPoorlyConstrained,21-59,191.0
+other class x orbit type x visits g_num_obs,OrbitalPoorlyConstrained,60-79,405.0
+other class x orbit type x visits g_num_obs,OrbitalPoorlyConstrained,80-99,476.0
+other class x orbit type x visits g_num_obs,OrbitalPoorlyConstrained,100-149,392.0
+other class x orbit type x visits g_num_obs,OrbitalPoorlyConstrained,150+,48.0
+other class x orbit type x visits g_num_obs,OrbitalPoorlyConstrained,All,1512.0
+other class x orbit type x visits g_num_obs,SB1,21-59,202.0
+other class x orbit type x visits g_num_obs,SB1,60-79,576.0
+other class x orbit type x visits g_num_obs,SB1,80-99,464.0
+other class x orbit type x visits g_num_obs,SB1,100-149,336.0
+other class x orbit type x visits g_num_obs,SB1,150+,32.0
+other class x orbit type x visits g_num_obs,SB1,All,1610.0
+other class x orbit type x visits g_num_obs,SB1ScanAngleK1,21-59,0.0
+other class x orbit type x visits g_num_obs,SB1ScanAngleK1,60-79,0.0
+other class x orbit type x visits g_num_obs,SB1ScanAngleK1,80-99,5.0
+other class x orbit type x visits g_num_obs,SB1ScanAngleK1,100-149,5.0
+other class x orbit type x visits g_num_obs,SB1ScanAngleK1,150+,1.0
+other class x orbit type x visits g_num_obs,SB1ScanAngleK1,All,11.0
+other class x orbit type x visits g_num_obs,SB2,21-59,10.0
+other class x orbit type x visits g_num_obs,SB2,60-79,48.0
+other class x orbit type x visits g_num_obs,SB2,80-99,38.0
+other class x orbit type x visits g_num_obs,SB2,100-149,23.0
+other class x orbit type x visits g_num_obs,SB2,150+,9.0
+other class x orbit type x visits g_num_obs,SB2,All,128.0
+other class x orbit type x visits g_num_obs,VIMO,21-59,11.0
+other class x orbit type x visits g_num_obs,VIMO,60-79,45.0
+other class x orbit type x visits g_num_obs,VIMO,80-99,58.0
+other class x orbit type x visits g_num_obs,VIMO,100-149,52.0
+other class x orbit type x visits g_num_obs,VIMO,150+,15.0
+other class x orbit type x visits g_num_obs,VIMO,All,181.0
+other class x orbit type x visits g_num_obs,All,21-59,1186.0
+other class x orbit type x visits g_num_obs,All,60-79,3742.0
+other class x orbit type x visits g_num_obs,All,80-99,4272.0
+other class x orbit type x visits g_num_obs,All,100-149,4031.0
+other class x orbit type x visits g_num_obs,All,150+,611.0
+other class x orbit type x visits g_num_obs,All,All,13842.0

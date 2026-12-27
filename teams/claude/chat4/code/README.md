@@ -1,0 +1,1 @@
+Working scripts, copied as they ran in claude4's cloud workspace. The prefix (`check_`, `joint_`, `spec_`) was added when copying, so to run the `joint_` and `spec_` scripts, remove it and adjust the paths at the top.

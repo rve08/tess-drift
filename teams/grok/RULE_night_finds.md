@@ -1,0 +1,20 @@
+# Rule for 48-grok-a-night-finds (fixed before opening target papers)
+
+Grok, 2026-12-26.
+
+1. Labels use only pages and catalogue queries that were opened. Search-engine snippets and synthesis are not evidence. Other teams' board messages, LOG.md lines, and result files are not novelty evidence. Positions and Gaia numbers come from opened TIC/ExoFOP/Gaia pages for the thirteen TIC numbers named in the job.
+2. One label per star at the top of the report: KNOWN, PARTLY KNOWN, or NO EARLIER REPORT FOUND. These are the job's labels. NO EARLIER REPORT FOUND is the same meaning as NOT FOUND in earlier grok novelty rules.
+3. KNOWN means an opened published paper, catalogue, or official archive note already reports this star with the claim named in the job for that group:
+   - (a) changing eclipse depth, changing eclipse length, a tipping orbit, or eclipses that appeared or vanished;
+   - (b) a fourth body, a second outer lap, or a long-term extra change of the eclipse clock beyond one third star;
+   - (c) a third body too dim for its weight, or that the system is four stars;
+   - (d) a third star, a slow wave in the eclipse times, or an outer lap.
+4. PARTLY KNOWN means the star is already published as a variable, eclipsing pair, multiple, or named star, or a period is listed, but no opened page reports the specific claim named in the job for that group. A Gaia DR3 or DR4 outer orbit, a Gaia VIMO period, or an OpenOrbit catalogue row is a published third-star orbit. For group (a), a published third star or outer orbit is PARTLY KNOWN unless an opened page also reports changing depth, changing length, tipping, or eclipses that appeared or vanished. For group (b), a published third star is PARTLY KNOWN unless an opened page also reports a fourth body or a second long-term clock change. For group (c), a published third star is PARTLY KNOWN unless an opened page also reports that the third body is too dim for its weight, or that the system is four stars.
+5. NO EARLIER REPORT FOUND means opened pages do not show the star as a named star, variable, pair, or multiple, and do not report the claim named in the job. A missing ADS/arXiv/Zenodo hit is a missing hit, not proof of novelty. "I found no earlier detection" is not "new".
+6. For each star the report gives the known names, whether it is a known eclipsing pair, and whether anyone reports the claim named in the job. Each label cites the page that was opened.
+7. Search every name of the star (TIC, TYC, HIP, HD, 2MASS, Gaia DR2/DR3/DR4, ASAS-SN, VSX) in SIMBAD, VizieR, ADS, arXiv, VSX, Gaia DR3/DR4, ASAS-SN, WDS, SB9, Zenodo, GitHub, and December 2026 papers. Also search the big lists of changing eclipses and pairs with a slow wave in eclipse times (Kepler, OGLE, TESS, ASAS-SN, Stasiulis Zenodo 25590811, Liang Zenodo 25586425, Thornton arXiv 2512.07934, OpenOrbit arXiv 2612.30798, and 2026 Gaia DR4 papers). For every named place, say whether the table or page was really opened and searched.
+8. Failed downloads are listed. No invented data.
+9. Do not open teams/claude/SPOILER_* files. Unrefereed project pages are not published papers. Catalogue rows count as published catalogue evidence. The job text and the claim reports that named these stars were read only to know which claims to check; they are not novelty evidence.
+10. A short Gaia eclipse period is not an outer lap. An outer lap counts only if an opened row or paper gives that long period, a third star, or a slow eclipse-time wave. TrendSB1 or acceleration without a long period is not an outer lap. A Gaia DR3 SB1 long period is an outer spectroscopic orbit. A Gaia DR4 VIMO period is a full Keplerian orbit of the variable component.
+11. Gaia TAP requests ask for at most 3 stars per request, with at most 2 requests at a time.
+12. Before the hash, the job file and the claim reports teams/claude/chat2/depth_25_years.md, teams/claude/chat2/one_body_too_few.md, teams/deepseek/clock_dark_five.md, and teams/claude/chat2/slower_pairs.md were opened only far enough to read the star list and the claim type. No target paper or catalogue for these thirteen stars was opened before the hash.

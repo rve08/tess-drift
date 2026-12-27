@@ -1,0 +1,62 @@
+utc,service,tic,label,method,url,status,bytes,rows,note
+2026-12-26T13:42:38+00:00,asassn,all,homepage,GET,https://asas-sn.osu.edu/,200,15021,,elapsed=0.80s
+2026-12-26T13:42:41+00:00,asassnv2,all,homepage,GET,http://asas-sn.ifa.hawaii.edu/skypatrol/,200,913,,elapsed=0.69s
+2026-12-26T13:42:52+00:00,asassnv2,all,javascript,GET,http://asas-sn.ifa.hawaii.edu/skypatrol/static/js/main.3d0d8f0b.js,200,5457084,,elapsed=6.90s
+2026-12-26T13:43:03+00:00,asassnv2,all,schema,GET,http://asassn-lb01.ifa.hawaii.edu:9006/get_schema,200,57,,elapsed=0.47s
+2026-12-26T13:43:12+00:00,asassnv2,441738417,cone60,POST,http://asassn-lb01.ifa.hawaii.edu:9006/lookup_cone/radius60.0_ra259.0905_dec74.10991,404,233,,elapsed=0.46s
+2026-12-26T13:43:16+00:00,asassnv2,all,probe_,GET,http://asassn-lb01.ifa.hawaii.edu:9006/,404,233,,elapsed=0.43s
+2026-12-26T13:43:17+00:00,asassnv2,all,probe_get_api_status,GET,http://asassn-lb01.ifa.hawaii.edu:9006/get_api_status,200,239,,elapsed=0.43s
+2026-12-26T13:43:21+00:00,asassnv3,all,homepage,GET,https://asassn-v3.ifa.hawaii.edu/,200,12529,,elapsed=1.19s
+2026-12-26T13:43:30+00:00,asassnv3,all,api_docs,GET,https://asassn-v3.ifa.hawaii.edu/docs/api.html,200,309079,,elapsed=1.35s
+2026-12-26T13:43:49+00:00,asas3,all,homepage,GET,http://www.astrouw.edu.pl/asas/,200,6946,,elapsed=0.62s
+2026-12-26T13:43:50+00:00,asas3,all,homepage_alt,GET,https://asas-db.astrouw.edu.pl/,ERR,0,,"ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'asas-db.astrouw.edu.pl\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host"
+2026-12-26T13:43:58+00:00,asas3,all,aasc_page,GET,https://www.astrouw.edu.pl/asas/?page=aasc,200,4468,,elapsed=0.48s
+2026-12-26T13:44:01+00:00,asas3,all,aasc_form,GET,https://www.astrouw.edu.pl/asas/i_aasc/aasc.php?catsrc=asas3,200,552,,elapsed=0.38s
+2026-12-26T13:44:05+00:00,asas3,all,aasc_form_fields,GET,https://www.astrouw.edu.pl/asas/i_aasc/aasc_form.php?catsrc=asas3,200,1601,,elapsed=0.39s
+2026-12-26T13:44:14+00:00,asassnv3,441738417,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=259.0905&dec=74.10991&r=60&limit=20,200,339,,elapsed=1.26s
+2026-12-26T13:44:16+00:00,asassnv3,170185718,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=298.06383&dec=37.00159&r=60&limit=20,200,4850,,elapsed=0.89s
+2026-12-26T13:44:18+00:00,asassnv3,387107961,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=283.90921&dec=-62.4808&r=60&limit=20,200,2955,,elapsed=0.85s
+2026-12-26T13:44:20+00:00,asassnv3,176615103,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=87.54028&dec=-0.61168&r=60&limit=20,200,335,,elapsed=0.87s
+2026-12-26T13:44:22+00:00,asassnv3,187261476,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=72.66405&dec=40.85792&r=60&limit=20,200,2448,,elapsed=0.96s
+2026-12-26T13:44:24+00:00,asassnv3,430002604,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=323.64904&dec=58.86047&r=60&limit=20,200,1767,,elapsed=0.94s
+2026-12-26T13:44:26+00:00,asassnv3,431878376,cone_r60,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=120.20292&dec=-19.55985&r=60&limit=20,200,2726,,elapsed=0.96s
+2026-12-26T13:44:35+00:00,asassnv3,441738417,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/17345488/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,770316,,elapsed=3.00s
+2026-12-26T13:44:44+00:00,asassnv3,170185718,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/33100120/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,365586,,elapsed=2.61s
+2026-12-26T13:44:47+00:00,asassnv3,387107961,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/154205963/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,508690,,elapsed=2.07s
+2026-12-26T13:44:53+00:00,asassnv3,176615103,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/50985823/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,489048,,elapsed=4.45s
+2026-12-26T13:44:56+00:00,asassnv3,187261476,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/2082029/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,263178,,elapsed=2.68s
+2026-12-26T13:45:01+00:00,asassnv3,430002604,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/36839275/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,632819,,elapsed=3.43s
+2026-12-26T13:45:09+00:00,asassnv3,431878376,lc_aperture_all,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/119002692/lc?format=csv&aperture=all&band=all&rows=all&cols=lean&exclude_quality=0,200,950706,,elapsed=6.59s
+2026-12-26T13:45:15+00:00,gaia_epoch,441738417,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/17345488/gaia/photometry?format=csv,200,18288,,elapsed=1.06s
+2026-12-26T13:45:17+00:00,gaia_epoch,170185718,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/33100120/gaia/photometry?format=csv,200,27420,,elapsed=1.06s
+2026-12-26T13:45:19+00:00,gaia_epoch,387107961,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/154205963/gaia/photometry?format=csv,200,27469,,elapsed=1.06s
+2026-12-26T13:45:21+00:00,gaia_epoch,176615103,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/50985823/gaia/photometry?format=csv,200,28402,,elapsed=1.11s
+2026-12-26T13:45:23+00:00,gaia_epoch,187261476,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/2082029/gaia/photometry?format=csv,200,19410,,elapsed=0.92s
+2026-12-26T13:45:25+00:00,gaia_epoch,430002604,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/36839275/gaia/photometry?format=csv,200,26502,,elapsed=0.98s
+2026-12-26T13:45:27+00:00,gaia_epoch,431878376,gaia_dr4_photometry,GET,https://asassn-v3.ifa.hawaii.edu/v3/stars/119002692/gaia/photometry?format=csv,200,21299,,elapsed=1.11s
+2026-12-26T13:45:33+00:00,asas3,187261476,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,343,,elapsed=0.60s
+2026-12-26T13:45:40+00:00,asas3,387107961,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,1017,,elapsed=0.50s
+2026-12-26T13:45:44+00:00,asas3,387107961,lightcurve_link,GET,"https://www.astrouw.edu.pl/cgi-asas/asas_variable/185538-6228.8,asas3,0,0,500,0,0",200,2315,,elapsed=0.45s
+2026-12-26T13:45:53+00:00,asas3,387107961,lightcurve_data,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?185538-6228.8,asas3",ERR,0,,ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:46:01+00:00,asas3,387107961,lightcurve_data_curl,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?185538-6228.8,asas3",000,0,,curl rc=35 elapsed=0.14s curl: (35) schannel: AcquireCredentialsHandle failed: SEC_E_NO_CREDENTIALS (0x8009030e) - No credent
+2026-12-26T13:46:12+00:00,asas3,387107961,lightcurve_data_stream,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?185538-6228.8,asas3",200,64838,,elapsed=5.66s ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:46:26+00:00,asas3,441738417,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,344,,elapsed=0.64s
+2026-12-26T13:46:26+00:00,asas3,441738417,lightcurve_link,GET,"https://www.astrouw.edu.pl/cgi-asas/asas_variable/171622+7406.6,asas3,0,0,500,0,0",200,2315,,elapsed=0.47s
+2026-12-26T13:46:35+00:00,asas3,441738417,lightcurve_data,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?171622+7406.6,asas3",200,1309,,elapsed=8.61s ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:46:38+00:00,asas3,170185718,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,344,,elapsed=0.77s
+2026-12-26T13:46:38+00:00,asas3,170185718,lightcurve_link,GET,"https://www.astrouw.edu.pl/cgi-asas/asas_variable/195215+3700.1,asas3,0,0,500,0,0",200,2315,,elapsed=0.47s
+2026-12-26T13:46:44+00:00,asas3,170185718,lightcurve_data,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?195215+3700.1,asas3",200,1309,,elapsed=5.59s ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:46:46+00:00,asas3,176615103,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,895,,elapsed=0.53s
+2026-12-26T13:46:47+00:00,asas3,176615103,lightcurve_link,GET,"https://www.astrouw.edu.pl/cgi-asas/asas_variable/055010-0036.7,asas3,0,0,500,0,0",200,2315,,elapsed=0.43s
+2026-12-26T13:46:56+00:00,asas3,176615103,lightcurve_data,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?055010-0036.7,asas3",200,46121,,elapsed=9.19s ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:46:59+00:00,asas3,430002604,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,344,,elapsed=0.63s
+2026-12-26T13:46:59+00:00,asas3,430002604,lightcurve_link,GET,"https://www.astrouw.edu.pl/cgi-asas/asas_variable/213436+5851.6,asas3,0,0,500,0,0",200,2315,,elapsed=0.57s
+2026-12-26T13:47:06+00:00,asas3,430002604,lightcurve_data,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?213436+5851.6,asas3",200,1309,,elapsed=6.67s ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:47:08+00:00,asas3,431878376,catalogue_search,POST,https://www.astrouw.edu.pl/cgi-asas/asas_cat_input,200,1136,,elapsed=0.59s
+2026-12-26T13:47:09+00:00,asas3,431878376,lightcurve_link,GET,"https://www.astrouw.edu.pl/cgi-asas/asas_variable/080049-1933.6,asas3,0,0,500,0,0",200,2315,,elapsed=0.48s
+2026-12-26T13:47:19+00:00,asas3,431878376,lightcurve_data,POST,"https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?080049-1933.6,asas3",200,82026,,elapsed=10.05s ChunkedEncodingError(ProtocolError('Response ended prematurely'))
+2026-12-26T13:47:47+00:00,gaia_tap,all,gaia_dr4_astrophys,GET,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cbp_rp%2Cruwe%2Cteff_gspphot%2Cradius_flame%2Cmass_flame%2Clum_flame%2Clogg_gspphot%2Cnon_single_star+FROM+gaiadr4.gaia_source+WHERE+source_id+IN+%281655316649698547456%2C2071793203160079488%2C6439558201924841600%2C3218288096622787712%2C200346136869087616%2C2179412645344498944%2C5714116987015726464%29,400,1157,,elapsed=7.00s
+2026-12-26T13:48:08+00:00,gaia_tap,all,gaia_dr4_astrophys_retry,GET,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+gaiadr4.gaia_source+WHERE+source_id+IN+%281655316649698547456%2C2071793203160079488%2C6439558201924841600%2C3218288096622787712%2C200346136869087616%2C2179412645344498944%2C5714116987015726464%29,200,9775,,elapsed=16.19s
+2026-12-26T13:49:34+00:00,asassnv3,all,flags_docs,GET,https://asassn-v3.ifa.hawaii.edu/docs/flags.html,200,22792,,elapsed=0.89s
+2026-12-26T14:01:43+00:00,gaia_tap,all,nss_column_units,GET,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name%2Cunit%2Cdescription+FROM+tap_schema.columns+WHERE+table_name%3D%27gaiadr4.nss_two_body_orbit%27+AND+column_name+IN+%28%27semi_major_axis%27%2C%27semi_major_axis_error%27%2C%27semi_amplitude_primary%27%2C%27mass_function%27%2C%27mass_ratio%27%2C%27ref_flux_g%27%2C%27parallax%27%29,503,1151,,elapsed=0.58s
+2026-12-26T14:06:22+00:00,gaia_tap,all,nss_column_units_retry,GET,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name%2Cunit%2Cdescription+FROM+tap_schema.columns+WHERE+table_name%3D%27gaiadr4.nss_two_body_orbit%27+AND+column_name+IN+%28%27semi_major_axis%27%2C%27semi_major_axis_error%27%2C%27semi_amplitude_primary%27%2C%27mass_function%27%2C%27mass_ratio%27%2C%27g_luminosity_ratio%27%29,503,1151,,elapsed=0.67s

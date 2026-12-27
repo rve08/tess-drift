@@ -1,0 +1,11 @@
+cache/
+.venv*/
+*.fits
+*.npz
+__pycache__/
+.env
+*.key
+*.pem
+*.aux
+*.log
+*.out

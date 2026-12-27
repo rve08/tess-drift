@@ -1,0 +1,16 @@
+{
+  "tic": "219469945",
+  "saved_before_reading_rest_of_claude5_report": true,
+  "own_tess_short_pair_oc_sinusoid": {
+    "pair": "short 2.71785 d",
+    "P_out_d": 468.2,
+    "oc_amplitude_s": 253.5,
+    "oc_chi2": 37.3,
+    "linear_chi2": 495.7,
+    "n_oc": 12,
+    "sectors": [24, 25, 50, 51, 77, 78],
+    "note": "six-sector O-C; many aliases possible, 3 seasons only"
+  },
+  "long_pair_period_refined_from_masked_data": 14.976245,
+  "long_pair_eclipses": "shallow, 1.4% secondary; timing noisy; not yet fitted"
+}

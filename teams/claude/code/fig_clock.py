@@ -1,0 +1,20 @@
+import sys,json,numpy as np,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt;sys.path.insert(0,'claude');import shared as sh,importlib.util as iu
+src=open('claude/v548.py').read().split("def derive")[0].split("B=json.load")[0];exec(src)
+q=json.load(open('data/v548_best.json'))['q'];P,ec,es,Tp,Ap,Aq=q;e=np.hypot(ec,es);w=np.arctan2(es,ec);yr=lambda t:2014.94+(np.asarray(t)+57000-57000)/365.25+0.0
+yr=lambda t:2014.9356+np.asarray(t)/365.25          # BTJD 0 = 9 Dec 2014
+# eclipse delays: per sector mean of all eclipses, minus the straight clock of the joint fit
+y=np.r_[pri[:,2],sec[:,2]];n=np.r_[pri[:,1],sec[:,1]];k=np.r_[np.zeros(len(pri)),np.ones(len(sec))];s=np.r_[np.hypot(pri[:,3]*86400,9),np.hypot(sec[:,3]*86400,22)]/86400;S=np.r_[pri[:,0],sec[:,0]];d=y-Ap/86400*shape(y,P,e,w,Tp);X=np.c_[np.ones(len(y)),n,k];c=np.linalg.lstsq(X/s[:,None],d/s,rcond=None)[0];oc=(y-X@c)*86400
+E=[(np.average(y[S==u],weights=1/s[S==u]**2),np.average(oc[S==u],weights=1/s[S==u]**2),np.sqrt(1/np.sum(1/s[S==u]**2))*86400) for u in np.unique(S)]
+d2=pul+Aq*shape(Tpul,P,e,w,Tp);X2=np.c_[np.ones(len(d2)),(Tpul-2800)/1000];c2=np.linalg.lstsq(X2/ep[:,None],d2/ep,rcond=None)[0];pu=pul-X2@c2
+g=np.linspace(1500,3750,600);mE,mP=Ap*shape(g,P,e,w,Tp),-Aq*shape(g,P,e,w,Tp);W={t:json.load(open(f'data/who_{t}.json')) for t in('165310952','289722957')}
+json.dump(dict(ecl=[[float(yr(a)),float(b),float(max(z,4))] for a,b,z in E],pul=[[float(yr(a)),float(b),float(z)] for a,b,z in zip(Tpul,pu,ep)],curve=[[float(yr(a)),float(b),float(z)] for a,b,z in zip(g[::6],mE[::6],mP[::6])],who=W),open('data/page_clock.json','w'))
+plt.rcParams.update({'font.family':'Inter','font.size':14,'axes.edgecolor':'#c3c2b7','text.color':'#0b0b0b','axes.labelcolor':'#52514e','xtick.color':'#52514e','ytick.color':'#52514e','axes.spines.top':False,'axes.spines.right':False})
+f=plt.figure(figsize=(11,11.4),facecolor='#fcfcfb');G=f.add_gridspec(2,2,height_ratios=[1.25,1],hspace=.42,wspace=.22,left=.09,right=.975,top=.875,bottom=.085);a=f.add_subplot(G[0,:]);a.set_facecolor('#fcfcfb')
+a.plot(yr(g),mE/60,c='#2a78d6',lw=2,alpha=.55);a.plot(yr(g),mP/60,c='#eb6834',lw=2,alpha=.55);a.axhline(0,c='#c3c2b7',lw=1)
+a.errorbar([yr(x[0]) for x in E],[x[1]/60 for x in E],[x[2]/60 for x in E],fmt='o',ms=9,mfc='#2a78d6',mec='#fcfcfb',ecolor='#2a78d6',label='eclipses of the pair');a.errorbar(yr(Tpul),pu/60,ep/60,fmt='s',ms=9,mfc='#eb6834',mec='#fcfcfb',ecolor='#eb6834',label='pulses')
+a.set_ylabel('minutes late (+) or early (−)');a.set_title('V548 Cygni: when the pulses run late, the eclipses run early',loc='left',fontsize=16);a.grid(color='#e1e0d9',lw=.8);a.set_axisbelow(True);a.legend(frameon=False,loc='upper right',ncol=2,bbox_to_anchor=(1,1.02));a.set_xlim(2019,2025.2);a.text(2019.05,16.2,'Lines: one shared orbit of 5.50 years.\nTESS did not watch this star in 2020 and 2021.',fontsize=11.5,color='#52514e');a.set_ylim(-27,23)
+for i,(t,nm,ti) in enumerate((('165310952','V548 Cygni','V548 Cygni: the pulses stay'),('289722957','AK Draconis','AK Draconis: the pulses fade'))):
+    b=f.add_subplot(G[1,i]);b.set_facecolor('#fcfcfb');R=np.array(W[t]);ref=np.mean([r[1] for r in R if .11<min(r[0]%1,1-r[0]%1) and abs(r[0]-.5)>.11]);R=R[np.argsort(R[:,0])];m=np.abs(R[:,0])<.1;x=R[m,0]*100
+    b.plot(x,R[m,3]*100,'-',c='#898781',lw=2.5,label='light of all stars together');b.errorbar(x,R[m,1]/ref*100,R[m,2]/ref*100,fmt='s',ms=8,mfc='#eb6834',mec='#fcfcfb',ecolor='#eb6834',label='strength of the pulses');b.set_ylim(0,150);b.set_title(ti,loc='left',fontsize=16);b.grid(color='#e1e0d9',lw=.8);b.set_axisbelow(True);b.set_xlabel('percent of an orbit from mid-eclipse')
+    if i==0:b.set_ylabel('percent of normal');b.legend(frameon=False,loc='lower right',fontsize=11.5)
+f.text(.09,.955,'Which star is pulsating?',fontsize=21,fontweight='bold');f.text(.09,.92,'Pulse and eclipse timing from NASA\u2019s TESS telescope. Bars show 1-sigma errors.',fontsize=12.5,color='#52514e');f.savefig('/mnt/user-data/outputs/tess-drift/teams/claude/second_clock.png',dpi=85);print(len(E),Ap,Aq,e,P)

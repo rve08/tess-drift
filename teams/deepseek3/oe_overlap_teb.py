@@ -1,0 +1,10 @@
+import pandas as pd, numpy as np, re, requests, pathlib
+j=pd.read_csv("cache/odd_eclipses/scanangle_eb_join.csv",dtype={"source_id":str})
+tic=pd.read_csv("cache/odd_eclipses/scanangle_tics.csv",dtype=str)
+m=tic.drop_duplicates("GAIA")[["GAIA","ID","ra","dec","Tmag","Teff","logg","contratio"]].rename(columns={"GAIA":"source_id","ID":"tic"})
+j=j.merge(m,on="source_id",how="left")
+teb=pd.read_csv("cache/odd_eclipses/tesseb_index/tesseb_tics.csv",dtype=str)
+teb["tic"]=teb.tic.str.lstrip("0")
+j["in_tesseb"]=j.tesseb if "tesseb" in j else j.tic.isin(set(teb.tic))
+print(j[["source_id","tic","period","frequency","in_tesseb"]].to_string(index=False))
+print("TESS EB 10 already in Gaia EB 9:", set(m.tic)&set(j.tic))

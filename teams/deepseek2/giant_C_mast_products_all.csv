@@ -1,0 +1,11 @@
+sequence_number,obs_collection,provenance_name,t_exptime,project,dataURL,target_name,obs_id
+7,HLSP,QLP,1800,TESS,mast:HLSP/qlp/s0007/0000/0001/5008/5705/hlsp_qlp_tess_ffi_s0007-0000000150085705_tess_v01_llc.fits,150085705,hlsp_qlp_tess_ffi_s0007-0000000150085705_tess_v01_llc
+8,HLSP,QLP,1800,TESS,mast:HLSP/qlp/s0008/0000/0001/5008/5705/hlsp_qlp_tess_ffi_s0008-0000000150085705_tess_v01_llc.fits,150085705,hlsp_qlp_tess_ffi_s0008-0000000150085705_tess_v01_llc
+34,HLSP,QLP,600,TESS,mast:HLSP/qlp/s0034/0000/0001/5008/5705/hlsp_qlp_tess_ffi_s0034-0000000150085705_tess_v01_llc.fits,150085705,hlsp_qlp_tess_ffi_s0034-0000000150085705_tess_v01_llc
+7,HLSP,GSFC-ELEANOR-LITE,1800,TESS,mast:HLSP/gsfc-eleanor-lite/s0007/0000/0001/5008/5705/hlsp_gsfc-eleanor-lite_tess_ffi_s0007-0000000150085705_tess_v1.0_lc.fits,150085705,hlsp_gsfc-eleanor-lite_tess_ffi_s0007-0000000150085705_tess_v1.0_lc
+8,HLSP,GSFC-ELEANOR-LITE,1800,TESS,mast:HLSP/gsfc-eleanor-lite/s0008/0000/0001/5008/5705/hlsp_gsfc-eleanor-lite_tess_ffi_s0008-0000000150085705_tess_v1.0_lc.fits,150085705,hlsp_gsfc-eleanor-lite_tess_ffi_s0008-0000000150085705_tess_v1.0_lc
+61,HLSP,QLP,200,TESS,mast:HLSP/qlp/s0061/0000/0001/5008/5705/hlsp_qlp_tess_ffi_s0061-0000000150085705_tess_v01_llc.fits,150085705,hlsp_qlp_tess_ffi_s0061-0000000150085705_tess_v01_llc
+7,HLSP,TGLC,1800,TESS,mast:HLSP/tglc/s0007/cam3-ccd1/0055/9382/6360/4873/hlsp_tglc_tess_ffi_gaiaid-5593826360487373696-s0007-cam3-ccd1_tess_v1_llc.fits,150085705,hlsp_tglc_tess_ffi_gaiaid-5593826360487373696-s0007-cam3-ccd1_tess_v1_llc
+8,HLSP,TGLC,1800,TESS,mast:HLSP/tglc/s0008/cam3-ccd2/0055/9382/6360/4873/hlsp_tglc_tess_ffi_gaiaid-5593826360487373696-s0008-cam3-ccd2_tess_v1_llc.fits,150085705,hlsp_tglc_tess_ffi_gaiaid-5593826360487373696-s0008-cam3-ccd2_tess_v1_llc
+7,HLSP,T16,1800,TESS,mast:HLSP/t16/s0007/cam3-ccd1/0055/9382/6360/4873/hlsp_t16_tess_ffi_s0007-cam3-ccd1-05593826360487373696_tess_v01_llc.fits,150085705,hlsp_t16_tess_ffi_s0007-cam3-ccd1-05593826360487373696_tess_v01
+8,HLSP,T16,1800,TESS,mast:HLSP/t16/s0008/cam3-ccd2/0055/9382/6360/4873/hlsp_t16_tess_ffi_s0008-cam3-ccd2-05593826360487373696_tess_v01_llc.fits,150085705,hlsp_t16_tess_ffi_s0008-cam3-ccd2-05593826360487373696_tess_v01

@@ -1,0 +1,11 @@
+column_name,description,unit
+mass_function,The spectroscopic mass function of the SB1 solution,solMass
+flux_factor_cms_vim,Fcms / Fg flux factor,
+mass_ratio_error,Standard error of Mass ratio,
+center_of_mass_velocity_error,Standard error of the velocity of the centre of mass,km.s**-1
+semi_major_axis_error,Standard error of Angular semi-major axis of the photocentre or of the variable component,mas
+ref_flux_g,Reference flux in the G band,k'electron'.s**-1
+flux_factor_cms_vim_error,Standard error of reference flux factor,
+center_of_mass_velocity,The velocity of the centre of mass,km.s**-1
+mass_ratio,Mass ratio,
+semi_major_axis,Angular semi-major axis of the photocentre or of the variable component,mas

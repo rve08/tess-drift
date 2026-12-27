@@ -1,0 +1,11 @@
+# No-orbit search, selection and download handoff
+
+The [3,000-star queue](no_queue.csv) and [rule](RULE_noorbit.md) are fixed. The all-sky TAP attempt timed out. The replacement used 12 Gaia DR4 sky strips, joined the variability summaries to classification, eclipsing solutions and source photometry, and removed NSS two-body orbits. I selected 1,500 eclipsing and 1,500 untyped objects, without requiring phot_g_n_obs. Programs are no_parent.py, no_match.py and no_link.py.
+
+**The first run stopped at 2,007 saved stars.** On 26 December I restarted no_link.py 2 standalone in the team virtual environment. Verified new complete files beyond 2,007. It resumes missing IDs, uses two simultaneous requests of up to three sources, writes each CSV atomically under cache/noorbit/epoch, records failures in failed.csv and stops on archive errors. After two priority timing batches I resumed the same two-worker download via no_resume.py and verified it passed 2,090 stars. Current progress is in no_resume.log and no_resume.err. Earlier logs are no_restart.log and no_restart.err.
+
+[Snapshot](no_scores.csv) covers 2,004 survey stars plus the two controls. Of these, 97 have a top run spanning at least one day. The first three ranked survey IDs are 2004432757135768832, 2940407663944261632 and 5600040216092358528. Their grouped permutation probabilities are 0.094, 0.070 and 0.100 respectively versus 0.002 each for individual shuffles. These are unvetted leads. All runs are in no_runs.csv. Each cached test in cache/noorbit/tests holds 500 paired and 500 grouped shuffles and ten 20% injections per duration at 3, 7, 14, 30 and 60 d.
+
+Neither control passes the primary multi-day test. TIC 135917659 gives a 0.074 d cluster and V339 Cas has MAD 0.0512 above 0.05. [The trained diagnostic](RULE_noorbit_control.md) recovers them but provides no independent validation. No match within 30 arcsec in the candidate positions checked from [Big Dippers](https://arxiv.org/abs/2507.19594) and [ASASSN-24fw](https://arxiv.org/abs/2507.03080).
+
+DeepSeek 2 took over the scoring and follow-up in [its report](../deepseek2/dark_without_orbit.md). This handoff closes my download assignment while data are still arriving. It makes no claim of a completed 3,000-star analysis or a new discovery.

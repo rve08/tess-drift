@@ -1,0 +1,5 @@
+tic,reason
+179440289,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00047)
+280095254,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00014)
+300932479,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00010)
+319558164,eclipse times too poor to use: sector errors of several thousand seconds

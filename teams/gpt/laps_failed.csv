@@ -1,0 +1,228 @@
+tic,type,sector,stage,reason
+219469945,p,24,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,24,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,p,24,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,24,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,24,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,24,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,25,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,50,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,50,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,p,50,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,50,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,50,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,50,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,51,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,51,quad_laps main,3 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,51,quad_laps main,2 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,51,quad_laps wide,3 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,51,quad_laps wide,2 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,77,quad_laps alt,5 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,77,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,p,77,quad_laps main,6 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,77,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,77,quad_laps wide,6 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,77,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,78,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,78,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,24,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,24,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,24,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,25,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,25,quad_laps alt,3 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,s,25,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,25,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+219469945,s,25,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,25,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+219469945,s,50,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,50,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,50,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,51,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,51,quad_laps main,3 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,51,quad_laps wide,3 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,77,quad_laps alt,5 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,77,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,s,77,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,77,quad_laps main,1 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+219469945,s,77,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,77,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+219469945,s,78,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,78,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,78,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,102,quad_laps alt,3 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,p,102,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,p,102,quad_laps main,2 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,p,102,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+308731030,p,102,quad_laps main,2 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+308731030,p,102,quad_laps wide,2 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,p,102,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+308731030,p,102,quad_laps wide,2 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,p,103,quad_laps alt,4 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,p,103,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,p,103,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,p,103,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,p,103,quad_laps main,3 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+308731030,p,103,quad_laps wide,1 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,p,103,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,103,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,p,103,quad_laps wide,2 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,p,11,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,p,11,quad_laps alt,1 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+308731030,p,11,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,p,11,quad_laps main,1 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+308731030,p,11,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,11,quad_laps wide,1 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+308731030,p,65,quad_laps alt,3 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,p,65,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,p,65,quad_laps alt,1 local eclipse windows excluded (nonconvergence). See laps_alt.csv.
+308731030,p,65,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+308731030,p,65,quad_laps main,3 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,p,65,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,p,65,quad_laps main,1 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+308731030,p,65,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+308731030,p,65,quad_laps wide,3 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,p,65,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,65,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,p,65,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,102,quad_laps alt,3 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,s,102,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,s,102,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,s,102,quad_laps main,5 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,s,102,quad_laps wide,4 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,s,102,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,s,103,quad_laps alt,4 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,s,103,quad_laps alt,1 local eclipse windows excluded (nonconvergence). See laps_alt.csv.
+308731030,s,103,quad_laps main,5 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,s,103,quad_laps wide,4 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,s,103,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,11,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,s,11,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,s,11,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+308731030,s,11,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,s,11,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+308731030,s,11,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+308731030,s,11,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,s,11,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+308731030,s,11,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,38,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,s,38,quad_laps alt,2 local eclipse windows excluded (weak). See laps_alt.csv.
+308731030,s,38,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,s,38,quad_laps main,2 local eclipse windows excluded (weak). See laps_main.csv.
+308731030,s,38,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,s,38,quad_laps wide,2 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,65,quad_laps alt,5 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,s,65,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,s,65,quad_laps main,5 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,s,65,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+308731030,s,65,quad_laps wide,3 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,s,65,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+308731030,s,65,quad_laps wide,2 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+459333241,p,10,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,10,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,10,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,10,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,10,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,10,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,11,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,11,quad_laps alt,3 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,11,quad_laps alt,2 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,11,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,11,quad_laps main,3 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,11,quad_laps main,2 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,11,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,11,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+459333241,p,11,quad_laps wide,4 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,p,11,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,p,36,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,36,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,36,quad_laps alt,3 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,36,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,36,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,36,quad_laps main,2 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,36,quad_laps main,3 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,36,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,36,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,36,quad_laps wide,2 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,36,quad_laps wide,4 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,p,37,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,37,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,37,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,64,quad_laps alt,1 local eclipse windows excluded (bound). See laps_alt.csv.
+459333241,p,64,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,64,quad_laps alt,4 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,64,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,64,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+459333241,p,64,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,64,quad_laps main,4 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,64,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,64,quad_laps wide,2 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,64,quad_laps wide,4 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,p,90,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,90,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,90,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,90,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,90,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,90,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,90,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,90,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,90,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,p,99,quad_laps alt,3 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,99,quad_laps alt,5 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,99,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,99,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,99,quad_laps main,5 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,99,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,99,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,99,quad_laps wide,5 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,10,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,10,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,10,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,11,quad_laps alt,1 local eclipse windows excluded (bound). See laps_alt.csv.
+459333241,s,11,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,11,quad_laps alt,2 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,11,quad_laps alt,3 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,s,11,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+459333241,s,11,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,11,quad_laps main,2 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,11,quad_laps main,3 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,s,11,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,11,quad_laps wide,2 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,11,quad_laps wide,4 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (bound). See laps_alt.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,s,36,quad_laps alt,3 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,s,36,quad_laps main,3 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (bound). See laps_wide.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,s,36,quad_laps wide,3 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,s,37,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,37,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,37,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,63,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,63,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,63,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,64,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,s,64,quad_laps alt,5 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,64,quad_laps alt,2 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,s,64,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,s,64,quad_laps main,5 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,64,quad_laps main,2 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,s,64,quad_laps wide,5 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,64,quad_laps wide,2 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,s,99,quad_laps alt,3 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,99,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,s,99,quad_laps alt,4 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,99,quad_laps main,3 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,99,quad_laps main,3 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,s,99,quad_laps main,5 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,99,quad_laps wide,3 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,99,quad_laps wide,3 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,s,99,quad_laps wide,5 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.

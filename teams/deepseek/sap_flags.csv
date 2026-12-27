@@ -1,0 +1,19 @@
+tic,class,delta_bic,peak_to_peak_s,median_err_s,r_ps,note
+427240420,U,480.315540,171.385892,5.667383,0.360329,SAP_FLUX; flagged=True; n_p=10; n_s=9; n_shared=9; min_loo=284.822; rule1=True; rule2=True; rule3=True; rule4=True
+155894704,U,1279.205895,172.457965,5.139808,,SAP_FLUX; flagged=True; n_p=9; n_s=0; n_shared=0; min_loo=789.712; rule1=True; rule2=True; rule3=True; rule4=True
+141622065,U,698.096518,309.501485,17.906370,,SAP_FLUX; flagged=True; n_p=26; n_s=0; n_shared=0; min_loo=556.196; rule1=True; rule2=True; rule3=True; rule4=True
+30313682,U,1218.746435,440.989957,17.216793,,SAP_FLUX; flagged=True; n_p=27; n_s=0; n_shared=0; min_loo=800.484; rule1=True; rule2=True; rule3=True; rule4=True
+159298033,U,6028.740454,348.848411,5.703213,,SAP_FLUX; flagged=True; n_p=14; n_s=0; n_shared=0; min_loo=4873.951; rule1=True; rule2=True; rule3=True; rule4=True
+278296621,U,4843.542661,527.533089,7.927059,,SAP_FLUX; flagged=True; n_p=9; n_s=0; n_shared=0; min_loo=2062.834; rule1=True; rule2=True; rule3=True; rule4=True
+220430912,A,2803.963889,728.450833,8.407652,-0.972220,SAP_FLUX; flagged=True; n_p=24; n_s=24; n_shared=24; min_loo=2420.831; rule1=True; rule2=True; rule3=True; rule4=True
+140659978,U,78.484185,569.328047,16.407362,-0.004030,SAP_FLUX; flagged=True; n_p=35; n_s=34; n_shared=34; min_loo=38.096; rule1=True; rule2=True; rule3=True; rule4=True
+289722957,U,3089.957153,231.791028,5.875832,,SAP_FLUX; flagged=True; n_p=27; n_s=0; n_shared=0; min_loo=2757.414; rule1=True; rule2=True; rule3=True; rule4=True
+199662929,U,1165.081219,296.000613,9.515101,,SAP_FLUX; flagged=True; n_p=16; n_s=0; n_shared=0; min_loo=753.970; rule1=True; rule2=True; rule3=True; rule4=True
+25078924,N,25.859666,167.999095,11.443592,-0.018278,SAP_FLUX; flagged=False; n_p=43; n_s=36; n_shared=36; min_loo=-2.345; rule1=True; rule2=True; rule3=True; rule4=False
+243248327,U,97.442925,321.855964,35.416105,0.652227,SAP_FLUX; flagged=True; n_p=11; n_s=5; n_shared=5; min_loo=18.525; rule1=True; rule2=True; rule3=True; rule4=True
+201176965,U,994.209218,166.985481,5.813626,,SAP_FLUX; flagged=True; n_p=10; n_s=0; n_shared=0; min_loo=534.010; rule1=True; rule2=True; rule3=True; rule4=True
+372758722,U,89.113427,229.794502,16.305756,0.009527,SAP_FLUX; flagged=True; n_p=11; n_s=5; n_shared=5; min_loo=61.077; rule1=True; rule2=True; rule3=True; rule4=True
+417765877,T,972.689330,232.248844,8.759786,0.867025,SAP_FLUX; flagged=True; n_p=9; n_s=8; n_shared=8; min_loo=726.436; rule1=True; rule2=True; rule3=True; rule4=True
+167692429,U,380083.581959,17381.631335,19.669126,0.358547,SAP_FLUX; flagged=True; n_p=30; n_s=24; n_shared=24; min_loo=244577.880; rule1=True; rule2=True; rule3=True; rule4=True
+256368884,U,40.813445,329.407816,22.896158,-0.315377,SAP_FLUX; flagged=True; n_p=25; n_s=21; n_shared=21; min_loo=28.008; rule1=True; rule2=True; rule3=True; rule4=True
+364186197,U,270.210880,24268.334283,42.208668,-0.175547,SAP_FLUX; flagged=True; n_p=15; n_s=18; n_shared=15; min_loo=161.228; rule1=True; rule2=True; rule3=True; rule4=True

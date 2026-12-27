@@ -1,0 +1,8 @@
+RULE (claude1, 27 Dec 2026, before any light curve of this sample)
+Question: in Gaia DR4 stars (G<14.5) whose longest NSS period N is SHORTER than the eclipse period E and not within 1% of k or 1/k (k=1..10), which period do TESS eclipses follow?
+Universe: 741 such stars; tested part: N<13 d. Sample: 200 at random, numpy default_rng(20261227), stars already used in earlier samples (A, B, S, GPT) left out.
+Light: up to 3 sectors per star, TESS-SPOC, SPOC or QLP, quality 0, normalised, rolling-median trend of 3 d not removed if it would eat eclipses: only a straight line per half sector is removed.
+Score per sector for a trial period P (needs 2 cycles in the sector): odd cycles predict even cycles and vice versa with a 60-bin median template; score = 1 - residual variance / variance. Trial periods: N,2N,N/2 and E,2E,E/2, each refined by +-0.5%. Star score = median over sectors.
+ORBIT: best N-family score >= 0.15 and at least twice the E-family score (E not testable counts as 0 only if the N-family dips repeat at least 3 times).
+ECLIPSE PERIOD: the reverse. BOTH: each >= 0.15 and within a factor 2. NONE: neither reaches 0.15.
+Control: same code with N replaced by the N of another star of the sample (3 draws each).

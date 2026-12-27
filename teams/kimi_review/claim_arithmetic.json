@@ -1,0 +1,97 @@
+{
+  "v548cyg": {
+    "delay_ratio_expected": 2.0442477876106198,
+    "relative_a_AU": 5.940489025480229,
+    "angular_relative_orbit_mas": 10.027545475010626,
+    "pair_a_AU": 1.9513815694164705,
+    "third_a_AU": 3.9891074560637585,
+    "pair": {
+      "ltt_seconds": 645.2254360868528,
+      "K_kms": 7.66854293238934
+    },
+    "third": {
+      "ltt_seconds": 1319.0006702306462,
+      "K_kms": 15.67640192373396
+    },
+    "minimum_mutual_inclination_deg": 43.0,
+    "one_of_400_naive_p": 0.0025,
+    "one_of_400_plus_one_p": 0.004987531172069825,
+    "at_least_one_among_17_naive_p": 0.04166053263253633
+  },
+  "tilted": {
+    "260502102": {
+      "total_mass": 2.2032,
+      "a_recomputed_AU": 7.4604024829808635,
+      "a_reported_AU": 7.4687,
+      "pair_a_recomputed_AU": 2.2602662751405806,
+      "pair_a_reported_AU": 2.2613,
+      "scales_recomputed": {
+        "ltt_seconds": 1083.6214712656786,
+        "K_kms": 5.270510231941762
+      },
+      "K_reported": 5.2635,
+      "ltt_reported": 1084.6951
+    },
+    "141685465": {
+      "total_mass": 2.3306,
+      "a_recomputed_AU": 5.1418670784651095,
+      "a_reported_AU": 5.1441,
+      "pair_a_recomputed_AU": 1.0901040605293104,
+      "pair_a_reported_AU": 1.0896,
+      "scales_recomputed": {
+        "ltt_seconds": 527.4584844951999,
+        "K_kms": 4.138298115707454
+      },
+      "K_reported": 4.1375,
+      "ltt_reported": 527.4344
+    },
+    "373915220": {
+      "total_mass": 3.0892999999999997,
+      "a_recomputed_AU": 5.16654903945616,
+      "a_reported_AU": 5.1639,
+      "pair_a_recomputed_AU": 1.9416577978210605,
+      "pair_a_reported_AU": 1.9431,
+      "scales_recomputed": {
+        "ltt_seconds": 849.4501909053423,
+        "K_kms": 7.99150216457089
+      },
+      "K_reported": 7.9943,
+      "ltt_reported": 849.4645
+    }
+  },
+  "tilted_inconsistencies": {
+    "141685465_period_change_days": 120.57229999999981,
+    "141685465_period_fractional_change": 0.0451750843012364,
+    "373915220_preposition_median_days": 3226,
+    "373915220_final_days": 2440.4,
+    "373915220_below_preposition_68pct_days": 241.5999999999999
+  },
+  "tic26542657": {
+    "inner_a_AU": 0.12219831965972557,
+    "outer_relative_a_AU": 1.9067766745255452,
+    "outer_pair_a_AU": 0.5231589431911244,
+    "outer_pericenter_AU": 0.9877103174042324,
+    "pair_scales_at_i89": {
+      "ltt_seconds": 261.0190549226963,
+      "K_kms": 11.240094797427286
+    },
+    "sum_AB_radii_AU": 0.0133933536,
+    "central_transit_C_on_A_light_loss": 0.11079668897646007,
+    "occultation_C_light_loss": 0.044,
+    "mutual_inclination_recomputed_deg": 26.4194726420393,
+    "positions_minus_joint_period_days": -7.830000000000041,
+    "asassn_scale_sigma_from_one": 1.1612903225806455
+  },
+  "second_pairs": {
+    "350622185_period_ratio": 2.2424268355296935,
+    "298264838_separate_light_wave_ratio": 1.1013215859030836,
+    "298264838_ratio_minus_prediction_sigma": 1.6226138032305437,
+    "177118376_phase_error_seconds": 156.17181888,
+    "177118376_raw_depth_percent": 0.33774,
+    "177118376_separation_AU": 433.5793357933579,
+    "177118376_proper_motion_speed_kms": 0.8746254612546126,
+    "177118376_minimum_bound_mass_solar": 0.18539423770960423,
+    "177118376_two_in_200_upper_p": 0.004975124378109453,
+    "358018610_eclipse_duty_cycle_each": 0.016080303142091232
+  }
+}

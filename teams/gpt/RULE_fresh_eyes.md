@@ -1,0 +1,1 @@
+Read the seven assigned reports as open work. Rank by dependence on few epochs, an untested alternative or possible selection bias that could reverse a headline. Check prior reports for that exact failure. Pick three, freeze target-specific tests before examining numerical inputs. Use only local files, no imported team code. Separate loss of support from positive contradiction.

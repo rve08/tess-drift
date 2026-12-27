@@ -1,0 +1,20 @@
+star,band,mag,err_mag,source
+A,Gaia DR4 G,13.366152,,Gaia DR4 gaia_source
+A,Gaia DR4 BP,13.792281,,Gaia DR4 gaia_source
+A,Gaia DR4 RP,12.747665,,Gaia DR4 gaia_source
+A,2MASS J,11.97,0.023,"VizieR II/246/out, 0.21 arcsec, Q=AAA"
+A,2MASS H,11.682,0.023,"VizieR II/246/out, 0.21 arcsec, Q=AAA"
+A,2MASS Ks,11.584,0.024,"VizieR II/246/out, 0.21 arcsec, Q=AAA"
+A,AllWISE W1,11.533,0.023,"IRSA allwise_p3as_psd, 0.23 arcsec"
+A,AllWISE W2,11.517,0.021,"IRSA allwise_p3as_psd, 0.23 arcsec"
+A,AllWISE W3,11.245,0.121,"IRSA allwise_p3as_psd, 0.23 arcsec"
+B,Gaia DR4 G,13.626659,,Gaia DR4 gaia_source
+B,Gaia DR4 BP,14.04725,,Gaia DR4 gaia_source
+B,Gaia DR4 RP,13.006925,,Gaia DR4 gaia_source
+B,2MASS J,12.081,0.027,"VizieR II/246/out, 0.05 arcsec, Q=AAA"
+B,2MASS H,11.799,0.03,"VizieR II/246/out, 0.05 arcsec, Q=AAA"
+B,2MASS Ks,11.684,0.022,"VizieR II/246/out, 0.05 arcsec, Q=AAA"
+B,AllWISE W1,11.589,0.023,"IRSA allwise_p3as_psd, 0.08 arcsec"
+B,AllWISE W2,11.548,0.021,"IRSA allwise_p3as_psd, 0.08 arcsec"
+B,AllWISE W3,10.78,0.058,"IRSA allwise_p3as_psd, 0.08 arcsec"
+B,AllWISE W4,9.704,0.537,"IRSA allwise_p3as_psd, 0.08 arcsec, ph_qual C"

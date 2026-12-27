@@ -1,0 +1,7 @@
+scope,step,what_failed,how_it_was_handled
+Gaia TAP,sync ADQL batches,HTTP 503 on part of the 60 NSS batches and part of the source batches,retried with backoff; all 182 required Gaia sources have NSS rows; 39 extra NSS rows recovered by a second retry
+MAST,Observations.get_product_list for TESS SPOC,RemoteServiceError during product listing,used direct archive/SciServer/HLSP directory listings (archive.stsci.edu/missions/tess/tid and mast Download/file) instead
+TESS archive,TIC 243337122 / 356014478 / 230012179 / 259168350 sector 14 path,HTTP 404; the MAST aggregate pipeline row marked s0014 was not a real sector,used the actual sectors from the filenames (84-85 or 73-85); no real sector lost
+TIC 230012179,TESS clock,only two consecutive SPOC sectors (26.8 d baseline); only two times, null fit has zero degrees of freedom,no model/verdict; times are saved in who_times_tess_230012179.csv and verdict is CAN'T TELL
+TIC 356014478,QLP vs SPOC check,QLP sector 85 shift differs from SPOC by 0.00039 phase (about 320 s),removing QLP sectors 84-85 leaves paper dBIC 28.1 vs Gaia -10.5 (PAPER unchanged); reported
+KIC 8143170,Kepler quarter 5,two files for quarter 5 (long and short cadence),merged into one quarter (one time per quarter), so no double counting of the quarter

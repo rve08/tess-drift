@@ -1,0 +1,2199 @@
+tic,type,sector,stage,reason
+279569718,s,8,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,9,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,12,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,61,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,62,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,64,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,87,timing,"no eclipse passed coverage, convergence and S/N cuts"
+279569718,s,90,timing,"no eclipse passed coverage, convergence and S/N cuts"
+269031095,p,,eligibility,"only 6 primary sectors, need 7"
+230063769,p,77,timing,"no eclipse passed coverage, convergence and S/N cuts"
+259967623,s,24,timing,"no eclipse passed coverage, convergence and S/N cuts"
+259967623,s,57,timing,"no eclipse passed coverage, convergence and S/N cuts"
+164554097,s,26,timing,"no eclipse passed coverage, convergence and S/N cuts"
+164554097,s,40,timing,"no eclipse passed coverage, convergence and S/N cuts"
+167692429,s,87,local shape,unreliable folded dip fit
+167692429,s,88,local shape,unreliable folded dip fit
+167692429,s,89,local shape,no significant folded minimum
+167692429,s,90,local shape,unreliable folded dip fit
+167692429,s,93,local shape,no resolved sector dip of comparable depth
+167692429,s,94,local shape,no significant folded minimum
+167692429,s,95,local shape,unreliable folded dip fit
+167692429,s,96,local shape,no significant folded minimum
+167692429,s,97,local shape,no significant folded minimum
+167692429,s,98,local shape,no significant folded minimum
+197766143,p,,eligibility,"only 3 primary sectors, need 7"
+356524567,s,,shape,unreliable folded dip fit
+356524567,p,,eligibility,"only 6 primary sectors, need 7"
+300932479,p,,shape,no significant folded minimum
+300932479,s,,shape,no significant folded minimum
+300932479,,,ephemeris,insufficient sector timings to constrain shared period
+300932479,p,,eligibility,"only 0 primary sectors, need 7"
+167792080,p,13,timing,"no eclipse passed coverage, convergence and S/N cuts"
+167792080,p,88,timing,"no eclipse passed coverage, convergence and S/N cuts"
+167792080,p,95,timing,"no eclipse passed coverage, convergence and S/N cuts"
+167792080,s,,shape,no significant folded minimum
+364398410,s,,shape,unreliable folded dip fit
+48191564,s,15,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,41,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,53,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,74,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,75,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,79,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,80,timing,"no eclipse passed coverage, convergence and S/N cuts"
+48191564,s,86,timing,"no eclipse passed coverage, convergence and S/N cuts"
+231921891,p,,eligibility,"only 1 primary sectors, need 7"
+138430438,p,,eligibility,"only 6 primary sectors, need 7"
+355601117,p,,eligibility,"only 3 primary sectors, need 7"
+364395234,s,,shape,unreliable folded dip fit
+158988347,s,14,timing,"no eclipse passed coverage, convergence and S/N cuts"
+158988347,s,15,timing,"no eclipse passed coverage, convergence and S/N cuts"
+158988347,s,40,timing,"no eclipse passed coverage, convergence and S/N cuts"
+158988347,s,53,timing,"no eclipse passed coverage, convergence and S/N cuts"
+158988347,s,55,timing,"no eclipse passed coverage, convergence and S/N cuts"
+158988347,s,80,timing,"no eclipse passed coverage, convergence and S/N cuts"
+158988347,s,82,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,p,63,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,p,88,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,p,93,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,12,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,61,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,62,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,63,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,64,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,66,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,69,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,88,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,90,timing,"no eclipse passed coverage, convergence and S/N cuts"
+306580215,s,93,timing,"no eclipse passed coverage, convergence and S/N cuts"
+280095254,s,,shape,no significant folded minimum
+272672133,s,,shape,no significant folded minimum
+364186197,s,,shape,no significant folded minimum
+319558164,p,66,timing,"no eclipse passed coverage, convergence and S/N cuts"
+319558164,p,69,timing,"no eclipse passed coverage, convergence and S/N cuts"
+319558164,p,,eligibility,"only 3 primary sectors, need 7"
+28449295,s,14,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,15,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,41,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,54,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,55,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,56,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,76,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,81,timing,"no eclipse passed coverage, convergence and S/N cuts"
+28449295,s,83,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,24,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,25,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,41,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,47,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,48,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,49,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,50,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,51,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,52,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,54,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,55,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,56,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,57,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,58,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,59,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,60,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,73,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,74,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,75,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,76,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,77,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,78,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,79,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,81,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,82,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,83,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,84,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,85,timing,"no eclipse passed coverage, convergence and S/N cuts"
+256516208,s,86,timing,"no eclipse passed coverage, convergence and S/N cuts"
+71298511,p,,eligibility,"only 3 primary sectors, need 7"
+325205605,p,,eligibility,"only 4 primary sectors, need 7"
+278289141,s,,shape,unreliable folded dip fit
+219421171,p,,eligibility,"only 3 primary sectors, need 7"
+199549116,s,,shape,unreliable folded dip fit
+179440289,s,7,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,61,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,62,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,64,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,66,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,67,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,68,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,87,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,88,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,89,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,93,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,94,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,95,timing,"no eclipse passed coverage, convergence and S/N cuts"
+179440289,s,97,timing,"no eclipse passed coverage, convergence and S/N cuts"
+394585218,p,,eligibility,"only 3 primary sectors, need 7"
+354385277,p,,eligibility,"only 5 primary sectors, need 7"
+272598447,p,,eligibility,"only 6 primary sectors, need 7"
+256368884,s,82,timing,"no eclipse passed coverage, convergence and S/N cuts"
+372909935,s,,shape,unreliable folded dip fit
+396486931,s,25,Round 5 auxiliary bisector,30 percent secondary depth has no bracket inside the folded window. Local timing succeeded.
+396486931,s,26,Round 5 auxiliary fold,Secondary exponent reached the lower bound with strong baseline variation. Local timing succeeded.
+165310952,,,V548 download,Restricted network blocked first attempt. All eleven recovered on retry.
+165310952,,16,V548 detrending,Initial direct solve singular. Truncated least squares succeeded.
+280321964,,,MAST inventory,Combined and QLP product list timeouts. Direct downloads succeeded for seven SPOC and eight QLP.
+280321964,,,Gaia ancillary,RVS_COMBINED and XP_SAMPLED unavailable via DR4 requests. Used epoch spectra and ap_xp plus ap_rvs.
+280321964,,,Historical catalogues,CDS VizieR and SIMBAD 404 or timeout. Tycho identifier query failed. ESA coordinate query recovered Tycho. ADS served app shell only.
+280321964,,,Early run deletion,Removing S18+19+25 gives a nonphysical timing amplitude. No useful mass from that subset.
+219469945,p,24,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,24,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,p,24,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,24,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,24,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,24,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,25,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,50,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,50,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,p,50,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,50,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,50,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,50,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,51,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,51,quad_laps main,3 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,51,quad_laps main,2 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,51,quad_laps wide,3 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,51,quad_laps wide,2 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,77,quad_laps alt,5 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,p,77,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,p,77,quad_laps main,6 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,77,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+219469945,p,77,quad_laps wide,6 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,p,77,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+219469945,p,78,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,p,78,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,24,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,24,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,24,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,25,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,25,quad_laps alt,3 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,s,25,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,25,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+219469945,s,25,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,25,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+219469945,s,50,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,50,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,50,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,51,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,51,quad_laps main,3 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,51,quad_laps wide,3 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,77,quad_laps alt,5 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,77,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+219469945,s,77,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,77,quad_laps main,1 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+219469945,s,77,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+219469945,s,77,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+219469945,s,78,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+219469945,s,78,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+219469945,s,78,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,102,quad_laps alt,3 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,p,102,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,p,102,quad_laps main,2 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,p,102,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+308731030,p,102,quad_laps main,2 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+308731030,p,102,quad_laps wide,2 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,p,102,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+308731030,p,102,quad_laps wide,2 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,p,103,quad_laps alt,4 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,p,103,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,p,103,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,p,103,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,p,103,quad_laps main,3 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+308731030,p,103,quad_laps wide,1 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,p,103,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,103,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,p,103,quad_laps wide,2 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,p,11,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,p,11,quad_laps alt,1 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+308731030,p,11,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,p,11,quad_laps main,1 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+308731030,p,11,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,11,quad_laps wide,1 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+308731030,p,65,quad_laps alt,3 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,p,65,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,p,65,quad_laps alt,1 local eclipse windows excluded (nonconvergence). See laps_alt.csv.
+308731030,p,65,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+308731030,p,65,quad_laps main,3 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,p,65,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,p,65,quad_laps main,1 local eclipse windows excluded (nonconvergence). See laps_main.csv.
+308731030,p,65,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+308731030,p,65,quad_laps wide,3 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,p,65,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,p,65,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,p,65,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,102,quad_laps alt,3 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,s,102,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,s,102,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,s,102,quad_laps main,5 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,s,102,quad_laps wide,4 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,s,102,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+308731030,s,103,quad_laps alt,4 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,s,103,quad_laps alt,1 local eclipse windows excluded (nonconvergence). See laps_alt.csv.
+308731030,s,103,quad_laps main,5 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,s,103,quad_laps wide,4 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,s,103,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,11,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,s,11,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,s,11,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+308731030,s,11,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,s,11,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+308731030,s,11,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+308731030,s,11,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,s,11,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+308731030,s,11,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,38,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+308731030,s,38,quad_laps alt,2 local eclipse windows excluded (weak). See laps_alt.csv.
+308731030,s,38,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+308731030,s,38,quad_laps main,2 local eclipse windows excluded (weak). See laps_main.csv.
+308731030,s,38,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+308731030,s,38,quad_laps wide,2 local eclipse windows excluded (weak). See laps_wide.csv.
+308731030,s,65,quad_laps alt,5 local eclipse windows excluded (bound). See laps_alt.csv.
+308731030,s,65,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+308731030,s,65,quad_laps main,5 local eclipse windows excluded (bound). See laps_main.csv.
+308731030,s,65,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+308731030,s,65,quad_laps wide,3 local eclipse windows excluded (bound). See laps_wide.csv.
+308731030,s,65,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+308731030,s,65,quad_laps wide,2 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+459333241,p,10,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,10,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,10,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,10,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,10,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,10,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,11,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,11,quad_laps alt,3 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,11,quad_laps alt,2 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,11,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,11,quad_laps main,3 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,11,quad_laps main,2 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,11,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,11,quad_laps wide,1 local eclipse windows excluded (nonconvergence). See laps_wide.csv.
+459333241,p,11,quad_laps wide,4 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,p,11,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,p,36,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,36,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,36,quad_laps alt,3 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,36,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,36,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,36,quad_laps main,2 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,36,quad_laps main,3 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,36,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,36,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,36,quad_laps wide,2 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,36,quad_laps wide,4 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,p,37,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,37,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,37,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,64,quad_laps alt,1 local eclipse windows excluded (bound). See laps_alt.csv.
+459333241,p,64,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,64,quad_laps alt,4 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,64,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,64,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+459333241,p,64,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,64,quad_laps main,4 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,64,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,64,quad_laps wide,2 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,64,quad_laps wide,4 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,p,90,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,90,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,p,90,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,p,90,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,90,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,90,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,p,90,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,90,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,90,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,p,99,quad_laps alt,3 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,p,99,quad_laps alt,5 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,p,99,quad_laps main,4 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,p,99,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,p,99,quad_laps main,5 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,p,99,quad_laps wide,4 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,p,99,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,p,99,quad_laps wide,5 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,10,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,10,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,10,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,11,quad_laps alt,1 local eclipse windows excluded (bound). See laps_alt.csv.
+459333241,s,11,quad_laps alt,2 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,11,quad_laps alt,2 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,11,quad_laps alt,3 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,s,11,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+459333241,s,11,quad_laps main,2 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,11,quad_laps main,2 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,11,quad_laps main,3 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,s,11,quad_laps wide,2 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,11,quad_laps wide,2 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,11,quad_laps wide,4 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (bound). See laps_alt.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,s,36,quad_laps alt,3 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,36,quad_laps alt,1 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (bound). See laps_main.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,s,36,quad_laps main,3 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,36,quad_laps main,1 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (bound). See laps_wide.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,s,36,quad_laps wide,3 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,36,quad_laps wide,1 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,s,37,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,37,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,37,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,63,quad_laps alt,1 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,63,quad_laps main,1 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,63,quad_laps wide,1 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,64,quad_laps alt,1 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,s,64,quad_laps alt,5 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,64,quad_laps alt,2 local eclipse windows excluded (weak). See laps_alt.csv.
+459333241,s,64,quad_laps main,1 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,s,64,quad_laps main,5 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,64,quad_laps main,2 local eclipse windows excluded (weak). See laps_main.csv.
+459333241,s,64,quad_laps wide,5 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+459333241,s,64,quad_laps wide,2 local eclipse windows excluded (weak). See laps_wide.csv.
+459333241,s,99,quad_laps alt,3 local eclipse windows excluded (gap). See laps_alt.csv.
+459333241,s,99,quad_laps alt,2 local eclipse windows excluded (incomplete). See laps_alt.csv.
+459333241,s,99,quad_laps alt,4 local eclipse windows excluded (unresolved overlap). See laps_alt.csv.
+459333241,s,99,quad_laps main,3 local eclipse windows excluded (gap). See laps_main.csv.
+459333241,s,99,quad_laps main,3 local eclipse windows excluded (incomplete). See laps_main.csv.
+459333241,s,99,quad_laps main,5 local eclipse windows excluded (unresolved overlap). See laps_main.csv.
+459333241,s,99,quad_laps wide,3 local eclipse windows excluded (gap). See laps_wide.csv.
+459333241,s,99,quad_laps wide,3 local eclipse windows excluded (incomplete). See laps_wide.csv.
+459333241,s,99,quad_laps wide,5 local eclipse windows excluded (unresolved overlap). See laps_wide.csv.
+219469945,,,quad_laps Gaia,Two ESA resets. Three-source epoch photometry recovered on retry.
+308731030,,,quad_laps Gaia,Two ESA resets. Three-source epoch photometry recovered on retry.
+459333241,,,quad_laps Gaia,Two ESA resets. Three-source epoch photometry recovered on retry.
+219469945,,,quad_laps dynamics,Four initial conditions unusable. No satisfactory three-body timing solution for B among tested starts. See quad_laps.md.
+427087807010098048,,,V339 Cas bootstrap,One of 1000 resampled timing fits failed convergence. Unresolved event widths and empty windows listed in v339_events.csv.
+269031095,,,alternating pilot,1 usable sectors over 0 days below coverage cuts
+267556582,,,alternating pilot,4 usable sectors over 707 days below coverage cuts
+230063769,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+259967623,,,alternating pilot,5 usable sectors over 1603 days below coverage cuts
+164554097,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+167692429,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+382308684,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+197766143,,,alternating pilot,1 usable sectors over 0 days below coverage cuts
+48356677,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+356524567,,,alternating pilot,6 usable sectors over 1498 days below coverage cuts
+259589049,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+307488184,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+48191564,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+305466425,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+140659978,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+231921891,,,alternating pilot,1 usable sectors over 0 days below coverage cuts
+268383780,,,alternating pilot,7 usable sectors over 1875 days below coverage cuts
+279217728,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+337886863,,,alternating pilot,1 usable sectors over 0 days below coverage cuts
+260269456,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+138430438,,,alternating pilot,4 usable sectors over 1114 days below coverage cuts
+355601117,,,alternating pilot,2 usable sectors over 29 days below coverage cuts
+305399324,,,alternating pilot,4 usable sectors over 1603 days below coverage cuts
+272467271,,,alternating pilot,7 usable sectors over 1582 days below coverage cuts
+404103665,,,alternating pilot,4 usable sectors over 1603 days below coverage cuts
+280095254,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+30313682,,,alternating pilot,6 usable sectors over 2393 days below coverage cuts
+302038263,,,alternating pilot,7 usable sectors over 1525 days below coverage cuts
+261332760,,,alternating pilot,3 usable sectors over 678 days below coverage cuts
+260192157,,,alternating pilot,7 usable sectors over 784 days below coverage cuts
+319558164,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+382028425,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+297899564,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+167526485,,,alternating pilot,5 usable sectors over 2063 days below coverage cuts
+265274458,,,alternating pilot,7 usable sectors over 1497 days below coverage cuts
+71298511,,,alternating pilot,3 usable sectors over 1471 days below coverage cuts
+325205605,,,alternating pilot,2 usable sectors over 2853 days below coverage cuts
+278289141,,,alternating pilot,3 usable sectors over 1413 days below coverage cuts
+273874851,,,alternating pilot,7 usable sectors over 1875 days below coverage cuts
+219421171,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+387562256,,,alternating pilot,5 usable sectors over 1575 days below coverage cuts
+351287412,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+229495981,,,alternating pilot,0 usable sectors over 0 days below coverage cuts
+394585218,,,alternating pilot,1 usable sectors over 0 days below coverage cuts
+354385277,,,alternating pilot,5 usable sectors over 1664 days below coverage cuts
+272598447,,,alternating pilot,6 usable sectors over 1142 days below coverage cuts
+427076537015898368,,,guide ASAS,"(429, '{""error"":""rate_limited"",""message"":""Request limit reached; wait before retrying."",""request_id"":""546fb4cf287c80eb031a25be78c0b4ba""}')"
+187663930,,,tri exact,secondary modes 1658 and 269 days failed to converge in full fit
+174613256,,,job41,shape failed to converge
+335027394,,,job41,shape failed to converge
+162915454,,,job41,shape failed to converge
+441157639,,,job41,shape failed to converge
+205576515,,,job41,shape failed to converge
+218002347,,,job41,shape failed to converge
+262292439,,,job41,shape failed to converge
+171902915,,,job41,shape failed to converge
+55219804,,,job41,shape failed to converge
+283708381,,,job41,shape failed to converge
+348804631,,,job41,shape failed to converge
+313490382,,,MAST inventory,read timeout 100s retrying
+313490382,,,four exact third,seed [9.79000979e+02 3.77950769e-01 4.13570479e+00] no convergence
+136272989,,,ASAS-SN,[Errno 2] No such file or directory: 'cache\\length\\obs\\tic136272989.json'
+182835633,,,ASAS-SN,[Errno 2] No such file or directory: 'cache\\length\\obs\\tic182835633.json'
+412318976,,,ASAS-SN,[Errno 2] No such file or directory: 'cache\\length\\obs\\tic412318976.json'
+5527430980754786048,,,length fit,"sector 8 KSPSAP_FLUX eclipse 0 coverage, SNR or fit limits"
+5527430980754786048,,,length fit,"sector 8 KSPSAP_FLUX eclipse 1 coverage, SNR or fit limits"
+4563692443251767680,,,length TIC,no clean match within 3 arcsec
+4563692443251767680,,,MAST TIC,no clean counterpart
+3125722720945464576,,,MAST TIC,no clean counterpart
+892348454394856064,,,MAST TIC,no clean counterpart
+382633963476758912,,,length fit,"sector 57 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 33 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 33 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+382633963476758912,,,length fit,"sector 57 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 33 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 33 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 2 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 2 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 2 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 44 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 2 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 44 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 29 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 29 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 29 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 29 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 44 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 69 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 44 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 65 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 69 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 65 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 69 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 65 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 69 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 45 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 96 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 102 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 96 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 45 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 102 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 102 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 96 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 45 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 96 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6099487188259399168,,,length fit,"sector 102 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 10 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 10 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 103 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 45 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 103 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 103 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 103 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 71 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 104 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 104 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 71 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 104 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 71 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4930629881808500096,,,length fit,"sector 104 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 17 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 17 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 17 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 71 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 72 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 17 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 72 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 58 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 72 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 58 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5313680010454034944,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313680010454034944,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 85 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 72 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 85 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 87 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 85 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+409916592174028544,,,length fit,"sector 85 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+358573384885395456,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+358573384885395456,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+358573384885395456,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 87 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+358573384885395456,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 87 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+358573384885395456,,,length fit,"sector 58 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3161248590176335488,,,length fit,"sector 87 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 64 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 64 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 64 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 64 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 65 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 65 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 65 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 99 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 63 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 63 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5237281780716336896,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 64 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 90 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 90 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 90 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 64 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 64 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 90 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 64 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4596010010571191168,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4596010010571191168,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 5 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3561763915548435328,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 5 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 6 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 6 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 6 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 6 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 101 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 101 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 101 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 101 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 102 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 102 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 33 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 102 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 33 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 61 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 33 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6084992468207666816,,,length fit,"sector 102 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 33 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 61 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 61 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 87 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 87 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+
+3039536952245817856,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 5 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 88 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 87 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 87 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 88 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 98 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3039536952245817856,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 98 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 98 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 98 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 98 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 98 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3283026001236968448,,,length fit,"sector 98 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4799334891936961536,,,length fit,"sector 98 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5933050166231458816,,,length fit,"sector 65 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5933050166231458816,,,length fit,"sector 65 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5933050166231458816,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 35 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+275315963547767424,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+275315963547767424,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 56 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+275315963547767424,,,length fit,"sector 59 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 56 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+275315963547767424,,,length fit,"sector 59 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 56 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 62 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+275315963547767424,,,length fit,"sector 86 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 56 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+275315963547767424,,,length fit,"sector 86 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 62 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 75 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 12 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 75 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 75 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 12 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 75 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 12 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 89 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 12 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 76 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 39 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 39 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 39 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 99 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 39 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 82 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 66 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 66 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 82 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 66 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 66 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 82 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 93 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 82 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5466449351454905216,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 93 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 93 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 83 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 93 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 83 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 1 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 25 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 103 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 25 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 25 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 83 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 25 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2069574659237597184,,,length fit,"sector 83 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 1 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 103 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 52 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 52 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 103 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 103 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 28 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 52 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 104 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 104 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 104 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 52 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 68 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5939302470266497024,,,length fit,"sector 104 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 59 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 68 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 61 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 68 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 59 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 61 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 68 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 59 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 61 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 95 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 95 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 95 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 59 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 73 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6615161547591821568,,,length fit,"sector 95 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 72 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 73 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 72 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 73 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 73 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 79 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 72 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 79 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 88 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 79 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 79 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 88 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3096985335282505728,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 86 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 86 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 86 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+542812230460690304,,,length fit,"sector 86 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 14 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 14 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 14 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 14 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 62 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 25 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 25 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 89 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 90 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 52 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313037174107839488,,,length fit,"sector 90 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 52 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 52 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 52 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 82 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 59 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 82 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 8 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 59 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 8 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 82 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 59 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1819057153966379392,,,length fit,"sector 82 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 59 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 73 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 61 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 73 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 73 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 61 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 61 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 73 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 79 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 79 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5700400927358983168,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 79 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 79 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 86 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 86 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 86 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+560855113189785984,,,length fit,"sector 86 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 14 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 14 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 14 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 14 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5867764494226165760,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5867764494226165760,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 82 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 82 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 82 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1814803079053562368,,,length fit,"sector 82 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 5 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 5 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 58 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 58 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 6 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 58 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 6 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 58 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 85 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 85 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 85 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+437467334206860544,,,length fit,"sector 85 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 98 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 57 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 57 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 57 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 57 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 98 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 98 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4827647148850004608,,,length fit,"sector 98 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 84 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 56 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 56 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 56 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 84 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 56 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 84 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2117048856905564288,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 57 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 57 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 57 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2117048856905564288,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1923138784370513408,,,length fit,"sector 84 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 57 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 76 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 76 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 76 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 77 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 77 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 77 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 77 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 83 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 83 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 83 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 83 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 84 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 84 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 84 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1983051825806467840,,,length fit,"sector 84 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2001564131296747776,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2001564131296747776,,,length fit,"sector 77 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2001564131296747776,,,length fit,"sector 77 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 1 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 1 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 64 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 90 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 90 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 28 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 28 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5712921508637059200,,,length fit,"sector 61 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5712921508637059200,,,length fit,"sector 61 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5712921508637059200,,,length fit,"sector 88 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 28 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 28 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5712921508637059200,,,length fit,"sector 88 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5353516931633706112,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 68 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 68 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 68 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 68 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 95 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 95 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 95 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6569828099065592192,,,length fit,"sector 95 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5335933571729226752,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 17 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 17 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 18 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 20 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 20 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 21 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 21 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 22 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 12 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 22 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 23 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 39 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 23 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 65 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 24 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 24 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 25 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 66 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 25 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 40 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 93 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 40 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 47 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 47 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 101 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 48 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 48 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 101 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 49 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5821265224088749184,,,length fit,"sector 102 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 49 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 50 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 50 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 51 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 51 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 52 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 52 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 64 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 53 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 64 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 53 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 90 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 54 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 90 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 54 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 90 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 56 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 56 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 57 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5337935576244992256,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 57 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 58 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 58 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 59 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 59 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 60 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 60 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 73 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 73 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 74 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 74 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 75 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 75 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 76 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 77 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 77 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 78 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 78 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 79 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 79 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5861180927841653888,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5861180927841653888,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5861180927841653888,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5861180927841653888,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 80 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 80 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 82 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 82 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 83 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 83 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 84 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 84 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 85 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 85 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 35 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 86 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1653789389391672832,,,length fit,"sector 86 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 61 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 62 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 89 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5638586860378209024,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 10 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 61 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 62 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 17 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5862296421074260224,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 17 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 17 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 17 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240774791718961408,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 89 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 24 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5519669528180676736,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 24 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 24 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 24 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 56 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 56 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 56 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 56 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 57 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 57 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 57 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 57 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 76 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 76 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 76 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2179335267214938752,,,length fit,"sector 17 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5600739887754257280,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 77 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 77 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 77 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2931656857061715072,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 77 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2931656857061715072,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 83 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 83 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 83 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 83 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 84 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 84 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 84 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 84 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 85 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 85 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 85 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2203291147375868800,,,length fit,"sector 85 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4552787933606840448,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4552787933606840448,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 63 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 90 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5308172213122578048,,,length fit,"sector 90 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 15 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 56 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 56 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1971713730624849152,,,length fit,"sector 82 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2006159196548316544,,,length fit,"sector 84 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2006159196548316544,,,length fit,"sector 84 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1836577631234523008,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 9 PDCSAP_FLUX eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 9 PDCSAP_FLUX eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 9 SAP_FLUX eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 9 SAP_FLUX eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 62 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 62 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 62 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 89 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 89 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 89 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 90 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 90 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 90 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 90 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 99 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5406460954821761792,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+424758044945651968,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+424758044945651968,,,length fit,"sector 58 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 35 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+424758044945651968,,,length fit,"sector 58 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 35 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+424758044945651968,,,length fit,"sector 85 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+424758044945651968,,,length fit,"sector 85 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5254796558610030976,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5254796558610030976,,,length fit,"sector 63 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 40 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 62 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 40 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 62 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5254796558610030976,,,length fit,"sector 64 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 62 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 53 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 53 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 63 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 80 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4509421129123023104,,,length fit,"sector 80 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 63 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 89 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 89 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 89 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 99 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5460227593112806016,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5350670399119831680,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5350670399119831680,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5350670399119831680,,,length fit,"sector 99 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5350670399119831680,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+468704425196906240,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+468704425196906240,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+468704425196906240,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+468704425196906240,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+468704425196906240,,,length fit,"sector 59 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+468704425196906240,,,length fit,"sector 59 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6374231714992810752,,,length fit,"sector 94 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6374231714992810752,,,length fit,"sector 101 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6374231714992810752,,,length fit,"sector 101 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 8 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 8 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 8 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 9 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 62 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 62 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 9 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 63 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 89 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5328743319753307776,,,length fit,"sector 89 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 35 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 36 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 36 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 62 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 63 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 63 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 89 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5313832602033330688,,,length fit,"sector 89 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4524350508467743744,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4524350508467743744,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4524350508467743744,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4524350508467743744,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2947577716708976896,,,length fit,"sector 6 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2947577716708976896,,,length fit,"sector 6 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2947577716708976896,,,length fit,"sector 6 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5835582819676436352,,,length fit,"sector 12 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5835582819676436352,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5835582819676436352,,,length fit,"sector 66 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5626913963901796096,,,length fit,"sector 8 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5626913963901796096,,,length fit,"sector 8 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5626913963901796096,,,length fit,"sector 35 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5626913963901796096,,,length fit,"sector 35 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2006003581294732288,,,length fit,"sector 76 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 19 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 19 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2006003581294732288,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 59 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+407553608544043520,,,length fit,"sector 58 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+407553608544043520,,,length fit,"sector 58 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+407553608544043520,,,length fit,"sector 58 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 86 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+232800185365171840,,,length fit,"sector 86 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 10 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2060830419377577472,,,length fit,"sector 14 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 10 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2060830419377577472,,,length fit,"sector 14 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 64 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 64 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3051813137012632192,,,length fit,"sector 87 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6193912971971525888,,,length fit,"sector 64 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3051813137012632192,,,length fit,"sector 87 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+3051813137012632192,,,length fit,"sector 87 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+3051813137012632192,,,length fit,"sector 87 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 10 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 10 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 37 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 37 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2170967670185053056,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2170967670185053056,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 64 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 64 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5240395808137474048,,,length fit,"sector 99 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+470018753909568640,,,length fit,"sector 59 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+470018753909568640,,,length fit,"sector 86 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+470018753909568640,,,length fit,"sector 86 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+3460522568491270784,,,length fit,"sector 101 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 18 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5335937626178350080,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 77 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 78 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 78 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 84 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 84 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+429386885825012608,,,length fit,"sector 85 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+3161248590176335488,,,length rescue,33 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+3161248590176335488,,,length rescue,33 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+3161248590176335488,,,length rescue,71 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+3161248590176335488,,,length rescue,71 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+3161248590176335488,,,length rescue,72 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+3161248590176335488,,,length rescue,72 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+4930629881808500096,,,length rescue,no two separated robust minima at 1-15 days
+409916592174028544,,,length rescue,no two separated robust minima at 1-15 days
+5237281780716336896,,,length rescue,no two separated robust minima at 1-15 days
+4596010010571191168,,,length rescue,26 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+4596010010571191168,,,length rescue,26 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+4596010010571191168,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+4596010010571191168,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+3561763915548435328,,,length rescue,9 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+3561763915548435328,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+3561763915548435328,,,length rescue,100 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+3561763915548435328,,,length rescue,100 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+4799334891936961536,,,length rescue,no two separated robust minima at 1-15 days
+2069574659237597184,,,length rescue,no two separated robust minima at 1-15 days
+3283026001236968448,,,length rescue,no two separated robust minima at 1-15 days
+5466449351454905216,,,length rescue,no two separated robust minima at 1-15 days
+542812230460690304,,,length rescue,no two separated robust minima at 1-15 days
+5939302470266497024,,,length rescue,no two separated robust minima at 1-15 days
+3096985335282505728,,,length rescue,no two separated robust minima at 1-15 days
+1819057153966379392,,,length rescue,no two separated robust minima at 1-15 days
+5313037174107839488,,,length rescue,9 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5313037174107839488,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5313037174107839488,,,length rescue,36 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5313037174107839488,,,length rescue,36 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5313037174107839488,,,length rescue,89 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5313037174107839488,,,length rescue,89 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+560855113189785984,,,length rescue,26 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+560855113189785984,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+1814803079053562368,,,length rescue,no two separated robust minima at 1-15 days
+1923138784370513408,,,length rescue,no two separated robust minima at 1-15 days
+4827647148850004608,,,length rescue,no two separated robust minima at 1-15 days
+6569828099065592192,,,length rescue,28 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+6569828099065592192,,,length rescue,28 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+6569828099065592192,,,length rescue,28 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+6569828099065592192,,,length rescue,28 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+6569828099065592192,,,length rescue,68 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+6569828099065592192,,,length rescue,68 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+6569828099065592192,,,length rescue,68 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+6569828099065592192,,,length rescue,68 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+6569828099065592192,,,length rescue,95 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+6569828099065592192,,,length rescue,95 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+6569828099065592192,,,length rescue,95 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+6569828099065592192,,,length rescue,95 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5335933571729226752,,,length rescue,no two separated robust minima at 1-15 days
+5821265224088749184,,,length rescue,12 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+5821265224088749184,,,length rescue,12 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,66 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5337935576244992256,,,length rescue,10 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,66 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5337935576244992256,,,length rescue,10 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,93 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,93 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,100 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5337935576244992256,,,length rescue,37 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,100 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,37 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,100 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5821265224088749184,,,length rescue,100 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,63 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5337935576244992256,,,length rescue,63 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,64 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,64 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,90 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5337935576244992256,,,length rescue,90 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,103 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5337935576244992256,,,length rescue,90 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5821265224088749184,,,length rescue,103 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,99 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,99 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5337935576244992256,,,length rescue,100 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+2203291147375868800,,,length rescue,no two separated robust minima at 1-15 days
+5519669528180676736,,,length rescue,7 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+5519669528180676736,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5519669528180676736,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5600739887754257280,,,length rescue,88 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5519669528180676736,,,length rescue,88 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+4552787933606840448,,,length rescue,26 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+4552787933606840448,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+2931656857061715072,,,length rescue,7 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+1971713730624849152,,,length rescue,15 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5308172213122578048,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5308172213122578048,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5308172213122578048,,,length rescue,10 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5308172213122578048,,,length rescue,10 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5308172213122578048,,,length rescue,36 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5308172213122578048,,,length rescue,36 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5308172213122578048,,,length rescue,37 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5308172213122578048,,,length rescue,37 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5308172213122578048,,,length rescue,63 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5308172213122578048,,,length rescue,63 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5308172213122578048,,,length rescue,90 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5308172213122578048,,,length rescue,90 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5406460954821761792,,,length rescue,no two separated robust minima at 1-15 days
+4509421129123023104,,,length rescue,26 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+5460227593112806016,,,length rescue,no two separated robust minima at 1-15 days
+468704425196906240,,,length rescue,19 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+468704425196906240,,,length rescue,19 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+468704425196906240,,,length rescue,86 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+468704425196906240,,,length rescue,86 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+6374231714992810752,,,length rescue,94 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,8 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,8 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,9 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,9 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+6374231714992810752,,,length rescue,101 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+6374231714992810752,,,length rescue,101 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,35 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+6374231714992810752,,,length rescue,101 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,35 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,36 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,36 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,36 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,62 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,62 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,63 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,63 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5328743319753307776,,,length rescue,89 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5328743319753307776,,,length rescue,89 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+4524350508467743744,,,length rescue,26 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+4524350508467743744,,,length rescue,26 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+4524350508467743744,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+4524350508467743744,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+2947577716708976896,,,length rescue,6 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+2947577716708976896,,,length rescue,6 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+2947577716708976896,,,length rescue,6 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5835582819676436352,,,length rescue,65 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5835582819676436352,,,length rescue,66 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+407553608544043520,,,length rescue,18 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+470018753909568640,,,length rescue,59 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+470018753909568640,,,length rescue,86 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+470018753909568640,,,length rescue,86 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,17 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,17 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,18 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,18 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,24 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,24 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,24 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,57 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,57 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,57 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,57 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,58 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,58 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,58 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,58 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+429386885825012608,,,length rescue,78 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,78 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+429386885825012608,,,length rescue,85 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5004748269874682752,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+1507061491106872832,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+238844441297584128,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+824504601231364224,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+2694326756802530432,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+6059659308030667520,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+5313283941440177280,,,length fit,"sector 89 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5313283941440177280,,,length fit,"sector 89 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5313283941440177280,,,length fit,"sector 90 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5313283941440177280,,,length fit,"sector 90 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6468834004683136640,,,length fit,"sector 101 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+6642009319441613312,,,length fit,"sector 67 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6642009319441613312,,,length fit,"sector 67 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+6642009319441613312,,,length fit,"sector 104 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+6642009319441613312,,,length fit,"sector 104 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2159966820123727104,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2159966820123727104,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 15 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2159966820123727104,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 41 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 41 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 55 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 55 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 82 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1845820847532641024,,,length fit,"sector 82 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 11 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 11 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 38 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 38 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5235448761712031616,,,length fit,"sector 64 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 65 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 99 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5235448761712031616,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 101 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 101 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 102 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5869199601754545280,,,length fit,"sector 102 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2108688651525388544,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+2108688651525388544,,,length fit,"sector 26 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2108688651525388544,,,length fit,"sector 26 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5953129687988118272,,,length fit,"sector 66 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5953129687988118272,,,length fit,"sector 66 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5953129687988118272,,,length fit,"sector 93 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 44 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 44 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 44 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 16 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5953129687988118272,,,length fit,"sector 103 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 44 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 16 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 57 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5953129687988118272,,,length fit,"sector 104 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 45 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 57 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 45 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 57 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 45 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 57 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 45 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 77 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 46 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 77 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 46 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 77 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 46 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 39 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 46 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 77 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 39 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 83 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 83 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 66 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 61 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 66 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 83 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 66 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 83 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 71 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 91 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 91 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 84 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 91 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 71 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 92 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 92 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 71 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 93 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+1989995379181992576,,,length fit,"sector 84 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 93 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 71 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 93 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4058064940131753088,,,length fit,"sector 93 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 72 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 72 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 72 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 72 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 88 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+2000211388392230656,,,length fit,"sector 56 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+2000211388392230656,,,length fit,"sector 56 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 88 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+649664385352561664,,,length fit,"sector 88 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2000211388392230656,,,length fit,"sector 76 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2000211388392230656,,,length fit,"sector 77 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2000211388392230656,,,length fit,"sector 83 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+2000211388392230656,,,length fit,"sector 84 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5357541831378234368,,,length fit,"sector 99 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5357541831378234368,,,length fit,"sector 99 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 7 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 7 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 34 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 34 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 61 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 61 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 61 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 61 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5727687919736368512,,,length fit,"sector 88 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 12 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 12 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4824952520728083584,,,length fit,"sector 5 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+4824952520728083584,,,length fit,"sector 5 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4824952520728083584,,,length fit,"sector 32 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 12 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+4824952520728083584,,,length fit,"sector 32 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4824952520728083584,,,length fit,"sector 98 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 12 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 39 KSPSAP_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+4824952520728083584,,,length fit,"sector 98 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 39 KSPSAP_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 39 KSPSAP_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 39 KSPSAP_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 65 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 65 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 65 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 65 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 100 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 100 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 100 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 100 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 101 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 101 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 101 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 101 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 102 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 102 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 102 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 102 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 103 DET_FLUX_SML eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 103 DET_FLUX_SML eclipse 1 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 103 DET_FLUX_LAG eclipse 0 coverage, SNR or fit limits"
+5833963720083023360,,,length fit,"sector 103 DET_FLUX_LAG eclipse 1 coverage, SNR or fit limits"
+4056254048842355712,,,length rescue,39 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+4056254048842355712,,,length rescue,39 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+4056254048842355712,,,length rescue,91 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+4056254048842355712,,,length rescue,91 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+4056254048842355712,,,length rescue,92 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+1845820847532641024,,,length rescue,no two separated robust minima at 1-15 days
+4056254048842355712,,,length rescue,92 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5953129687988118272,,,length rescue,12 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5869199601754545280,,,length rescue,99 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5869199601754545280,,,length rescue,99 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5953129687988118272,,,length rescue,103 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5953129687988118272,,,length rescue,104 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+2108688651525388544,,,length rescue,26 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+2108688651525388544,,,length rescue,26 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+1989995379181992576,,,length rescue,no two separated robust minima at 1-15 days
+4058064940131753088,,,length rescue,91 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+4058064940131753088,,,length rescue,91 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+2000211388392230656,,,length rescue,56 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+2000211388392230656,,,length rescue,56 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+2000211388392230656,,,length rescue,76 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+2000211388392230656,,,length rescue,77 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+2000211388392230656,,,length rescue,83 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+2000211388392230656,,,length rescue,84 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5727687919736368512,,,length rescue,7 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,7 KSPSAP_FLUX_SML eclipse 1 failed or inadequate coverage
+5727687919736368512,,,length rescue,7 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,7 KSPSAP_FLUX_LAG eclipse 1 failed or inadequate coverage
+5727687919736368512,,,length rescue,34 KSPSAP_FLUX_SML eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,34 KSPSAP_FLUX_LAG eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,61 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,61 DET_FLUX_SML eclipse 1 failed or inadequate coverage
+5727687919736368512,,,length rescue,61 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,61 DET_FLUX_LAG eclipse 1 failed or inadequate coverage
+5727687919736368512,,,length rescue,88 DET_FLUX_SML eclipse 0 failed or inadequate coverage
+5727687919736368512,,,length rescue,88 DET_FLUX_LAG eclipse 0 failed or inadequate coverage
+5833963720083023360,,,length rescue,no two separated robust minima at 1-15 days
+322159738,,,orbit,"(503, '<html>\n<head>\n<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />\n<style type=""text/css"">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-var"
+322159738,,,near,"(503, '<html>\n<head>\n<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />\n<style type=""text/css"">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-var"
+322159738,,,DR3 sync,503 overloaded
+322159738,,,sector 73,overscan columns 21-37
+sample,,,two_body_orbit,"<VOTABLE version=""1.2"" xmlns=""http://www.ivoa.net/xml/VOTable/v1.2"">
+<RESOURCE type=""results"">
+<INFO name=""QUERY_STATUS"" value=""ERROR"">
+(TAP) Cannot execute query 'SELECT ""n""."
+429965774395602560,,,EPOCH_ASTROMETRY,absent after request
+429965774395602560,,,EPOCH_PHOTOMETRY,absent after request
+4973506334166805376,,,EPOCH_ASTROMETRY,absent after request
+4973506334166805376,,,EPOCH_PHOTOMETRY,absent after request
+5256128857453094784,,,EPOCH_ASTROMETRY,absent after request
+5256128857453094784,,,EPOCH_PHOTOMETRY,absent after request
+5493098592736312448,,,EPOCH_ASTROMETRY,absent after request
+5493098592736312448,,,EPOCH_PHOTOMETRY,absent after request
+1431129011933593088,,,EPOCH_ASTROMETRY,absent after request
+1431129011933593088,,,EPOCH_PHOTOMETRY,absent after request
+6697413641646958080,,,EPOCH_ASTROMETRY,absent after request
+6697413641646958080,,,EPOCH_PHOTOMETRY,absent after request
+483650911382893184,,,EPOCH_ASTROMETRY,absent after request
+483650911382893184,,,EPOCH_PHOTOMETRY,absent after request
+6355286408090324736,,,EPOCH_ASTROMETRY,absent after request
+6355286408090324736,,,EPOCH_PHOTOMETRY,absent after request
+3038922973781177984,,,EPOCH_ASTROMETRY,absent after request
+3038922973781177984,,,EPOCH_PHOTOMETRY,absent after request
+5513478105179951104,,,EPOCH_ASTROMETRY,absent after request
+5513478105179951104,,,EPOCH_PHOTOMETRY,absent after request
+5342654031647634688,,,EPOCH_ASTROMETRY,absent after request
+5342654031647634688,,,EPOCH_PHOTOMETRY,absent after request
+5432682078058902400,,,EPOCH_ASTROMETRY,absent after request
+5432682078058902400,,,EPOCH_PHOTOMETRY,absent after request
+496845394512954368,,,EPOCH_ASTROMETRY,absent after request
+496845394512954368,,,EPOCH_PHOTOMETRY,absent after request
+844975377436992896,,,EPOCH_ASTROMETRY,absent after request
+844975377436992896,,,EPOCH_PHOTOMETRY,absent after request
+2846267718890188928,,,EPOCH_ASTROMETRY,absent after request
+2846267718890188928,,,EPOCH_PHOTOMETRY,absent after request
+5882198784150457344,,,EPOCH_ASTROMETRY,absent after request
+5882198784150457344,,,EPOCH_PHOTOMETRY,absent after request
+5822966576587744512,,,EPOCH_ASTROMETRY,absent after request
+5822966576587744512,,,EPOCH_PHOTOMETRY,absent after request
+2169977701707489024,,,EPOCH_ASTROMETRY,absent after request
+2169977701707489024,,,EPOCH_PHOTOMETRY,absent after request
+1061361739683755264,,,TESS,no standard curve or no TIC
+1143032295164768128,,,TESS,no standard curve or no TIC
+1374161665231862784,,,TESS,no standard curve or no TIC
+1627144138138389888,,,TESS,no standard curve or no TIC
+1630611104458939776,,,TESS,no standard curve or no TIC
+2034923588985031552,,,TESS,no standard curve or no TIC
+2092611798664670336,,,TESS,no standard curve or no TIC
+2101639411903140352,,,TESS,no standard curve or no TIC
+2307495304608004608,,,TESS,no standard curve or no TIC
+276098472232807936,,,TESS,no standard curve or no TIC
+2915937551631748608,,,TESS,no standard curve or no TIC
+2951344334309136640,,,TESS,no standard curve or no TIC
+3184316623298438272,,,TESS,no standard curve or no TIC
+417127571686382464,,,TESS,no standard curve or no TIC
+4373553107187190144,,,TESS,no standard curve or no TIC
+4540646782613244672,,,TESS,no standard curve or no TIC
+4799723092557645184,,,TESS,no standard curve or no TIC
+5256483656120384896,,,TESS,no standard curve or no TIC
+5398979675842621824,,,TESS,no standard curve or no TIC
+5442760235996787584,,,TESS,no standard curve or no TIC
+5543626306005325440,,,TESS,no standard curve or no TIC
+5687373501268341248,,,TESS,no standard curve or no TIC
+575197692617960064,,,TESS,no standard curve or no TIC
+5858846943919426304,,,TESS,no standard curve or no TIC
+5863761692153992576,,,TESS,no standard curve or no TIC
+5993184484262512128,,,TESS,no standard curve or no TIC
+6085542086582380160,,,TESS,no standard curve or no TIC
+6365514511929901440,,,TESS,no standard curve or no TIC
+6422504467340594816,,,TESS,no standard curve or no TIC
+5329503318496519680,,,EPOCH_ASTROMETRY,absent after request
+5329503318496519680,,,EPOCH_PHOTOMETRY,absent after request
+1782969262488688128,,,EPOCH_ASTROMETRY,absent after request
+1782969262488688128,,,EPOCH_PHOTOMETRY,absent after request
+734044064466407040,,,EPOCH_ASTROMETRY,absent after request
+734044064466407040,,,EPOCH_PHOTOMETRY,absent after request
+6509571013571092352,,,EPOCH_ASTROMETRY,absent after request
+6509571013571092352,,,EPOCH_PHOTOMETRY,absent after request
+3099898285186795136,,,EPOCH_ASTROMETRY,absent after request
+3099898285186795136,,,EPOCH_PHOTOMETRY,absent after request
+1934946061784852736,,,EPOCH_ASTROMETRY,absent after request
+1934946061784852736,,,EPOCH_PHOTOMETRY,absent after request
+3427139844986820736,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+2988427872213366656,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+992323404578664576,,,ESA cache\noorbit\epoch,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+6152991421224406784,,,EPOCH_ASTROMETRY,absent after request
+6152991421224406784,,,EPOCH_PHOTOMETRY,absent after request
+3756625138659074560,,,EPOCH_ASTROMETRY,absent after request
+3756625138659074560,,,EPOCH_PHOTOMETRY,absent after request
+1800400576239988224,,,EPOCH_ASTROMETRY,absent after request
+1800400576239988224,,,EPOCH_PHOTOMETRY,absent after request
+5327599106094092672,,,EPOCH_ASTROMETRY,absent after request
+5327599106094092672,,,EPOCH_PHOTOMETRY,absent after request
+2027673203143463040,,,EPOCH_ASTROMETRY,absent after request
+2027673203143463040,,,EPOCH_PHOTOMETRY,absent after request
+4618975441218654848,,,EPOCH_ASTROMETRY,absent after request
+4618975441218654848,,,EPOCH_PHOTOMETRY,absent after request
+2248715619148751360,,,EPOCH_ASTROMETRY,absent after request
+2248715619148751360,,,EPOCH_PHOTOMETRY,absent after request
+2915937551631748608,,,EPOCH_ASTROMETRY,absent after request
+2915937551631748608,,,EPOCH_PHOTOMETRY,absent after request
+6117404524808179712,,,EPOCH_ASTROMETRY,absent after request
+6117404524808179712,,,EPOCH_PHOTOMETRY,absent after request
+2307495304608004608,,,TESSCut,429 Client Error: Too Many Requests for url: https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=358.2638391980297&dec=-37.639247761203535
+5543626306005325440,,,TESSCut,429 Client Error: Too Many Requests for url: https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=127.56097764669559&dec=-33.87923540416365
+6422504467340594816,,,TESSCut,429 Client Error: Too Many Requests for url: https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=298.06521955883125&dec=-70.95729132413817
+5398979675842621824,,,TESSCut,429 Client Error: Too Many Requests for url: https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=169.41304853499634&dec=-36.12487002231334
+4373553107187190144,,,TESSCut,no coverage
+6085542086582380160,,,TESSCut,429 Client Error: Too Many Requests for url: https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=194.00309932068043&dec=-49.06521823587964
+5863761692153992576,,,TESSCut,429 Client Error: Too Many Requests for url: https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=202.14843786360933&dec=-65.92417450948179
+5442760235996787584,,,TESS 9,no sky pixels
+429965774395602560,,,ALL,"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Read timed out. (read timeout=230)"
+4973506334166805376,,,ALL,"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Read timed out. (read timeout=230)"
+5256128857453094784,,,ALL,"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Read timed out. (read timeout=230)"
+4373553107187190144,,,TESSCut,no coverage
+5442760235996787584,,,TESS 9,index 0 is out of bounds for axis 0 with size 0
+4799723092557645184,,,TESS 32,off active silicon
+1374161665231862784,,,TESS 24,off active silicon
+1061361739683755264,,,TESS 14,index 0 is out of bounds for axis 0 with size 0
+5398979675842621824,,,TESS 90,off active silicon
+2034923588985031552,,,TESS 14,off active silicon
+417127571686382464,,,TESS 84,off active silicon
+1061361739683755264,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+6422504467340594816,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+348770654609680000,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+181205185614339072,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+4868593855220833024,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+1815819435816418560,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+1627144138138389888,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+5254133209518071680,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+3140902711618559872,,,EPOCH_PHOTOMETRY,"('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+1938811772869660928,,,TESS,no standard curve or no TIC
+2034784569490485504,,,TESS,no standard curve or no TIC
+400963548163588224,,,TESS,no standard curve or no TIC
+5333966034346555520,,,TESS,no standard curve or no TIC
+5337282023999362944,,,TESS,no standard curve or no TIC
+5798326525316774016,,,TESS,no standard curve or no TIC
+5834319485216106240,,,TESS,no standard curve or no TIC
+5852651058437643136,,,TESS,no standard curve or no TIC
+5905264339035198464,,,TESS,no standard curve or no TIC
+5921078168098423296,,,TESS,no standard curve or no TIC
+1938811772869660928,,,job68 sector 16,off active silicon
+1938811772869660928,,,job68 sector 16,off active silicon
+5834319485216106240,,,job68 sector 100,off active silicon
+5834319485216106240,,,job68 sector 101,off active silicon
+5852651058437643136,,,job68 sector 101,off active silicon
+4040616175991997056,,,job68 audit sector 39,list index out of range
+4040616175991997056,,,job68 audit sector 66,list index out of range
+81690209250444288,,,QLP 42,404
+81690209250444288,,,QLP 43,404
+186817161682478720,,,QLP 19,404
+204715875251112960,,,QLP 73,404
+363658939697421952,,,QLP 57,404
+410639177470730112,,,QLP 18,404
+530012265845792896,,,QLP 18,404
+426510769565128064,,,QLP 78,404
+530012265845792896,,,QLP 78,404
+502193346052113920,,,QLP 79,404
+530012265845792896,,,QLP 79,404
+550912951095884160,,,QLP 59,404
+544695517780289280,,,QLP 79,404
+564858194508412544,,,QLP 24,404
+551262728934891776,,,QLP 79,404
+550912951095884160,,,QLP 79,404
+564858194508412544,,,QLP 53,404
+854385478984038144,,,QLP 75,404
+564858194508412544,,,QLP 78,404
+564858194508412544,,,QLP 79,404
+1123370106682423808,,,QLP 20,404
+1123370106682423808,,,QLP 26,404
+1157310724961055104,,,QLP 51,404
+1218233805261820288,,,QLP 78,404
+1351133729921222400,,,QLP 78,404
+1123370106682423808,,,QLP 74,404
+1351133729921222400,,,QLP 79,404
+1569965066727829760,,,QLP 16,404
+1569965066727829760,,,QLP 75,404
+1569965066727829760,,,QLP 76,404
+1218233805261820288,,,job68 sector 51,no curves
+1709392658777262976,,,QLP 24,404
+1831884370161444096,,,QLP 55,404
+1432279887075354112,,,QLP 58,404
+1709392658777262976,,,QLP 60,404
+1432279887075354112,,,QLP 74,404
+1432279887075354112,,,QLP 76,404
+1432279887075354112,,,QLP 77,404
+1709392658777262976,,,QLP 74,404
+1432279887075354112,,,QLP 78,404
+1709392658777262976,,,QLP 75,404
+1432279887075354112,,,QLP 79,404
+1709392658777262976,,,QLP 78,404
+1709392658777262976,,,QLP 79,404
+1861951443339403008,,,QLP 41,404
+1896982502256739456,,,QLP 16,404
+1861951443339403008,,,QLP 75,404
+1954439612674050944,,,QLP 15,404
+1954439612674050944,,,QLP 16,404
+1954439612674050944,,,QLP 76,404
+1977026875745805184,,,QLP 76,404
+1977026875745805184,,,QLP 77,404
+1980105753132084480,,,QLP 76,404
+1980105753132084480,,,QLP 77,404
+1983093572888138880,,,QLP 76,404
+1983093572888138880,,,QLP 77,404
+1989188921758547840,,,QLP 77,404
+2000371740982661632,,,QLP 76,404
+2000371740982661632,,,QLP 77,404
+2033741059893327488,,,QLP 14,404
+2005947815437527808,,,QLP 76,404
+2013171946116611200,,,QLP 77,404
+2005947815437527808,,,QLP 77,404
+2029966956185618432,,,QLP 75,404
+2033741059893327488,,,QLP 74,404
+2033741059893327488,,,QLP 75,404
+2046639465159740288,,,QLP 74,404
+2085724084173717888,,,QLP 75,404
+2046639465159740288,,,QLP 75,404
+2095365048796911232,,,QLP 26,404
+2062764838280492928,,,QLP 75,404
+2089794098261030016,,,QLP 74,404
+2095365048796911232,,,QLP 74,404
+2085564345750116608,,,QLP 74,404
+2085564345750116608,,,QLP 75,404
+2113184455788276352,,,QLP 74,404
+2113184455788276352,,,QLP 79,404
+2125723492554930048,,,QLP 14,404
+2113184455788276352,,,QLP 80,404
+2125723492554930048,,,QLP 15,404
+2124857244889740544,,,QLP 51,404
+2124857244889740544,,,QLP 53,404
+2125723492554930048,,,QLP 74,404
+2125723492554930048,,,QLP 75,404
+2124857244889740544,,,QLP 74,404
+2124857244889740544,,,QLP 78,404
+2124857244889740544,,,QLP 79,404
+2136724415625913984,,,QLP 74,404
+2137891856456086912,,,QLP 74,404
+2136724415625913984,,,QLP 75,404
+2137891856456086912,,,QLP 75,404
+2136724415625913984,,,QLP 76,404
+2137891856456086912,,,QLP 76,404
+2164382802451584896,,,QLP 75,404
+2164382802451584896,,,QLP 76,404
+2168417357268702080,,,QLP 41,404
+2175583905330514816,,,QLP 55,404
+2168417357268702080,,,QLP 75,404
+2168417357268702080,,,QLP 76,404
+2175583905330514816,,,QLP 76,404
+2175583905330514816,,,QLP 77,404
+2182281305542045312,,,QLP 75,404
+2182281305542045312,,,QLP 76,404
+2154197991850898048,,,QLP 54,404
+2186579055972552448,,,QLP 75,404
+2191660414603600768,,,QLP 76,404
+2186579055972552448,,,QLP 76,404
+2191660414603600768,,,QLP 77,404
+2191660414603600768,,,QLP 83,404
+2202586399092424320,,,QLP 76,404
+2202586399092424320,,,QLP 77,404
+2154197991850898048,,,QLP 74,404
+2154197991850898048,,,QLP 75,404
+2154197991850898048,,,QLP 76,404
+2154197991850898048,,,QLP 77,404
+2154197991850898048,,,QLP 78,404
+2238537199491802240,,,QLP 53,404
+2154197991850898048,,,QLP 79,404
+2240736428908193792,,,QLP 25,404
+2154197991850898048,,,QLP 81,404
+2241861985217199104,,,QLP 76,404
+2238537199491802240,,,QLP 74,404
+2238537199491802240,,,QLP 75,404
+2238537199491802240,,,QLP 76,404
+2238537199491802240,,,QLP 77,404
+2251668391984119040,,,QLP 14,404
+2240567963108569088,,,QLP 59,404
+2240567963108569088,,,QLP 74,404
+2240567963108569088,,,QLP 75,404
+2240567963108569088,,,QLP 76,404
+2240567963108569088,,,QLP 77,404
+2240736428908193792,,,QLP 74,404
+2240567963108569088,,,QLP 78,404
+2240736428908193792,,,QLP 75,404
+2240736428908193792,,,QLP 76,404
+2240736428908193792,,,QLP 77,404
+2240736428908193792,,,QLP 78,404
+2251668391984119040,,,QLP 41,404
+2240736428908193792,,,QLP 83,404
+2240567963108569088,,,QLP 86,404
+2250599597961626112,,,QLP 75,404
+2250599597961626112,,,QLP 76,404
+2250599597961626112,,,QLP 77,404
+2250599597961626112,,,QLP 78,404
+2250599597961626112,,,QLP 79,404
+2282509074667782656,,,QLP 78,404
+2282509074667782656,,,QLP 79,404
+2454553610433787520,,,QLP 3,404
+2305836107202788352,,,QLP 74,404
+2488196020543526016,,,QLP 4,404
+2305836107202788352,,,QLP 79,404
+2251668391984119040,,,QLP 74,404
+2251668391984119040,,,QLP 75,404
+2251668391984119040,,,QLP 76,404
+2251668391984119040,,,QLP 77,404
+2633717037314107776,,,QLP 70,404
+2251668391984119040,,,QLP 78,404
+2251668391984119040,,,QLP 79,404
+2898634296627715072,,,QLP 33,404
+2924404615800176640,,,QLP 33,404
+2951233695950524416,,,QLP 33,404
+2969677831707334016,,,QLP 98,404
+3000103826711783680,,,QLP 33,404
+3077395023076015104,,,QLP 34,404
+3077395023076015104,,,QLP 61,404
+3077395023076015104,,,QLP 88,404
+3145308665166587264,,,QLP 61,404
+3191459909826771072,,,QLP 98,404
+3145308665166587264,,,QLP 72,404
+3348136051881298048,,,QLP 43,404
+3428376898647648384,,,QLP 43,404
+3428376898647648384,,,QLP 45,404
+3442449758427057664,,,QLP 43,404
+3442449758427057664,,,QLP 44,404
+3442449758427057664,,,QLP 45,404
+3442449758427057664,,,QLP 71,404
+3442449758427057664,,,QLP 72,404
+3753022760608951552,,,QLP 99,404
+4055331008786915712,,,QLP 12,404
+4175217732272259968,,,TESSCut,no coverage
+4366391232040279424,,,TESSCut,no coverage
+4441204339657814400,,,TESSCut,no coverage
+4486958660618828160,,,TESSCut,no coverage
+4530207950503532544,,,QLP 26,404
+4530207950503532544,,,QLP 40,404
+4530207950503532544,,,QLP 53,404
+4530207950503532544,,,QLP 80,404
+4572353399423166208,,,QLP 79,404
+4615497273623578496,,,QLP 13,404
+4698677699085921536,,,QLP 2,404
+4615497273623578496,,,QLP 28,404
+4759824839241770496,,,QLP 3,404
+4759824839241770496,,,QLP 5,404
+4760516118521715456,,,QLP 3,404
+4760516118521715456,,,QLP 4,404
+4930629881808500096,,,QLP 3,404
+4999024040540329344,,,QLP 2,404
+4530207950503532544,,,job68 sector 80,off active silicon
+5048230621858042368,,,QLP 30,404
+5044289456787862912,,,QLP 104,404
+5205846090444878976,,,QLP 11,404
+5226860407648553728,,,QLP 39,404
+4760516118521715456,,,QLP 94,404
+5221568286381775616,,,QLP 64,404
+5250130506105245184,,,QLP 10,404
+5282743086135556480,,,QLP 3,404
+5292352710375399040,,,QLP 2,404
+5292352710375399040,,,QLP 3,404
+4984718088594471296,,,job68 sector 105,no positive source
+5196699738542727040,,,job68 sector 37,no curves
+5292352710375399040,,,QLP 12,404
+5295009547085086336,,,QLP 89,404
+5282743086135556480,,,QLP 36,404
+5346395188667474816,,,QLP 63,404
+5282743086135556480,,,QLP 39,404
+5282743086135556480,,,QLP 61,404
+5282743086135556480,,,QLP 65,404
+5282743086135556480,,,QLP 87,404
+5282743086135556480,,,QLP 88,404
+5383625236480567936,,,QLP 100,404
+5462958367678787072,,,QLP 9,404
+5451774066679922944,,,QLP 100,404
+5292352710375399040,,,QLP 98,404
+5478840297744536192,,,QLP 3,404
+5470537571908691328,,,QLP 90,404
+5482078492629695104,,,QLP 3,404
+5482078492629695104,,,QLP 6,404
+5537136095017450880,,,QLP 88,404
+5549074523546225408,,,QLP 33,404
+5604454205521675904,,,QLP 6,404
+5482078492629695104,,,QLP 69,404
+5640020146813814144,,,QLP 34,404
+5621296528939278080,,,QLP 99,404
+5640020146813814144,,,QLP 35,404
+5640020146813814144,,,QLP 61,404
+5640020146813814144,,,QLP 62,404
+5640020146813814144,,,QLP 88,404
+5640020146813814144,,,QLP 89,404
+5482078492629695104,,,QLP 96,404
+5646396249101735680,,,QLP 62,404
+5700046644094692992,,,QLP 7,404
+5715429082345892992,,,QLP 7,404
+5715429082345892992,,,QLP 34,404
+5793365872438815360,,,QLP 38,404
+5835561177424037504,,,QLP 66,404
+5835561177424037504,,,QLP 101,404
+5871352892218783104,,,QLP 11,404
+5864959571346421760,,,QLP 38,404
+5864959571346421760,,,QLP 102,404
+5899551379697297024,,,QLP 101,404
+6068464471976912768,,,QLP 37,404
+6084992468207666816,,,QLP 99,404
+6127131457502440576,,,QLP 10,404
+6271553443674453760,,,QLP 91,404
+6362119078286913792,,,QLP 66,404
+6358115588947540992,,,QLP 67,404
+6369305280127353984,,,QLP 66,404
+6478205279726029184,,,QLP 104,404
+6573447382105644416,,,QLP 68,404
+6591232154483253632,,,QLP 68,404
+6630002824267447296,,,QLP 39,404
+6721529195837003136,,,QLP 66,404
+6733532495556757376,,,QLP 66,404
+6692164951093124352,,,job68 sector 67,no curves
+353151196,,,asas,[Errno 2] No such file or directory: 'cache\\e4\\obs\\tic353151196.json'
+270848701,,,asas,[Errno 2] No such file or directory: 'cache\\e4\\obs\\tic270848701.json'
+396654438,,,asas,[Errno 2] No such file or directory: 'cache\\e4\\obs\\tic396654438.json'
+431878376,,,asas,[Errno 2] No such file or directory: 'cache\\e4\\obs\\tic431878376.json'
+270848701,,,e4 QLP 89,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0089/0000/0002/7084/8701/hlsp_qlp_tess_ffi_s0089-000000027
+396654438,,,e4 QLP 101,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0101/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0101-000000039
+396654438,,,e4 QLP 100,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0100/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0100-000000039
+396654438,,,e4 QLP 12,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0012/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0012-000000039
+396654438,,,e4 QLP 39,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0039/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0039-000000039
+396654438,,,e4 QLP 38,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0038/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0038-000000039
+396654438,,,e4 QLP 66,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0066/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0066-000000039
+396654438,,,e4 QLP 65,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0065/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0065-000000039
+396654438,,,e4 QLP 93,404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0093/0000/0003/9665/4438/hlsp_qlp_tess_ffi_s0093-000000039
+431878376,,,asas,"(429, '{""error"":""daily_quota"",""message"":""Daily request or download allowance reached."",""request_id"":""2fbf40eafe74b74733c84be42d72148e""}')"

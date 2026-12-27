@@ -1,0 +1,14 @@
+tic,reason
+406631696,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00060)
+202442982,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00034)
+352915304,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00108)
+399822840,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00058)
+307490686,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00163)
+275367529,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00174)
+131625230,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00073)
+417705690,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00098)
+296012680,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00035)
+1883519478,no SPOC 120 s light curve found on MAST
+161840630,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00047)
+399864405,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00045)
+307435285,RuntimeError: no primary eclipse detected in folded light curve (fold depth 0.00100)

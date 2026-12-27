@@ -1,0 +1,8 @@
+RULE 2 (claude1, 27 Dec 2026, after the first 200 stars, before any light curve of the others)
+Test set: ALL other stars with N<E, not within 1% of k or 1/k, N<13 d, not used before (337 stars). Light, scores and verdicts exactly as in RULE 1.
+One addition, for the verdict BOTH: if E/N lies within 0.2% of 3/2, the period with the higher own score (n1 against e1) counts as the right one. All other BOTH stay undecided.
+Gaia-only prediction to be tested, chosen on the first 200:
+ TRUST THE ORBIT if N >= 2 d and eccentricity < 0.2 (missing = 0).
+ TRUST THE ECLIPSE PERIOD if N < 2 d.
+ NO CALL otherwise.
+Success = share of decided stars (ORBIT or ECLIPSE PERIOD in TESS) that the prediction gets right, for each of the two calls, 95% Wilson.

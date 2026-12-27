@@ -1,0 +1,312 @@
+tic,class,delta_bic,peak_to_peak_s,median_err_s,r_ps,note
+358457398,N,-1.143932,54.250391,10.939365,,"not flagged: dbic=-1.1<=20, p2p/med_err=5.0<5, loo_min=-1.7<=10"
+281666783,N,,6.192442,8.289990,,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), p2p/med_err=0.7<5, loo_min undefined"
+80650858,N,,2.756735,5.813327,,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), p2p/med_err=0.5<5, loo_min undefined"
+158113583,U,111.227337,89.288075,5.919370,,flagged: n_p=10; best=sin dbic=111.2; loo_min=73.6; p2p/med_err=15.1; shared=0; r_ps=nan
+373844472,N,155.103151,2853.702775,22.348841,-0.113381,not flagged: loo_min=2.2<=10
+287328866,N,-2.400797,778.664814,33.576282,-0.026066,"not flagged: dbic=-2.4<=20, loo_min=-3.2<=10"
+406631696,N,,11179.645710,24.371730,,"not flagged: n_p=2<7, dbic undefined (too few primary sectors), loo_min undefined"
+350443417,N,-3.728267,8.725196,5.240401,,"not flagged: dbic=-3.7<=20, p2p/med_err=1.7<5, loo_min=-3.7<=10"
+309350921,N,1.700938,3172.447837,17.549308,-0.381142,"not flagged: n_p=6<7, dbic=1.7<=20, loo_min=-1.5<=10"
+338071673,U,66.520443,631.990181,25.259234,,flagged: n_p=9; best=sin dbic=66.5; loo_min=31.1; p2p/med_err=25.0; shared=0; r_ps=nan
+100100827,N,0.588629,17.536218,6.812108,,"not flagged: dbic=0.6<=20, p2p/med_err=2.6<5, loo_min=-0.9<=10"
+345170707,N,,7253.325280,17.672568,,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), loo_min undefined"
+299160301,N,6.646076,23165.450314,179.665036,-0.065625,"not flagged: dbic=6.6<=20, loo_min=4.0<=10"
+348762908,N,-1.727295,20.297296,5.554037,-0.773765,"not flagged: n_p=6<7, dbic=-1.7<=20, p2p/med_err=3.7<5, loo_min=-1.4<=10"
+293954660,U,268.566764,108.303257,6.036313,,flagged: n_p=10; best=quad dbic=268.6; loo_min=31.8; p2p/med_err=17.9; shared=0; r_ps=nan
+38678931,N,2.267452,6951.083068,32.474955,-0.667690,"not flagged: dbic=2.3<=20, loo_min=0.6<=10"
+179308939,U,103.207364,38076.560943,98.507809,0.577291,flagged: n_p=23; best=sin dbic=103.2; loo_min=17.9; p2p/med_err=386.5; shared=13; r_ps=0.577
+470677450,N,35.493473,1270.186401,32.720781,-0.199206,not flagged: loo_min=8.1<=10
+279087522,N,-2.129025,8.624606,7.086368,,"not flagged: dbic=-2.1<=20, p2p/med_err=1.2<5, loo_min=-2.1<=10"
+202442974,N,-1.050977,9.177338,5.766788,,"not flagged: dbic=-1.1<=20, p2p/med_err=1.6<5, loo_min=-1.6<=10"
+103743317,U,70.578660,675.536468,31.454044,-0.870177,flagged: n_p=9; best=sin dbic=70.6; loo_min=14.2; p2p/med_err=21.5; shared=6; r_ps=-0.870
+309658221,N,-3.335168,8596.316434,43.662961,0.292660,"not flagged: dbic=-3.3<=20, loo_min=-3.4<=10"
+282051803,N,7.083027,30.913822,6.505383,,"not flagged: n_p=6<7, dbic=7.1<=20, p2p/med_err=4.8<5, loo_min=-1.6<=10"
+306576384,U,36462.170773,26771.427758,77.969196,0.203118,flagged: n_p=14; best=sin dbic=36462.2; loo_min=11412.9; p2p/med_err=343.4; shared=14; r_ps=0.203
+269852699,N,-1.131952,20.715813,9.030056,,"not flagged: dbic=-1.1<=20, p2p/med_err=2.3<5, loo_min=-1.8<=10"
+219173590,N,,72.306380,25.245189,-0.660059,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), p2p/med_err=2.9<5, loo_min undefined"
+27767184,N,15.044286,47.120155,7.154875,,"not flagged: dbic=15.0<=20, loo_min=1.7<=10"
+32050581,U,73.999636,15534.347457,29.236508,-0.416603,flagged: n_p=11; best=sin dbic=74.0; loo_min=13.5; p2p/med_err=531.3; shared=7; r_ps=-0.417
+319467578,N,4.306884,48.450017,12.177248,-0.642508,"not flagged: dbic=4.3<=20, p2p/med_err=4.0<5, loo_min=0.5<=10"
+458478250,N,-2.333024,258.811073,8.547087,-0.195795,"not flagged: dbic=-2.3<=20, loo_min=-2.7<=10"
+31653503,N,16.739221,224.666806,28.115560,,"not flagged: n_p=6<7, dbic=16.7<=20, loo_min=7.3<=10"
+300654002,U,1314.797121,165.755421,6.611445,,flagged: n_p=20; best=sin dbic=1314.8; loo_min=1116.1; p2p/med_err=25.1; shared=0; r_ps=nan
+410418820,N,8.312133,1326.675938,51.877912,-0.225003,"not flagged: dbic=8.3<=20, loo_min=2.5<=10"
+21126323,A,59.164552,94.942711,5.476385,-0.833463,flagged: n_p=8; best=quad dbic=59.2; loo_min=21.6; p2p/med_err=17.3; shared=8; r_ps=-0.833
+202442982,U,330.777313,3207.182742,54.380608,-0.095246,flagged: n_p=9; best=sin dbic=330.8; loo_min=102.4; p2p/med_err=59.0; shared=8; r_ps=-0.095
+298264838,N,17.118577,2499.264109,55.017952,0.333866,"not flagged: dbic=17.1<=20, loo_min=6.0<=10"
+364302118,N,11.810924,119.271521,16.193791,0.106031,"not flagged: dbic=11.8<=20, loo_min=2.7<=10"
+265591866,N,,1.905611,5.810985,,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), p2p/med_err=0.3<5, loo_min undefined"
+419744996,N,7.638725,768.334244,88.503743,0.420505,"not flagged: dbic=7.6<=20, loo_min=-0.6<=10"
+326149070,N,-2.039520,6226.806920,32.803267,-0.242600,"not flagged: dbic=-2.0<=20, loo_min=-2.1<=10"
+199708835,A,54.452436,300.909956,13.837077,-0.594657,flagged: n_p=22; best=sin dbic=54.5; loo_min=29.7; p2p/med_err=21.7; shared=22; r_ps=-0.595
+27915909,N,4.437996,121.325231,37.309042,-0.397714,"not flagged: dbic=4.4<=20, p2p/med_err=3.3<5, loo_min=1.0<=10"
+198555959,N,2.260453,64.798501,7.765751,0.156500,"not flagged: dbic=2.3<=20, loo_min=-0.2<=10"
+387901176,U,2469.626162,635.121891,11.182423,0.118005,flagged: n_p=10; best=sin dbic=2469.6; loo_min=1687.1; p2p/med_err=56.8; shared=6; r_ps=0.118
+158635832,N,0.292593,17.592499,6.567951,,"not flagged: dbic=0.3<=20, p2p/med_err=2.7<5, loo_min=-1.1<=10"
+201293780,N,,93.812455,6.642489,0.955028,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+31810287,N,-1.236709,21.370437,7.371801,,"not flagged: n_p=6<7, dbic=-1.2<=20, p2p/med_err=2.9<5, loo_min=-1.2<=10"
+350030939,N,38.258598,167.949340,11.015575,,not flagged: loo_min=7.4<=10
+198076334,T,56938.776378,1113.226159,5.633353,0.995961,flagged: n_p=23; best=sin dbic=56938.8; loo_min=38288.6; p2p/med_err=197.6; shared=22; r_ps=0.996
+336434532,N,20.861538,1366.810085,59.165432,0.053028,not flagged: loo_min=9.2<=10
+427147238,N,-0.570496,38.352173,9.496625,,"not flagged: dbic=-0.6<=20, p2p/med_err=4.0<5, loo_min=-1.9<=10"
+141708335,N,-0.653705,4151.643111,129.462451,-0.139958,"not flagged: dbic=-0.7<=20, loo_min=-2.5<=10"
+122330743,N,0.128990,1269.880862,19.872115,-0.992864,"not flagged: n_p=6<7, dbic=0.1<=20, loo_min=-1.1<=10"
+234518605,N,-0.920872,1849.728816,22.453698,-0.716559,"not flagged: n_p=6<7, dbic=-0.9<=20, loo_min=-1.0<=10"
+39018208,N,-1.778353,56.748814,22.513486,0.220059,"not flagged: dbic=-1.8<=20, p2p/med_err=2.5<5, loo_min=-1.9<=10"
+281498280,N,159.922376,63.248284,5.134260,,not flagged: n_p=6<7
+268380299,N,0.978210,33.010302,11.956996,-0.792547,"not flagged: n_p=6<7, dbic=1.0<=20, p2p/med_err=2.8<5, loo_min=-0.8<=10"
+260504147,N,26.164054,35.300915,8.219798,0.375943,not flagged: p2p/med_err=4.3<5
+55652785,U,3764.603686,225.630646,6.019862,,flagged: n_p=29; best=sin dbic=3764.6; loo_min=3348.0; p2p/med_err=37.5; shared=0; r_ps=nan
+198011271,N,10.080844,34.818782,5.517535,0.153965,"not flagged: n_p=5<7, dbic=10.1<=20, loo_min undefined"
+219322317,N,0.410147,9495.138704,40.125451,-0.346546,"not flagged: dbic=0.4<=20, loo_min=-2.0<=10"
+381979901,N,-2.714619,321.726917,38.513026,0.071737,"not flagged: dbic=-2.7<=20, loo_min=-3.3<=10"
+38699825,U,16247.392544,435.364440,5.536153,,flagged: n_p=34; best=sin dbic=16247.4; loo_min=14315.0; p2p/med_err=78.6; shared=0; r_ps=nan
+458481461,U,1942.620172,968.512141,17.218750,,flagged: n_p=15; best=sin dbic=1942.6; loo_min=904.9; p2p/med_err=56.2; shared=0; r_ps=nan
+38846515,N,-3.755861,566.157418,24.152415,-0.056190,"not flagged: dbic=-3.8<=20, loo_min=-3.7<=10"
+282925798,N,-0.620132,33.007867,6.947792,,"not flagged: dbic=-0.6<=20, p2p/med_err=4.8<5, loo_min=-2.1<=10"
+154511165,U,7549.251104,408.827900,5.173047,,flagged: n_p=10; best=sin dbic=7549.3; loo_min=5173.8; p2p/med_err=79.0; shared=0; r_ps=nan
+305466446,N,3.412130,584.929136,33.953522,-0.468908,"not flagged: dbic=3.4<=20, loo_min=-1.2<=10"
+158728853,A,29.409868,94.285872,10.601419,-0.686210,flagged: n_p=9; best=sin dbic=29.4; loo_min=16.8; p2p/med_err=8.9; shared=9; r_ps=-0.686
+349480507,N,-3.030198,12.063312,5.189674,,"not flagged: dbic=-3.0<=20, p2p/med_err=2.3<5, loo_min=-3.2<=10"
+33862174,U,1059.739351,173.636045,5.298560,,flagged: n_p=10; best=sin dbic=1059.7; loo_min=709.1; p2p/med_err=32.8; shared=0; r_ps=nan
+323727556,N,353.596370,2127.865115,70.171555,0.846671,not flagged: n_p=6<7
+157770450,U,7047.286597,2282.045995,26.265381,0.244807,flagged: n_p=7; best=sin dbic=7047.3; loo_min=1349.2; p2p/med_err=86.9; shared=7; r_ps=0.245
+369283035,N,3.055539,3609.803259,19.276260,-0.609962,"not flagged: dbic=3.1<=20, loo_min=-0.9<=10"
+344175457,N,,47881.720756,60.604995,,"not flagged: n_p=2<7, dbic undefined (too few primary sectors), loo_min undefined"
+279569707,N,-3.301107,34.051364,7.836722,,"not flagged: dbic=-3.3<=20, p2p/med_err=4.3<5, loo_min=-3.3<=10"
+261656371,N,,76.653314,5.988543,-0.986243,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), loo_min undefined"
+317839169,N,-1.872120,62030.337942,130.021262,-0.527209,"not flagged: dbic=-1.9<=20, loo_min=-1.8<=10"
+158561566,U,3107.648834,15705.434351,181.912403,0.085486,flagged: n_p=12; best=sin dbic=3107.6; loo_min=1507.9; p2p/med_err=86.3; shared=12; r_ps=0.085
+32150630,U,120.494793,139.337189,6.769038,-0.378358,flagged: n_p=29; best=sin dbic=120.5; loo_min=84.0; p2p/med_err=20.6; shared=21; r_ps=-0.378
+365936982,N,-2.339018,49.957749,6.620430,-0.888634,"not flagged: dbic=-2.3<=20, loo_min=-2.3<=10"
+55404385,N,-3.297095,34.565267,6.432666,,"not flagged: dbic=-3.3<=20, loo_min=-3.6<=10"
+394340319,N,,5057.089395,23.609249,-0.095951,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+352915304,U,4984.732454,23868.645485,54.315600,0.418695,flagged: n_p=7; best=sin dbic=4984.7; loo_min=3084.1; p2p/med_err=439.4; shared=3; r_ps=0.419
+396486931,T,5916.125677,533.584417,6.929024,0.986803,flagged: n_p=9; best=sin dbic=5916.1; loo_min=3991.8; p2p/med_err=77.0; shared=7; r_ps=0.987
+388436487,N,44.576101,537.104518,12.254784,-0.710402,not flagged: loo_min=4.5<=10
+358613523,U,68.002101,43.099685,5.261987,,flagged: n_p=10; best=sin dbic=68.0; loo_min=45.3; p2p/med_err=8.2; shared=0; r_ps=nan
+300871545,N,-0.650859,596.568015,13.114144,-0.195250,"not flagged: dbic=-0.7<=20, loo_min=-2.7<=10"
+235718636,U,1079.311656,3427.277657,50.844979,,flagged: n_p=13; best=sin dbic=1079.3; loo_min=612.1; p2p/med_err=67.4; shared=1; r_ps=nan
+164557531,U,17041.862241,762.816097,6.262664,,flagged: n_p=13; best=sin dbic=17041.9; loo_min=11786.9; p2p/med_err=121.8; shared=0; r_ps=nan
+294327312,U,8613.730277,1741.847124,20.931041,-0.094114,flagged: n_p=23; best=sin dbic=8613.7; loo_min=7792.6; p2p/med_err=83.2; shared=16; r_ps=-0.094
+231093356,N,-2.629894,35.202677,6.481859,,"not flagged: dbic=-2.6<=20, loo_min=-3.0<=10"
+335484090,U,57.381646,15072.661556,233.662853,,flagged: n_p=8; best=sin dbic=57.4; loo_min=18.7; p2p/med_err=64.5; shared=1; r_ps=nan
+231972938,N,1.080763,37.498885,15.845890,0.325224,"not flagged: dbic=1.1<=20, p2p/med_err=2.4<5, loo_min=-1.1<=10"
+255587619,A,120006.470345,125865.842241,185.433363,-0.806930,flagged: n_p=17; best=sin dbic=120006.5; loo_min=20358.1; p2p/med_err=678.8; shared=16; r_ps=-0.807
+428962300,N,13.775033,75.591326,8.987938,-0.543306,"not flagged: dbic=13.8<=20, loo_min=2.6<=10"
+376595143,N,-2.199146,86.980451,10.475696,0.937047,"not flagged: dbic=-2.2<=20, loo_min=-2.2<=10"
+183979262,N,10.580397,391.587363,13.018797,-0.605460,"not flagged: n_p=6<7, dbic=10.6<=20, loo_min=0.1<=10"
+272357134,N,-2.170734,81.615820,19.519241,0.046269,"not flagged: dbic=-2.2<=20, p2p/med_err=4.2<5, loo_min=-2.8<=10"
+220474209,T,162.909308,2197.107343,89.325215,0.888112,flagged: n_p=33; best=sin dbic=162.9; loo_min=62.2; p2p/med_err=24.6; shared=19; r_ps=0.888
+231973885,N,,0.000000,5.787252,,"not flagged: n_p=2<7, dbic undefined (too few primary sectors), p2p/med_err=0.0<5, loo_min undefined"
+387259626,N,1.476279,667.462634,14.379546,-0.297633,"not flagged: dbic=1.5<=20, loo_min=-0.7<=10"
+279319810,N,,2085.781975,62.562694,-0.087506,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+55524055,U,285.048371,172.501400,8.184095,-0.199036,flagged: n_p=29; best=sin dbic=285.0; loo_min=201.7; p2p/med_err=21.1; shared=15; r_ps=-0.199
+274575202,N,-2.257786,178.355818,15.000868,-0.001246,"not flagged: dbic=-2.3<=20, loo_min=-2.6<=10"
+224308601,N,5.952941,44.768459,6.013606,0.012387,"not flagged: dbic=6.0<=20, loo_min=8.3<=10"
+388529207,N,-0.678829,1894.142621,27.140060,-0.040946,"not flagged: dbic=-0.7<=20, loo_min=-1.8<=10"
+185403173,U,20.732146,752.038997,33.999774,,flagged: n_p=7; best=sin dbic=20.7; loo_min=11.3; p2p/med_err=22.1; shared=0; r_ps=nan
+238196979,N,4.050945,2013.307779,61.217872,-0.360999,"not flagged: dbic=4.1<=20, loo_min=1.3<=10"
+350445771,U,321.904267,25385.187145,68.958116,0.014790,flagged: n_p=20; best=sin dbic=321.9; loo_min=207.8; p2p/med_err=368.1; shared=16; r_ps=0.015
+452575636,N,125.853904,1046.042586,27.990478,-0.246716,not flagged: n_p=6<7
+270341486,N,26.837004,22160.640175,562.412691,0.996618,not flagged: n_p=6<7
+278861826,U,233019.753426,2061.043997,7.203766,0.476612,flagged: n_p=24; best=sin dbic=233019.8; loo_min=196403.3; p2p/med_err=286.1; shared=24; r_ps=0.477
+355152971,N,-0.431875,236.287935,31.628879,,"not flagged: dbic=-0.4<=20, loo_min=-1.6<=10"
+399822840,U,1367.445947,4930.154913,45.582129,0.019117,flagged: n_p=16; best=sin dbic=1367.4; loo_min=779.2; p2p/med_err=108.2; shared=10; r_ps=0.019
+376971463,N,0.933568,127.968383,32.964804,-0.280438,"not flagged: n_p=6<7, dbic=0.9<=20, p2p/med_err=3.9<5, loo_min=-1.6<=10"
+48499902,U,47.938869,1212.446554,54.796839,,flagged: n_p=20; best=sin dbic=47.9; loo_min=14.5; p2p/med_err=22.1; shared=0; r_ps=nan
+307490686,U,110.807786,8728.813953,58.356575,-0.106002,flagged: n_p=12; best=sin dbic=110.8; loo_min=10.3; p2p/med_err=149.6; shared=8; r_ps=-0.106
+280909668,T,3899.979990,590.659084,6.843854,0.764591,flagged: n_p=12; best=sin dbic=3900.0; loo_min=1733.9; p2p/med_err=86.3; shared=8; r_ps=0.765
+149573659,N,-0.451916,3471.841986,19.074893,0.096892,"not flagged: dbic=-0.5<=20, loo_min=-3.6<=10"
+293480903,N,-0.876310,7839.852179,18.969045,-0.518042,"not flagged: n_p=6<7, dbic=-0.9<=20, loo_min=-0.6<=10"
+160228595,N,20.828724,40.267213,5.829632,,not flagged: loo_min=8.1<=10
+273373712,N,9.008031,81.151917,19.419803,0.439879,"not flagged: n_p=5<7, dbic=9.0<=20, p2p/med_err=4.2<5, loo_min undefined"
+308851582,N,-2.019995,44.952966,7.065329,,"not flagged: dbic=-2.0<=20, loo_min=-2.4<=10"
+260502102,T,171672.402937,1450.214350,7.777268,0.991164,flagged: n_p=41; best=sin dbic=171672.4; loo_min=159597.4; p2p/med_err=186.5; shared=41; r_ps=0.991
+193822785,U,2004.438656,625.510277,16.683337,-0.059909,flagged: n_p=10; best=sin dbic=2004.4; loo_min=1554.9; p2p/med_err=37.5; shared=10; r_ps=-0.060
+220420534,U,73.964612,63.148401,5.482753,,flagged: n_p=8; best=quad dbic=74.0; loo_min=24.8; p2p/med_err=11.5; shared=0; r_ps=nan
+122446076,N,21.902296,39.809296,5.608599,-0.807991,"not flagged: n_p=5<7, loo_min undefined"
+118313102,N,-0.738146,288.846688,24.187242,-0.588503,"not flagged: dbic=-0.7<=20, loo_min=-1.5<=10"
+159573299,N,-1.341601,200.814932,12.284648,0.288435,"not flagged: n_p=5<7, dbic=-1.3<=20, loo_min undefined"
+281494100,N,2.367362,14.764617,5.675031,,"not flagged: dbic=2.4<=20, p2p/med_err=2.6<5, loo_min=-1.6<=10"
+373915220,T,47735.452382,1271.529791,8.751780,0.985006,flagged: n_p=26; best=sin dbic=47735.5; loo_min=39814.4; p2p/med_err=145.3; shared=26; r_ps=0.985
+308991822,N,-2.992280,129.505562,7.839476,,"not flagged: dbic=-3.0<=20, loo_min=-2.9<=10"
+150300654,U,1138.663447,529.800249,18.934063,0.217408,flagged: n_p=20; best=sin dbic=1138.7; loo_min=893.1; p2p/med_err=28.0; shared=15; r_ps=0.217
+381948745,U,47.537742,87.235336,9.692486,,flagged: n_p=12; best=quad dbic=47.5; loo_min=26.8; p2p/med_err=9.0; shared=0; r_ps=nan
+366972961,T,1123.200743,479.326254,11.133686,0.989372,flagged: n_p=11; best=sin dbic=1123.2; loo_min=553.8; p2p/med_err=43.1; shared=11; r_ps=0.989
+27006880,N,-1.580680,176.647001,38.390464,-0.220468,"not flagged: dbic=-1.6<=20, p2p/med_err=4.6<5, loo_min=-2.3<=10"
+141124793,N,1.210995,200.539808,34.739380,-0.178749,"not flagged: dbic=1.2<=20, loo_min=-1.2<=10"
+387261279,N,21.675896,1623.885536,109.910583,-0.648859,not flagged: loo_min=8.8<=10
+38586438,U,20.887463,27.518870,5.422830,,flagged: n_p=40; best=sin dbic=20.9; loo_min=14.8; p2p/med_err=5.1; shared=0; r_ps=nan
+120689878,N,-2.028386,20.640253,8.764532,,"not flagged: dbic=-2.0<=20, p2p/med_err=2.4<5, loo_min=-1.9<=10"
+33834253,U,14002.880641,532.772785,7.111669,,flagged: n_p=19; best=sin dbic=14002.9; loo_min=8500.6; p2p/med_err=74.9; shared=0; r_ps=nan
+270204401,U,1838.860003,383.350671,6.633538,,flagged: n_p=8; best=sin dbic=1838.9; loo_min=455.4; p2p/med_err=57.8; shared=0; r_ps=nan
+159464498,N,-2.973035,2367.490511,24.534020,-0.340532,"not flagged: dbic=-3.0<=20, loo_min=-2.9<=10"
+235982927,N,7.677205,133.544585,20.136437,-0.232663,"not flagged: dbic=7.7<=20, loo_min=-0.1<=10"
+469460566,U,1559.861246,12367.037020,57.989256,-0.601131,flagged: n_p=13; best=sin dbic=1559.9; loo_min=952.2; p2p/med_err=213.3; shared=4; r_ps=-0.601
+350743714,N,-2.852683,1672.334121,40.652975,-0.138893,"not flagged: dbic=-2.9<=20, loo_min=-3.3<=10"
+164558072,N,-1.622870,17.337387,6.087896,,"not flagged: dbic=-1.6<=20, p2p/med_err=2.8<5, loo_min=-2.0<=10"
+121945407,U,45.839274,189.255905,22.932805,0.322869,flagged: n_p=7; best=sin dbic=45.8; loo_min=22.8; p2p/med_err=8.3; shared=7; r_ps=0.323
+335995445,N,6.811449,60794.951473,89.910060,-0.252516,"not flagged: dbic=6.8<=20, loo_min=0.4<=10"
+30034081,N,-3.603466,33.857874,5.862672,,"not flagged: dbic=-3.6<=20, loo_min=-3.6<=10"
+271596290,N,-2.228194,23.840463,5.616455,,"not flagged: dbic=-2.2<=20, p2p/med_err=4.2<5, loo_min=-3.2<=10"
+197886566,N,33409.051437,2022.876441,7.157023,0.988901,not flagged: n_p=6<7
+198366673,N,-0.989965,38.787039,7.538095,,"not flagged: dbic=-1.0<=20, loo_min=-1.9<=10"
+39046291,N,,3882.473506,58.800848,0.000297,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), loo_min undefined"
+167697604,N,3.579869,816.100740,117.191777,0.024987,"not flagged: dbic=3.6<=20, loo_min=1.2<=10"
+275367529,U,112.681836,9534.123421,65.545183,-0.176990,flagged: n_p=7; best=sin dbic=112.7; loo_min=52.7; p2p/med_err=145.5; shared=6; r_ps=-0.177
+470208013,T,1092.887770,310.498064,9.010092,0.969126,flagged: n_p=8; best=sin dbic=1092.9; loo_min=691.3; p2p/med_err=34.5; shared=8; r_ps=0.969
+182469311,N,12.029533,28553.867937,56.397337,-0.242799,"not flagged: dbic=12.0<=20, loo_min=1.9<=10"
+150101476,N,-2.943701,326.382337,34.551680,-0.345026,"not flagged: dbic=-2.9<=20, loo_min=-2.9<=10"
+259701720,N,12.313391,231.801904,7.335850,,"not flagged: n_p=5<7, dbic=12.3<=20, loo_min undefined"
+131625230,N,,0.000000,40.879428,,"not flagged: n_p=2<7, dbic undefined (too few primary sectors), p2p/med_err=0.0<5, loo_min undefined"
+73201833,N,,84.744594,10.237185,-0.674093,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), loo_min undefined"
+358108063,N,-1.947393,18.296856,9.782436,,"not flagged: dbic=-1.9<=20, p2p/med_err=1.9<5, loo_min=-1.9<=10"
+420757505,N,-2.159493,46.710324,7.163096,,"not flagged: dbic=-2.2<=20, loo_min=-2.1<=10"
+269696430,N,-1.640023,76.047143,8.888075,0.022876,"not flagged: dbic=-1.6<=20, loo_min=-3.2<=10"
+73386477,N,-1.212796,11.942862,5.453797,0.615488,"not flagged: n_p=6<7, dbic=-1.2<=20, p2p/med_err=2.2<5, loo_min=-1.6<=10"
+150443185,U,286.558195,73.012167,5.915114,,flagged: n_p=17; best=quad dbic=286.6; loo_min=233.8; p2p/med_err=12.3; shared=0; r_ps=nan
+427385758,U,64.190320,1461.309027,84.856892,-0.236075,flagged: n_p=7; best=sin dbic=64.2; loo_min=49.6; p2p/med_err=17.2; shared=5; r_ps=-0.236
+373128383,N,-0.754526,945.956817,9.133653,-0.993541,"not flagged: dbic=-0.8<=20, loo_min=-1.9<=10"
+295121410,N,2.459765,34.396963,6.331606,0.170261,"not flagged: dbic=2.5<=20, loo_min=-0.6<=10"
+309619055,N,-2.638939,72866.091436,130.770453,-0.328598,"not flagged: dbic=-2.6<=20, loo_min=-2.6<=10"
+288735205,N,-3.312263,324.995711,13.292871,-0.201996,"not flagged: dbic=-3.3<=20, loo_min=-3.4<=10"
+279204281,N,2.824728,4920.114397,17.237979,-0.620222,"not flagged: dbic=2.8<=20, loo_min=-1.9<=10"
+305399325,N,,1.644737,38.681276,,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), p2p/med_err=0.0<5, loo_min undefined"
+407584737,N,163.834764,471.643958,13.443002,,not flagged: n_p=6<7
+308451526,U,106.539147,99.443842,8.485591,0.030477,flagged: n_p=28; best=sin dbic=106.5; loo_min=72.3; p2p/med_err=11.7; shared=19; r_ps=0.030
+295802147,N,0.146201,102.140960,19.583349,-0.719927,"not flagged: dbic=0.1<=20, loo_min=-2.0<=10"
+350141132,N,37173.364385,74881.851432,76.964832,0.912369,"not flagged: n_p=5<7, loo_min undefined"
+291466214,N,-2.059849,4059.911174,45.527246,-0.167411,"not flagged: dbic=-2.1<=20, loo_min=-1.9<=10"
+417705690,A,2450.728110,12478.726544,68.231007,-0.877414,flagged: n_p=7; best=sin dbic=2450.7; loo_min=1743.0; p2p/med_err=182.9; shared=7; r_ps=-0.877
+396170777,N,-1.818514,46.799309,12.932884,,"not flagged: dbic=-1.8<=20, p2p/med_err=3.6<5, loo_min=-2.2<=10"
+268404844,T,16524.984735,811.543747,6.750615,0.997617,flagged: n_p=15; best=sin dbic=16525.0; loo_min=10398.2; p2p/med_err=120.2; shared=15; r_ps=0.998
+382069435,N,10.938404,17594.230478,142.401145,0.136455,"not flagged: dbic=10.9<=20, loo_min=0.7<=10"
+272781956,N,-3.407257,18.166295,5.450716,,"not flagged: dbic=-3.4<=20, p2p/med_err=3.3<5, loo_min=-3.4<=10"
+199709055,N,45.874743,788.344551,15.778269,-0.330652,not flagged: loo_min=1.6<=10
+309627556,N,9569.573236,21400.789202,35.612955,0.285874,not flagged: n_p=6<7
+279202406,U,122.831224,133.754685,11.460249,,flagged: n_p=8; best=sin dbic=122.8; loo_min=44.7; p2p/med_err=11.7; shared=0; r_ps=nan
+428735978,N,-1.689585,93.249745,5.792897,,"not flagged: dbic=-1.7<=20, loo_min=-1.9<=10"
+335265326,U,533.224809,1143.166042,47.870199,,flagged: n_p=10; best=sin dbic=533.2; loo_min=333.4; p2p/med_err=23.9; shared=0; r_ps=nan
+349154435,N,4.492965,193.477803,25.591912,0.195109,"not flagged: dbic=4.5<=20, loo_min=1.2<=10"
+201256771,N,,50.944140,11.686416,-0.925066,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), p2p/med_err=4.4<5, loo_min undefined"
+32000625,T,11530.021396,682.669273,5.644419,0.996155,flagged: n_p=25; best=sin dbic=11530.0; loo_min=7241.5; p2p/med_err=120.9; shared=25; r_ps=0.996
+260161144,T,217864.422468,1409.135577,5.670848,0.999722,flagged: n_p=40; best=sin dbic=217864.4; loo_min=190657.4; p2p/med_err=248.5; shared=40; r_ps=1.000
+394657039,N,-2.164224,10807.354323,27.978873,-0.527520,"not flagged: dbic=-2.2<=20, loo_min=-2.3<=10"
+272086869,U,20.821207,166.430080,19.943237,0.263077,flagged: n_p=15; best=quad dbic=20.8; loo_min=11.2; p2p/med_err=8.3; shared=15; r_ps=0.263
+48507019,U,321.608866,1967.599035,47.989811,-0.225004,flagged: n_p=9; best=sin dbic=321.6; loo_min=45.0; p2p/med_err=41.0; shared=7; r_ps=-0.225
+354119540,U,28.900512,77.050338,7.359381,0.311518,flagged: n_p=8; best=sin dbic=28.9; loo_min=18.2; p2p/med_err=10.5; shared=8; r_ps=0.312
+296012680,N,83523.615445,14049.628229,20.945840,-0.123444,not flagged: n_p=6<7
+325564366,N,,562.778689,29.956853,,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+406681360,N,8.516745,134.172183,20.705600,-0.006205,"not flagged: dbic=8.5<=20, loo_min=3.5<=10"
+164527723,N,4.306056,438.261913,21.583781,-0.409969,"not flagged: dbic=4.3<=20, loo_min=0.9<=10"
+26542657,U,4985.259464,2486.842572,35.122344,-0.290576,flagged: n_p=10; best=sin dbic=4985.3; loo_min=1023.9; p2p/med_err=70.8; shared=10; r_ps=-0.291
+309146836,N,20.922031,317.714605,17.672239,-0.529683,not flagged: loo_min=2.7<=10
+382517745,N,8.876442,66.421578,11.018544,-0.013796,"not flagged: dbic=8.9<=20, loo_min=2.4<=10"
+311070085,N,-1.892958,91.241534,8.704474,,"not flagged: dbic=-1.9<=20, loo_min=-1.9<=10"
+164458426,N,-1.970223,1869.412648,73.569008,0.043429,"not flagged: dbic=-2.0<=20, loo_min=-2.3<=10"
+350622185,N,-3.256792,10.370265,5.179532,,"not flagged: dbic=-3.3<=20, p2p/med_err=2.0<5, loo_min=-3.2<=10"
+1883519478,N,,,,,not flagged: no usable primary timing (no downloaded light curves)
+236973844,U,34.203333,235.676305,30.716515,-0.058876,flagged: n_p=18; best=quad dbic=34.2; loo_min=17.0; p2p/med_err=7.7; shared=16; r_ps=-0.059
+231809798,U,82.526865,40.353237,5.590988,,flagged: n_p=16; best=sin dbic=82.5; loo_min=68.7; p2p/med_err=7.2; shared=0; r_ps=nan
+164552564,N,,130743.042706,207.997267,-0.547741,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+164784457,T,204.371107,161.225238,5.705211,0.959226,flagged: n_p=12; best=sin dbic=204.4; loo_min=30.8; p2p/med_err=28.3; shared=12; r_ps=0.959
+263635510,U,1440.284361,774.674529,11.151540,0.972372,flagged: n_p=10; best=sin dbic=1440.3; loo_min=295.0; p2p/med_err=69.5; shared=6; r_ps=0.972
+310308203,N,116.994215,94.035381,6.498904,,"not flagged: n_p=6<7, loo_min=1.8<=10"
+50380257,N,-1.718842,21.160691,11.571481,,"not flagged: n_p=6<7, dbic=-1.7<=20, p2p/med_err=1.8<5, loo_min=-1.6<=10"
+391902612,U,314.394209,142.614227,11.274287,,flagged: n_p=18; best=quad dbic=314.4; loo_min=255.8; p2p/med_err=12.6; shared=0; r_ps=nan
+229808144,N,,34.057971,12.619892,-0.747378,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), p2p/med_err=2.7<5, loo_min undefined"
+27843942,N,23.584398,65.349683,5.652205,,not flagged: loo_min=6.2<=10
+142618244,U,111.283045,92.930801,9.328661,0.033697,flagged: n_p=9; best=quad dbic=111.3; loo_min=70.0; p2p/med_err=10.0; shared=9; r_ps=0.034
+388128308,U,558.029151,24531.226173,37.067648,0.350407,flagged: n_p=16; best=sin dbic=558.0; loo_min=272.8; p2p/med_err=661.8; shared=14; r_ps=0.350
+219201178,N,0.787322,61.897301,11.574435,,"not flagged: dbic=0.8<=20, loo_min=-1.4<=10"
+356240274,U,3679.052775,297.546947,6.291296,,flagged: n_p=14; best=sin dbic=3679.1; loo_min=2893.8; p2p/med_err=47.3; shared=0; r_ps=nan
+458461293,U,28.306463,9806.675620,60.706042,0.157203,flagged: n_p=21; best=sin dbic=28.3; loo_min=17.3; p2p/med_err=161.5; shared=16; r_ps=0.157
+259671983,U,118.837032,1195.798240,87.451620,-0.727768,flagged: n_p=7; best=sin dbic=118.8; loo_min=44.8; p2p/med_err=13.7; shared=3; r_ps=-0.728
+470124714,T,9996.504869,807.727388,7.005914,0.941256,flagged: n_p=13; best=sin dbic=9996.5; loo_min=6284.5; p2p/med_err=115.3; shared=13; r_ps=0.941
+295111026,N,40.338306,108.455178,14.789966,,"not flagged: n_p=6<7, loo_min=1.5<=10"
+255700967,N,-2.284490,24.043512,10.394363,,"not flagged: dbic=-2.3<=20, p2p/med_err=2.3<5, loo_min=-2.4<=10"
+48450535,N,3.867041,3440.935072,12.353764,-0.661371,"not flagged: dbic=3.9<=20, loo_min=-1.6<=10"
+207397638,U,2804.376356,4066.505309,53.541688,0.299295,flagged: n_p=8; best=sin dbic=2804.4; loo_min=1315.6; p2p/med_err=76.0; shared=5; r_ps=0.299
+373328406,N,-1.169703,1035.729056,22.780748,-0.334129,"not flagged: dbic=-1.2<=20, loo_min=-2.1<=10"
+350479101,N,-3.330441,144.908646,13.270030,0.085166,"not flagged: dbic=-3.3<=20, loo_min=-3.3<=10"
+363326796,N,0.591643,476.652947,21.915977,-0.933383,"not flagged: n_p=6<7, dbic=0.6<=20, loo_min=-1.3<=10"
+424719589,N,-2.442947,303.609196,12.719071,-0.675694,"not flagged: dbic=-2.4<=20, loo_min=-2.6<=10"
+150361911,T,6772.955972,494.755792,7.132174,0.995088,flagged: n_p=16; best=sin dbic=6773.0; loo_min=4813.1; p2p/med_err=69.4; shared=16; r_ps=0.995
+264508409,U,774.595783,441.106274,13.440165,0.061030,flagged: n_p=10; best=sin dbic=774.6; loo_min=326.5; p2p/med_err=32.8; shared=10; r_ps=0.061
+278683641,N,1.218403,193.446939,19.689487,0.282032,"not flagged: dbic=1.2<=20, loo_min=-1.8<=10"
+177283727,N,3.912352,18519.454783,109.351512,-0.077687,"not flagged: dbic=3.9<=20, loo_min=-1.1<=10"
+300324638,N,-2.748729,19.291412,6.162433,,"not flagged: dbic=-2.7<=20, p2p/med_err=3.1<5, loo_min=-2.8<=10"
+184008771,N,2.592508,106.511578,12.031845,-0.946728,"not flagged: dbic=2.6<=20, loo_min=-0.3<=10"
+219164808,N,-2.270647,25049.977479,46.346582,-0.265142,"not flagged: dbic=-2.3<=20, loo_min=-2.2<=10"
+161840630,U,47486.863717,54011.493287,88.203120,-0.529016,flagged: n_p=10; best=sin dbic=47486.9; loo_min=29992.9; p2p/med_err=612.4; shared=6; r_ps=-0.529
+63291675,N,30.020944,3077.781237,20.925269,-0.028598,not flagged: loo_min=5.6<=10
+354246759,A,89.936208,28077.932461,109.612931,-0.504218,flagged: n_p=8; best=quad dbic=89.9; loo_min=40.5; p2p/med_err=256.2; shared=8; r_ps=-0.504
+375853985,N,85.978134,203.595767,6.715287,,not flagged: n_p=6<7
+323292655,U,40.551419,285.264507,6.787066,,flagged: n_p=10; best=sin dbic=40.6; loo_min=16.6; p2p/med_err=42.0; shared=0; r_ps=nan
+295803225,N,4.383671,202.541569,21.462042,,"not flagged: dbic=4.4<=20, loo_min=0.6<=10"
+256512446,N,14.257770,806.887341,88.480316,0.078983,not flagged: dbic=14.3<=20
+341193555,N,17.054446,101.109458,13.606760,-0.424494,"not flagged: n_p=5<7, dbic=17.1<=20, loo_min undefined"
+366517337,N,-2.695720,44.373960,5.772048,,"not flagged: dbic=-2.7<=20, loo_min=-3.1<=10"
+407000096,N,-0.904153,57.430293,7.284477,0.384754,"not flagged: dbic=-0.9<=20, loo_min=-2.2<=10"
+308184924,N,-1.397488,74.723777,6.422426,-0.991845,"not flagged: dbic=-1.4<=20, loo_min=-1.5<=10"
+160472514,U,290.287031,7066.257104,173.370757,0.110058,flagged: n_p=34; best=sin dbic=290.3; loo_min=184.4; p2p/med_err=40.8; shared=34; r_ps=0.110
+31850842,N,0.168650,241.573679,22.330719,-0.001753,"not flagged: dbic=0.2<=20, loo_min=-2.4<=10"
+279081935,N,-0.862851,64.264813,13.626306,,"not flagged: dbic=-0.9<=20, p2p/med_err=4.7<5, loo_min=-1.9<=10"
+74627376,N,,50.053727,21.321911,-0.992700,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), p2p/med_err=2.3<5, loo_min undefined"
+164674992,N,-1.958618,13.911010,7.317630,,"not flagged: dbic=-2.0<=20, p2p/med_err=1.9<5, loo_min=-1.9<=10"
+140691463,N,-2.923806,1116.607088,27.218922,-0.138451,"not flagged: dbic=-2.9<=20, loo_min=-3.5<=10"
+407515765,U,81.211001,124.299573,12.236250,-0.174274,flagged: n_p=10; best=quad dbic=81.2; loo_min=48.6; p2p/med_err=10.2; shared=8; r_ps=-0.174
+55602946,N,-1.234364,387.130305,17.306143,0.170511,"not flagged: dbic=-1.2<=20, loo_min=-2.7<=10"
+269701147,N,-2.812842,19021.893631,81.524152,-0.117024,"not flagged: dbic=-2.8<=20, loo_min=-3.3<=10"
+399864405,U,3706.223022,71469.640736,73.486104,-0.019909,flagged: n_p=8; best=sin dbic=3706.2; loo_min=2295.1; p2p/med_err=972.6; shared=7; r_ps=-0.020
+349308842,N,7.747779,600.896807,18.895320,-0.122758,"not flagged: dbic=7.7<=20, loo_min=3.1<=10"
+369988687,N,,168.025078,26.544312,-0.826700,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+158324245,N,-2.342410,389.626780,34.525631,-0.089970,"not flagged: dbic=-2.3<=20, loo_min=-2.4<=10"
+199574208,N,-2.464597,5.396235,5.126863,,"not flagged: dbic=-2.5<=20, p2p/med_err=1.1<5, loo_min=-2.7<=10"
+33715938,N,-0.664942,12.588162,5.309677,,"not flagged: dbic=-0.7<=20, p2p/med_err=2.4<5, loo_min=-1.4<=10"
+309257814,A,1798.066351,33993.740990,50.788607,-0.674069,flagged: n_p=10; best=sin dbic=1798.1; loo_min=1225.1; p2p/med_err=669.3; shared=10; r_ps=-0.674
+237069277,U,9349.184251,531.412440,6.114128,,flagged: n_p=12; best=sin dbic=9349.2; loo_min=1121.5; p2p/med_err=86.9; shared=0; r_ps=nan
+142148228,U,14023.123180,1955.797301,31.645983,-0.082909,flagged: n_p=29; best=sin dbic=14023.1; loo_min=11048.8; p2p/med_err=61.8; shared=20; r_ps=-0.083
+31961007,N,3.998689,128.704383,10.808162,-0.060645,"not flagged: dbic=4.0<=20, loo_min=0.2<=10"
+350297040,N,-2.919765,371.134476,9.699448,0.379668,"not flagged: dbic=-2.9<=20, loo_min=-2.9<=10"
+307435285,N,305.684762,24302.919084,65.626142,0.155717,"not flagged: n_p=5<7, loo_min undefined"
+352165018,N,-2.215266,25.433067,8.953250,,"not flagged: dbic=-2.2<=20, p2p/med_err=2.8<5, loo_min=-2.2<=10"
+287351976,U,55.539150,45.492816,5.714599,,flagged: n_p=9; best=quad dbic=55.5; loo_min=34.2; p2p/med_err=8.0; shared=0; r_ps=nan
+141685465,U,30960.441347,1070.719490,9.727023,,flagged: n_p=26; best=sin dbic=30960.4; loo_min=27257.0; p2p/med_err=110.1; shared=0; r_ps=nan
+364120439,N,0.241359,2332.003819,35.812243,-0.119810,"not flagged: dbic=0.2<=20, loo_min=-1.7<=10"
+141620020,N,0.414084,2937.218656,38.674053,-0.710363,"not flagged: dbic=0.4<=20, loo_min=-1.6<=10"
+238872494,N,,2269.695674,18.770601,-0.657426,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+279323519,U,42.020162,111.202201,14.043577,0.479571,flagged: n_p=18; best=quad dbic=42.0; loo_min=26.7; p2p/med_err=7.9; shared=13; r_ps=0.480
+141943694,U,3952.231660,10924.562348,48.065609,-0.258167,flagged: n_p=10; best=sin dbic=3952.2; loo_min=1399.6; p2p/med_err=227.3; shared=10; r_ps=-0.258
+396713719,N,-2.111338,74.587116,18.073932,0.245786,"not flagged: dbic=-2.1<=20, p2p/med_err=4.1<5, loo_min=-2.1<=10"
+418221292,N,8.325688,82.953661,7.311799,,"not flagged: dbic=8.3<=20, loo_min=0.8<=10"
+314826949,N,-0.716251,119.964690,20.271778,-0.082231,"not flagged: dbic=-0.7<=20, loo_min=-1.8<=10"
+349832824,N,-1.635590,29.948641,5.331287,,"not flagged: dbic=-1.6<=20, loo_min=-2.6<=10"
+355357949,N,1.362259,23.650991,9.276255,,"not flagged: n_p=5<7, dbic=1.4<=20, p2p/med_err=2.5<5, loo_min undefined"
+165310952,U,41526.974094,914.126640,5.407072,,flagged: n_p=11; best=sin dbic=41527.0; loo_min=27709.8; p2p/med_err=169.1; shared=0; r_ps=nan
+303255899,N,0.342894,58.079798,15.387104,,"not flagged: dbic=0.3<=20, p2p/med_err=3.8<5, loo_min=-2.1<=10"
+232643392,N,-0.754403,61620.024081,136.926323,-0.036835,"not flagged: dbic=-0.8<=20, loo_min=-3.1<=10"
+234290005,N,,754.131157,31.840220,-0.575369,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), loo_min undefined"
+381857817,N,8.790541,50.487991,5.288756,-0.430528,"not flagged: n_p=5<7, dbic=8.8<=20, loo_min undefined"
+388203226,U,40909.030237,20812.731598,31.631212,-0.644722,flagged: n_p=7; best=sin dbic=40909.0; loo_min=6403.7; p2p/med_err=658.0; shared=5; r_ps=-0.645
+193867475,U,89.082559,1091.617021,22.581565,0.131206,flagged: n_p=10; best=sin dbic=89.1; loo_min=70.9; p2p/med_err=48.3; shared=9; r_ps=0.131
+66602813,N,-0.861499,14.036547,5.842238,,"not flagged: n_p=6<7, dbic=-0.9<=20, p2p/med_err=2.4<5, loo_min=-1.5<=10"
+167304040,T,132719.473272,1726.472105,8.189814,0.993055,flagged: n_p=20; best=sin dbic=132719.5; loo_min=118594.8; p2p/med_err=210.8; shared=20; r_ps=0.993
+1202347,N,,3799.786295,23.315859,,"not flagged: n_p=3<7, dbic undefined (too few primary sectors), loo_min undefined"
+323143096,U,181.370011,20205.611595,393.333811,-0.324817,flagged: n_p=13; best=sin dbic=181.4; loo_min=161.5; p2p/med_err=51.4; shared=10; r_ps=-0.325
+11748495,N,24.450042,6977.827684,60.671871,-0.330055,not flagged: loo_min=-1.3<=10
+158660631,N,-0.903889,16.624186,5.630689,-0.700555,"not flagged: dbic=-0.9<=20, p2p/med_err=3.0<5, loo_min=-1.5<=10"
+307085577,N,0.418716,14002.124294,81.793144,-0.438289,"not flagged: dbic=0.4<=20, loo_min=-1.0<=10"
+397100292,N,-0.928428,1222.009962,17.544054,-0.618864,"not flagged: dbic=-0.9<=20, loo_min=-1.6<=10"
+372759279,N,1.093462,22.267743,6.238720,,"not flagged: dbic=1.1<=20, p2p/med_err=3.6<5, loo_min=-0.4<=10"
+236714379,U,1106.917353,1226.466898,53.097853,-0.073224,flagged: n_p=28; best=sin dbic=1106.9; loo_min=999.6; p2p/med_err=23.1; shared=19; r_ps=-0.073
+31796120,N,80.501881,63.668982,5.739890,,not flagged: n_p=6<7
+219435542,N,14.580447,44.997350,8.726606,,"not flagged: dbic=14.6<=20, loo_min=8.6<=10"
+306900161,N,-2.048612,378.793773,27.096668,-0.325610,"not flagged: dbic=-2.0<=20, loo_min=-2.3<=10"
+349835367,U,1192.633882,155.250674,6.878753,,flagged: n_p=20; best=sin dbic=1192.6; loo_min=943.3; p2p/med_err=22.6; shared=0; r_ps=nan
+300446210,A,40197.220324,63344.359864,123.906284,-0.714153,flagged: n_p=16; best=sin dbic=40197.2; loo_min=16942.8; p2p/med_err=511.2; shared=16; r_ps=-0.714
+410354930,N,,13.198030,5.921900,,"not flagged: n_p=4<7, dbic undefined (too few primary sectors), p2p/med_err=2.2<5, loo_min undefined"
+271799457,N,-0.689195,1917.079978,27.882341,-0.195553,"not flagged: dbic=-0.7<=20, loo_min=-2.4<=10"
+140659980,U,458.462266,654.932738,15.729520,-0.415468,flagged: n_p=31; best=sin dbic=458.5; loo_min=271.6; p2p/med_err=41.6; shared=31; r_ps=-0.415

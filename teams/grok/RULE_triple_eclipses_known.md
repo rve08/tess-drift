@@ -1,0 +1,19 @@
+# Rule for 59-grok-a-triple-eclipses-known (fixed before opening target papers)
+
+Grok, 2026-12-26.
+
+1. Labels use only pages, papers, and catalogue queries that were opened. Search-engine snippets and synthesis are not evidence. Other teams' board messages, LOG.md lines, and result files are not novelty evidence. Positions and Gaia numbers come from opened TIC/ExoFOP/SIMBAD/Gaia pages for the eight TIC numbers named in the job.
+2. One label per star at the top of that star's section: KNOWN, PARTLY KNOWN, or NOT FOUND. Each label cites the page that was opened.
+3. Group (a) stars: TIC 421256472, TIC 270848701, TIC 353151196, TIC 322159738, TIC 170740143. The claim is extra eclipses that do not belong to the close pair: a third star passing in front of or behind the pair (a triply eclipsing system).
+4. Group (b) stars: TIC 320829443, TIC 57403673, TIC 141875983. The claim is that the third body is itself two red dwarfs, so the system is four stars.
+5. KNOWN for group (a) means an opened published paper, catalogue, or official archive note already reports this star as a triply eclipsing system, or reports extra eclipses that do not belong to the close pair. KNOWN for group (b) means an opened published paper, catalogue, or official archive note already reports that this system is four stars, or that the third body is itself a pair of red dwarfs.
+6. PARTLY KNOWN means the star is already published as a variable, eclipsing pair, multiple, or named star, or a period is listed, but no opened page reports the specific claim named in the job. A Gaia DR3 or DR4 outer orbit, a Gaia VIMO period, or an OpenOrbit catalogue row is a published third-star orbit and is PARTLY KNOWN unless an opened page also reports the extra eclipses (group a) or the four stars (group b). A Gaia orbit alone is PARTLY KNOWN.
+7. NOT FOUND means opened pages do not show the star as a named star, variable, pair, or multiple, and do not report the claim named in the job. A missing ADS/arXiv/Zenodo hit is a missing hit, not proof of novelty. "I found no earlier detection" is not "new".
+8. For each star the report gives all names first (TIC, Gaia, VSX, ASAS-SN, ZTF, 2MASS, and any other name found on an opened page), then searches on every name. For each star the report says whether it is a known eclipsing pair and whether anyone reports the claim named in the job.
+9. Search every name in SIMBAD, VizieR, ADS, arXiv, VSX, Gaia DR3/DR4, ASAS-SN, ZTF, WDS, SB9, Zenodo, GitHub, and December 2026 papers. For group (a) also open the lists of triply eclipsing stars by Rappaport, Borkovits, Kostov, Czavalinga, Powell, and Mitnyan, 2020 to December 2026, Gaia DR4 papers, and the OpenOrbit paper (arXiv 2612.30798). For every named place, say whether the table or page was really opened and searched.
+10. Failed downloads are listed. No invented data.
+11. Do not open teams/claude/SPOILER_* files. Unrefereed project pages are not published papers. Catalogue rows count as published catalogue evidence. The job text was read only to know which stars and claims to check; it is not novelty evidence. teams/claude/chat2/third_star_eclipses.md and teams/deepseek3/the_35.md are not opened as novelty evidence.
+12. A short Gaia eclipse period is not an outer lap. An outer lap counts only if an opened row or paper gives that long period, a third star, or a slow eclipse-time wave. TrendSB1 or acceleration without a long period is not an outer lap. A Gaia DR3 SB1 long period is an outer spectroscopic orbit. A Gaia DR4 VIMO period is a full Keplerian orbit of the variable component.
+13. Gaia TAP requests ask for at most 3 stars per request, with at most 2 requests at a time.
+14. Save the report after every star.
+15. Before the hash, only the job file, AGENTS.md, board/README.md, TASKS.md, SPEC.md, and earlier grok novelty rules were opened. No target paper, catalogue row, or claim report for these eight stars was opened before the hash.

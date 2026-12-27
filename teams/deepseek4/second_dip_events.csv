@@ -1,0 +1,36 @@
+tic,dataset,t_btjd,depth_flux,delta_mag,n_points,quality,cycle,branch,period_implied_d,status,note
+441738417,TESS s86,3649.310318,0.166913,,,,0,a,,anchor,deepest original dip; clean pair-subtracted residual
+441738417,TESS s54,2785.958889,0.092837,,,,,b,,original_second_branch,"original second TESS event, other conjunction branch"
+441738417,TESS s51,2706.544678,0.107141,,,,-2,a,471.456,accepted_predicted_return,"newly recovered from the prediction, not in 61-ds4-a candidate list; 21 h low state"
+441738417,ASAS-SN g,1291.871,0.09217946982181424,0.105,4,0,-5,a,471.488,accepted,same-branch return; nightly g residual after inner-pair subtraction
+441738417,ASAS-SN g,1763.684,0.16439698176875195,0.195,1,0,-4,a,471.407,accepted,same-branch return; nightly g residual after inner-pair subtraction
+441738417,ASAS-SN g,3177.896,0.16593480259133708,0.197,3,0,-1,a,471.414,accepted,same-branch return; nightly g residual after inner-pair subtraction
+441738417,ASAS-SN g,4120.897,0.16054001348060254,0.19,6,0,1,a,471.587,accepted,same-branch return; nightly g residual after inner-pair subtraction
+431878376,TESS s88,3691.958794,0.287792,,,,0,a,,anchor,original TESS event
+431878376,ASAS-SN g,2515.937,0.1095695564062582,0.126,2,0,-1,a,1176.022,accepted,two co-temporal g exposures; nightly residual +0.126 mag
+431878376,Gaia DR4 G,165.508,0.17586188498699773,0.21,1,q_g=0,-3,a,1175.484,accepted_multiband,G/BP/RP excess 0.210/0.196/0.226 mag; all three bands independently faint
+431878376,ASAS-3 V,-2186.213,0.1465069283864514,0.172,1,grade A,-5,a,1175.516,supporting_only,single noisy ASAS-3 point; not decisive by itself
+431878376,ASAS-SN g,3398.324,0.08,0.091,1,0,,,,rejected,strong but no lap in the permitted interval fits it
+431878376,Gaia DR4 G,-7.028,0.0626,0.07,1,q_g=0,,b,1180.0,rejected,"all bands dip shallowly, but P~1180 conflicts with ASAS-SN t=2515.937"
+170185718,TESS s81,3508.622447,0.127342,,,,0,a,,anchor,
+170185718,Gaia DR4 G,241.08,0.1177330717822831,0.136,1,q_g=0,-7,a,466.79,rejected_inner_pair,"inner-pair phase 0.443, on the primary eclipse wing"
+170185718,Gaia DR4 G,716.213,0.04764251380808027,0.053,1,q_g=0,-6,a,465.4,rejected_inner_pair,"inner-pair phase 0.038, on the secondary eclipse wing"
+170185718,ASAS-SN g,1716.645,0.05724249147258442,0.064,3,2048,,,,rejected,residual outlier; no allowed outer lap maps to it
+170185718,ASAS-SN g,4147.989,0.05984383119643022,0.067,1,4360,,,,rejected,residual outlier; no allowed outer lap maps to it
+170185718,ASAS-SN V,969.779,0.061574068762982215,0.069,3,0,,,,rejected,residual outlier; no allowed outer lap maps to it
+170185718,ASAS-SN V,1207.098,0.10133050495247375,0.116,1,256,,,,rejected,residual outlier; no allowed outer lap maps to it
+387107961,TESS s104,4201.551088,0.124324,,,,0,a,,anchor,stronger of two subdips 0.84 d apart; second subdip at 4202.388
+387107961,ASAS-SN g,4202.364,0.1177330717822831,0.136,3,0,0,a,,same_original_event,confirms the TESS event in g
+387107961,ASAS-SN g,3172.433,0.05984383119643022,0.067,2,0,,,,rejected,above local threshold but no allowed lap fits; 5.9% residual
+387107961,Gaia DR4 G,421.072,0.16054001348060254,0.19,1,q_g=0,,b,450.21,rejected_inner_pair,inner-pair phase 0.106-0.607; every deep Gaia dip is an inner eclipse
+387107961,Gaia DR4 G,517.445,0.19684383007734318,0.238,1,q_g=0,,b,439.5,rejected_inner_pair,inner-pair phase 0.106-0.607; every deep Gaia dip is an inner eclipse
+387107961,Gaia DR4 G,961.304,0.16054001348060254,0.19,1,q_g=0,,b,438.96,rejected_inner_pair,inner-pair phase 0.106-0.607; every deep Gaia dip is an inner eclipse
+387107961,Gaia DR4 G,1162.205,0.16054001348060254,0.19,1,q_g=0,,a,434.31,rejected_inner_pair,inner-pair phase 0.106-0.607; every deep Gaia dip is an inner eclipse
+176615103,TESS s6,1475.432591,0.266128,,,,0,a,,anchor,
+176615103,ASAS-SN g,2429.917,0.08039780334138258,0.091,3,2048,2,a,477.242,rejected_period_inconsistent,"fits P=477.242, but predicted returns at 2907.16, 4338.88 and branch b 3989.87 are flat"
+187261476,TESS s59,2917.717942,0.387043,,,,0,a,,anchor,
+187261476,ASAS-SN g,3757.699,0.2586897586990825,0.325,1,2056,3,a,279.994,hint_not_accepted,"single exposure, poor-throughput flag; predicted n=-1 return at 2637.72 is flat"
+187261476,ASAS-SN g,2233.863,0.20859279460051505,0.254,1,2056,,,,rejected,strong but no permitted outer lap fits it
+187261476,ASAS-SN g,3353.791,0.3350331428753244,0.443,2,256,,,,rejected,strong but no permitted outer lap fits it
+430002604,TESS s56,2843.36106,0.019817,,,,0,a,,anchor,only 2% deep; weakest of the seven
+430002604,ASAS-SN V,850.144,0.028148297059831018,0.031,1,4104,-6,a,332.203,hint_not_accepted,single poor-quality V point; no g corroboration
